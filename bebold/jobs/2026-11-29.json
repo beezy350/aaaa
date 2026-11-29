@@ -1,0 +1,130 @@
+{
+ "images": [
+  {
+   "name": "EC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A single Victorian gentleman in a dark frock coat seen from behind, standing before a tall ornate standing mirror; in the mirror his reflection is a tall dark shadow figure wearing a small crown, a cracked marble floor, a large clock face hanging in the background. Exactly one man, one head, two arms, two legs."
+  },
+  {
+   "name": "E1",
+   "engine": "cloudflare",
+   "size": "1024x1024",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A tall wooden ladder leaning against a high stone tower; one Victorian gentleman at the very top is pulling the upper half of the ladder up after him, while a second Victorian man stands alone at the foot of the tower looking up. Exactly two men, each with one head, two arms and two legs."
+  },
+  {
+   "name": "E2",
+   "engine": "cloudflare",
+   "size": "1024x1024",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A single Victorian man seen from behind carrying a glowing lantern into a long dark corridor lined with grandfather clocks, tall shadowy ghost figures with folded arms standing between the clocks watching him. Exactly one living man."
+  },
+  {
+   "name": "E3",
+   "engine": "cloudflare",
+   "size": "1024x1024",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A large ornate brass hourglass standing on a table: its upper glass releases all its sand in one heavy falling stream, beside it a small golden honey spoon drips one slow golden drop, gears scattered on the table. No people."
+  },
+  {
+   "name": "E4",
+   "engine": "cloudflare",
+   "size": "1024x1024",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A large open leather coin purse hanging on a hook with a torn hole in its bottom, gold coins spilling out and falling onto a cracked stone floor where they vanish into the cracks, faint shadow figures waiting in the background. No hands, no people in front."
+  },
+  {
+   "name": "E5",
+   "engine": "cloudflare",
+   "size": "1024x1024",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A grand gilded picture frame holding a heroic painted portrait of a nobleman, seen from the side so we can glimpse a small plain ordinary man standing behind the canvas holding it upright with his back. Exactly two figures: the painted portrait and one small real man with one head, two arms, two legs."
+  },
+  {
+   "name": "E6",
+   "engine": "cloudflare",
+   "size": "1024x1024",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A single Victorian man standing in the middle of a narrow crumbling stone bridge high between two cliffs, on each cliff a castle faces the other with its gates closed, planks falling from the bridge into a misty chasm. Exactly one man, one head, two arms, two legs."
+  },
+  {
+   "name": "E7",
+   "engine": "cloudflare",
+   "size": "1024x1024",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A single ornate old iron key lying on an open antique book, a small brass compass beside it, warm candlelight. No people."
+  },
+  {
+   "name": "NC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. close-up still life at night. A bulging leather bag of gold coins and a small clay tablet lying side by side on a rough wooden table in a dim Babylonian room, torchlight, the tablet surface smooth and blank. Mysterious, striking."
+  },
+  {
+   "name": "N2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. medium shot from behind. An old wealthy Babylonian man in rich robes and a young man in a traveling cloak standing in a palace courtyard at dawn, the young man holding a leather bag over his shoulder, palm trees, blue glazed-brick walls."
+  },
+  {
+   "name": "N3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. wide shot. A dusty ancient Assyrian racecourse outside the city of Nineveh, one white horse galloping ahead of dark horses, crowds of robed spectators far away, golden afternoon haze."
+  },
+  {
+   "name": "N4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. medium shot. An empty, failing merchant's shop in ancient Nineveh, dusty shelves with only a few cracked clay jars, a shuttered doorway, one young man in a plain robe sitting alone on a stool seen from the side, face in shadow."
+  },
+  {
+   "name": "N5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. wide shot. Ancient Assyrian craftsmen hammering huge bronze panels for a great city gate in an open-air workshop, glowing furnaces, sparks, smoke, dusk light."
+  },
+  {
+   "name": "N6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. medium shot. A young man in fine robes setting down three heavy leather bags of gold coins before an old man seated on a carved wooden chair in a lamp-free palace hall lit by daylight from high windows, seen from the side."
+  },
+  {
+   "name": "KC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A single ancient Chinese scholar in plain robes seen from behind, standing before a huge empty throne in a vast hall, holding one long calligraphy brush raised like a sword. Exactly one person with one head, two arms."
+  },
+  {
+   "name": "K1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An ancient Chinese palace gate with tall roof eaves, a messenger in robes on one horse arriving at the gate, mist. The horse has exactly one head and four legs."
+  },
+  {
+   "name": "K2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old teacher in ancient Chinese robes seated on a mat calmly speaking, a young bold disciple in robes kneeling before him with a startled look, scrolls on a low table, no writing visible."
+  },
+  {
+   "name": "K3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A young ancient Chinese man in robes throwing his head back in laughter on a garden path under a willow tree, seen from the side."
+  },
+  {
+   "name": "K4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A long arched stone bridge with one stone missing in the middle, a crack spreading from the gap across the whole bridge, a small vermilion lantern on one end, river mist below."
+  },
+  {
+   "name": "K5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A crowd of small ancient Chinese villagers in robes standing frozen and confused at a crossroads with many paths, seen from above, each person facing a different direction."
+  },
+  {
+   "name": "K6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A single ancient Chinese craftsman in robes carefully hanging a blank wooden signboard straight above a shop door, one vermilion tassel on the board, no characters on the board."
+  }
+ ]
+}

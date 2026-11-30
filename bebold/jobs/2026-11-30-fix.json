@@ -1,0 +1,28 @@
+{
+ "images": [
+  {
+   "name": "H5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. wide shot. A Babylonian man in a simple tunic walking out through a plain smooth mudbrick city gate with completely bare undecorated walls into the sunrise, a bundle on his shoulder, palm trees beyond, seen from behind. Exactly one person. Plain walls with no carvings or reliefs."
+  },
+  {
+   "name": "JC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a folded cloth only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A small tea cup overflowing, dark grey-brown ink-colored tea spilling over the rim in a long stream onto a low wooden table, a teapot still tilted above it pouring, a small vermilion folded cloth beside the cup. The tea is grey-brown, not red. No people, no hands."
+  },
+  {
+   "name": "J3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a folded cloth only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A man in a Meiji-era suit kneeling on a tatami mat leaning back in alarm with both palms raised, grey-brown tea spilling across the low table in front of him, a small vermilion folded cloth on the floor. The tea is grey-brown ink, not red. Exactly one person."
+  },
+  {
+   "name": "J4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a folded cloth only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A single tea cup filled to the very brim with grey-brown tea standing alone on a low wooden table, steam rising, a small vermilion folded cloth beside it, empty space all around. The tea is grey-brown ink, not red."
+  }
+ ]
+}

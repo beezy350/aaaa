@@ -1,0 +1,118 @@
+{
+ "images": [
+  {
+   "name": "MC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. low angle. A vast ancient treasure vault overflowing with heaps of gold coins, golden vessels and jewels, a single robed king standing small in the middle seen from behind, one shaft of light from above, an iron sword lying across the gold in the foreground. Exactly one person."
+  },
+  {
+   "name": "M2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. wide shot. An ancient Lydian king in rich purple and gold robes leading an older bearded Greek man in a simple white cloak through a torchlit treasure-house filled with gold, both seen from behind. Exactly two people."
+  },
+  {
+   "name": "M3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. close-up. An old bearded Greek sage in a plain white cloak, calm unimpressed expression, torchlight on his face, blurred heaps of gold behind him. Exactly one person."
+  },
+  {
+   "name": "M4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. wide shot. Ancient Persian soldiers with iron spears and round shields marching through the smoking gates of a captured hilltop city at dusk, red sky. No visible faces up close."
+  },
+  {
+   "name": "M5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. close-up still life. A heavy iron sword lying across a scattered pile of gold coins on dark stone, dramatic rim light."
+  },
+  {
+   "name": "M6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. medium shot. A row of disciplined ancient soldiers in bronze helmets standing shoulder to shoulder with shields locked, seen from the side in morning mist, faces in shadow."
+  },
+  {
+   "name": "HC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. close-up. A small clay tablet half submerged in a shallow basin of water, the clay surface softening and smoothing, ripples, warm torchlight, dark background. The tablet surface is smooth and blank."
+  },
+  {
+   "name": "H2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. wide shot. A barley field in ancient Mesopotamia flattened by a violent storm, broken stalks lying in mud, dark clouds and rain over a mudbrick village and date palms."
+  },
+  {
+   "name": "H3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. medium shot. An empty granary room of mudbrick with bare floor and a few empty woven baskets, dust in a beam of light from a high window. No people."
+  },
+  {
+   "name": "H4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. medium shot from behind. A Babylonian farmer in a plain belted tunic with bare head standing in a temple courtyard before a robed official seated at a low table with a basin of water and a clay tablet, blue glazed-brick walls. Exactly two people."
+  },
+  {
+   "name": "H5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. wide shot. A Babylonian man in a simple tunic walking out through a city gate into the sunrise with a bundle on his shoulder, free, palm trees beyond, seen from behind. Exactly one person."
+  },
+  {
+   "name": "H6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. close-up. A sealed clay storage jar full of barley grain in a dry storeroom, rain falling outside the doorway, warm interior light."
+  },
+  {
+   "name": "JC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A small tea cup overflowing, tea spilling over the rim in a long dark stream onto a low wooden table, a teapot still tilted above it, a single vermilion drop. No people, no hands."
+  },
+  {
+   "name": "J1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A university professor in a Meiji-era Western suit and hat walking up stone steps toward a small Zen temple gate among pines, seen from behind. Exactly one person."
+  },
+  {
+   "name": "J2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old Zen master with a completely shaved bald head in dark robes kneeling and pouring tea from a teapot into a small cup, seen from the side, a guest in a suit kneeling opposite. Exactly two people."
+  },
+  {
+   "name": "J3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A man in a Meiji-era suit kneeling on a tatami mat leaning back in alarm, both palms raised, tea spreading across the low table in front of him. Exactly one person."
+  },
+  {
+   "name": "J4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A single full tea cup standing alone on a low wooden table, its surface brimming at the rim, steam rising, empty space all around."
+  },
+  {
+   "name": "J5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A single empty tea cup on a low table beside a window with bare branches outside, quiet morning light."
+  },
+  {
+   "name": "J6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old Zen monk with a completely shaved bald head sitting in meditation on a cushion facing an open sliding door to a misty garden, seen from behind. Exactly one person."
+  }
+ ]
+}

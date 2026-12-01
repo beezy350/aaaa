@@ -1,0 +1,118 @@
+{
+ "images": [
+  {
+   "name": "PC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. wide shot. An angry ancient Roman-era crowd in tunics filling a torchlit city square at night, fists raised, facing a closed palace door, seen from behind the crowd. No faces up close."
+  },
+  {
+   "name": "P2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. medium shot. Heavy wooden palace doors being shut and barred from outside by a guard in ancient armor, behind the gap glimpses of worried old men in white togas, torchlight."
+  },
+  {
+   "name": "P3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. medium shot. An ancient Italian magistrate in a white toga with a purple border standing on palace steps addressing a crowd below, one arm raised, torchlight, seen from the side."
+  },
+  {
+   "name": "P4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. close-up. A leather bag with small wooden name tokens spilling out on a stone ledge, torchlight. The tokens are completely blank and smooth."
+  },
+  {
+   "name": "P5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. medium shot. A crowd of ancient common people in tunics laughing and jeering, some whistling with fingers, at a man standing awkwardly on a step, torchlight, faces in partial shadow."
+  },
+  {
+   "name": "P6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, Renaissance oil painting look, chiaroscuro, deep shadows, warm candle and gold tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. wide shot at dawn. Old senators in white togas walking out of the palace doors down the steps while the crowd in the square stands quietly aside, soft morning light."
+  },
+  {
+   "name": "RC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. close-up still life. A small blank clay tablet beside a neat pile of silver rings and a small leather pouch on a wooden table, warm torchlight, dark background. The tablet surface is smooth and blank."
+  },
+  {
+   "name": "R2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. medium shot. Three ancient Babylonian men in long robes standing around a table in a courtyard, one setting down a leather bag of silver, a third man watching closely as a witness, blue glazed-brick walls. Exactly three people."
+  },
+  {
+   "name": "R3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. medium shot. An ancient Babylonian man in a long robe turning his back and walking away with a leather bag of silver while another man stands alone in a doorway behind him, dusk light. Exactly two people."
+  },
+  {
+   "name": "R4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. wide shot. An ancient Babylonian judge in rich robes seated on a raised stone bench in a columned hall, two men standing before him, shafts of light. Exactly three people."
+  },
+  {
+   "name": "R5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. medium shot. An ancient caravan merchant stall with sacks of wool and jars of oil, a merchant and an agent in long robes facing each other across the goods, warm afternoon light. Exactly two people."
+  },
+  {
+   "name": "R6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. close-up still life. A blank smooth clay tablet resting on top of a folded wool cloth next to a few silver rings, morning light from a window."
+  },
+  {
+   "name": "YC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A tiny old man with a white beard and a hoe standing at the foot of two enormous towering mountains, mist, he looks very small, one small vermilion headband. Exactly one person."
+  },
+  {
+   "name": "Y1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. Two massive steep mountains blocking a narrow valley road, a small village of thatched houses at their feet, mist and pine trees."
+  },
+  {
+   "name": "Y2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A family of ancient Chinese villagers of different ages digging at a mountainside with hoes and carrying earth in woven baskets on shoulder poles, a small boy among them, one small vermilion basket."
+  },
+  {
+   "name": "Y3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A long line of tiny figures carrying baskets on shoulder poles along a winding path toward a distant sea coast, vast empty landscape."
+  },
+  {
+   "name": "Y4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old scholar in robes laughing and pointing, standing by a river bend under a willow, seen from the side. Exactly one person."
+  },
+  {
+   "name": "Y5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old white-bearded man leaning on a hoe looking up at a mountain with calm determination, wind in his robe, small vermilion headband. Exactly one person."
+  },
+  {
+   "name": "Y6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A wide open valley with a clear road running through it toward distant low hills, morning mist, a single small figure walking with a hoe on his shoulder."
+  }
+ ]
+}

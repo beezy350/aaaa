@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "name": "F3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. wide shot from behind. A man in a dark tunic leading a small group of boys in tunics along a dirt road away from an ancient Etruscan town gate built of huge plain stone blocks with a simple round arch (no battlements, no towers) toward distant Roman tents, long shadows at sunset, all seen from behind."
+  },
+  {
+   "name": "WC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. close-up still life. A heap of golden barley grain on a reed mat beside a small pile of silver rings and a clay measuring bowl, lit only by the warm glow of a small open fire off-frame, dark plain background, no lamps, no light sources visible."
+  },
+  {
+   "name": "I6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An empty tea room with a single empty tea bowl resting on the tatami, the bowl is plain grey and empty, an open sliding door to a garden with one small vermilion camellia outside, soft light. No liquid in the bowl."
+  }
+ ]
+}

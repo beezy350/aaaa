@@ -1,0 +1,118 @@
+{
+ "images": [
+  {
+   "name": "FC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. wide shot at dusk. A Roman general in a red cloak and bronze helmet seen from behind standing on a hill, looking toward a walled Italian hilltop town in the distance, army tents around him. Exactly one main figure."
+  },
+  {
+   "name": "F2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. wide shot. A walled ancient Italian hilltop town under siege at golden hour, Roman legion camp with tents and banners in the foreground valley, smoke."
+  },
+  {
+   "name": "F3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. wide shot from behind. A man in a dark tunic leading a small group of boys in tunics along a dirt road away from a town gate toward distant tents, long shadows at sunset, all seen from behind."
+  },
+  {
+   "name": "F4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. medium shot. A Roman general in a red cloak inside a torchlit command tent, stern face, raising one hand in refusal, seen from the side. Exactly one person."
+  },
+  {
+   "name": "F5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. extreme wide shot. Tiny distant silhouettes of a group of boys walking a lone man back toward a town gate along a long road at dusk, red sky, seen from far away and behind."
+  },
+  {
+   "name": "F6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects. medium shot. The great wooden gates of an ancient Italian hilltop town opening at dawn, townspeople in tunics standing calmly inside, soft light."
+  },
+  {
+   "name": "WC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. close-up still life. A heap of golden barley grain on a reed mat beside a small pile of silver rings and a clay measuring bowl, warm torchlight, dark background."
+  },
+  {
+   "name": "W2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. wide shot. Ancient Mesopotamian field laborers in plain long tunics harvesting barley with sickles at golden hour, irrigation canal and date palms, seen from behind."
+  },
+  {
+   "name": "W3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. medium shot. An ancient Mesopotamian ox-driver in a long tunic guiding a pair of oxen pulling a wooden plough through a field, dust in sunlight, seen from the side. Each ox has one head and four legs."
+  },
+  {
+   "name": "W4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. wide shot. An ancient reed-and-wood sailing boat on the Euphrates river at sunrise, a sailor in a tunic at the rudder seen from behind, palms on the riverbank. Exactly one person."
+  },
+  {
+   "name": "W5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. wide shot. Babylonian workers in tunics carrying mudbrick baskets at a construction site under a harsh midday sun, heat haze, seen from behind."
+  },
+  {
+   "name": "W6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts. medium shot. A Babylonian scribe in rich robes seated at a table measuring barley into a clay bowl for a waiting worker, warm late afternoon light, blue glazed-brick wall behind. Exactly two people."
+  },
+  {
+   "name": "IC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A single tea bowl on a tatami mat with a thin wisp of steam rising, a whisk resting beside it, one small vermilion camellia flower, vast empty space around."
+  },
+  {
+   "name": "I1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A small rustic tea house with a thatched roof in a quiet garden of moss and stepping stones, a stone lantern, morning mist."
+  },
+  {
+   "name": "I2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old tea master with a completely shaved bald head in dark robes kneeling and whisking tea in a bowl, seen from the side, calm. Exactly one person."
+  },
+  {
+   "name": "I3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A guest in a kimono bowing deeply on a tatami mat toward a host who bows back, a tea bowl between them, seen from the side. Exactly two people."
+  },
+  {
+   "name": "I4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A host in a kimono carefully placing a single vermilion camellia in a bamboo vase in an alcove, seen from behind. Exactly one person."
+  },
+  {
+   "name": "I5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. Two old friends in kimonos sitting quietly side by side on a veranda watching falling cherry blossom petals, seen from behind. Exactly two people."
+  },
+  {
+   "name": "I6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An empty tea room with a single steaming tea bowl on the tatami and an open sliding door to a garden, soft light."
+  }
+ ]
+}

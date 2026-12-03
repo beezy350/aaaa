@@ -1,22 +1,10 @@
 {
  "images": [
   {
-   "name": "XC",
-   "engine": "cloudflare",
-   "size": "1024x1536",
-   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman Republic era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles. medium shot from the side. An old Roman general in a red wool cloak and bronze muscle cuirass, bare forearms with leather bracers, no jewelry, sitting very still on a horse on a misty hilltop at dawn, calm patient face, watching the valley. The horse has one head and four legs. Exactly one person."
-  },
-  {
    "name": "X6",
    "engine": "cloudflare",
    "size": "1024x1536",
-   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman Republic era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles. wide shot. A fleet of ancient Roman war galleys (triremes) with three rows of oars and a single square sail each, bronze rams at the prow, rowing across a calm Mediterranean sea at sunrise toward a distant African coast. No dragon heads, no Viking ships."
-  },
-  {
-   "name": "E4",
-   "engine": "cloudflare",
-   "size": "1024x1536",
-   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No visible hands. No modern objects, no light bulbs, no lamps, no pyramids. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. wide shot. Ancient Persian Achaemenid soldiers in long robes with tall spears and wicker shields, and Babylonian citizens in robes, calmly walking through a massive straight-topped gateway of plain blue glazed bricks at sunrise, rectangular towers, no pointed arches, no battlements, no fighting."
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Roman Republic era, chiaroscuro, deep shadows, warm torch and dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles. close-up side view from water level. The flat wooden hull of one ancient Roman war galley, long straight low hull painted dark red and black, a painted eye near the bow, a heavy bronze ram at the waterline, dozens of long oars dipping into the sea in a neat row, rowers hidden behind the hull, sunrise light on calm water. Straight low prow, no carved animal heads, no curled prow, no shields on the hull, not a Viking longship."
   }
  ]
 }

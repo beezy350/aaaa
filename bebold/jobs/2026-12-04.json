@@ -1,0 +1,124 @@
+{
+ "images": [
+  {
+   "name": "MC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Greece in the 2nd century BC, Hellenistic era, chiaroscuro, deep shadows, warm golden dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles, no wristwatches, no jewelry on wrists. Clothing: ancient Greek chitons and himations, bronze armor, bare forearms. wide shot from behind. A Greek general in a bronze cuirass and red cloak standing alone on a grassy hilltop at sunset, pointing his arm toward a second hill across a valley, studying the ground. Exactly one person."
+  },
+  {
+   "name": "M2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Greece in the 2nd century BC, Hellenistic era, chiaroscuro, deep shadows, warm golden dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles, no wristwatches, no jewelry on wrists. Clothing: ancient Greek chitons and himations, bronze armor, bare forearms. close-up still life. A bronze Greek helmet and a sheathed sword lying forgotten and dusty in a dark corner, while a lavish feast table with grapes, bread and wine cups glows in warm light behind. No people."
+  },
+  {
+   "name": "M3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Greece in the 2nd century BC, Hellenistic era, chiaroscuro, deep shadows, warm golden dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles, no wristwatches, no jewelry on wrists. Clothing: ancient Greek chitons and himations, bronze armor, bare forearms. medium shot. A lean Greek general in his forties with short beard, bronze cuirass, kneeling by a sand table, moving small pebbles to plan a battle, by the light of a single small oil flame in a clay dish. Exactly one person."
+  },
+  {
+   "name": "M4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Greece in the 2nd century BC, Hellenistic era, chiaroscuro, deep shadows, warm golden dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles, no wristwatches, no jewelry on wrists. Clothing: ancient Greek chitons and himations, bronze armor, bare forearms. wide shot. Three men in Greek chitons and cloaks stopped on a dirt path through olive trees, one of them pointing at a rocky hill in the distance, the others looking. Exactly three people, each with one head, two arms and two legs."
+  },
+  {
+   "name": "M5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Greece in the 2nd century BC, Hellenistic era, chiaroscuro, deep shadows, warm golden dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles, no wristwatches, no jewelry on wrists. Clothing: ancient Greek chitons and himations, bronze armor, bare forearms. medium shot. Three men in Greek chitons sitting on rocks under an olive tree at golden hour, one draws lines in the dirt with a stick while the others watch closely. Exactly three people."
+  },
+  {
+   "name": "M6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Greece in the 2nd century BC, Hellenistic era, chiaroscuro, deep shadows, warm golden dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles, no wristwatches, no jewelry on wrists. Clothing: ancient Greek chitons and himations, bronze armor, bare forearms. close-up. An older man in a Greek himation reading an unrolled blank papyrus scroll at a wooden table by the light of a small oil flame, more rolled scrolls stacked beside him. The scroll is blank, no writing. Exactly one person."
+  },
+  {
+   "name": "BC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. medium close-up. A wealthy old Babylonian merchant with a white beard and rich embroidered robe, looking down at a rusted bronze shackle resting in his open palm, thoughtful, dark background. Exactly one person."
+  },
+  {
+   "name": "B2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. medium shot. A spoiled young Babylonian man in fine robes, many gold rings on his fingers and heavy jeweled necklaces, lounging bored on cushions, waving a hand dismissively. Exactly one person."
+  },
+  {
+   "name": "B3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. wide shot at night. An old merchant in robes sitting by a campfire beside resting camels in the desert, talking to a young man in jeweled robes who listens. Exactly two people. Each camel has one head and four legs."
+  },
+  {
+   "name": "B4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. wide shot at sunset. A dusty column of captives with ropes on their wrists walking along a road toward huge plain brick city walls of Babylon, a strong older farmer and a young man walking side by side in front, talking. No pointed arches."
+  },
+  {
+   "name": "B5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. medium shot. A young man in a plain robe carrying a wooden tray of round honey cakes through a crowded ancient Babylonian street market, smiling at customers, morning light."
+  },
+  {
+   "name": "B6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. medium shot. An older rug merchant in robes shaking hands with a young man inside a shop full of hanging woven rugs with plain geometric patterns, warm light. Exactly two people. No writing on the rugs."
+  },
+  {
+   "name": "JC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A lone samurai in a plain kimono and hakama standing on a cliff edge in morning mist, holding a wooden practice sword lowered, vast empty space, one small vermilion sun. Exactly one person with one head."
+  },
+  {
+   "name": "J2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A samurai in a plain kimono practicing the same overhead cut with a wooden practice sword in an empty courtyard, faint ghost trails of repeated strokes, one small vermilion maple leaf on the ground. Exactly one person."
+  },
+  {
+   "name": "J3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A samurai sitting cross-legged, carving a small wooden figure of a bird with a small knife, wood shavings around him, one small vermilion detail on the bird. Exactly one person."
+  },
+  {
+   "name": "J5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A simple wooden hanging balance scale with a small bag on each side, one side lower, resting on a low table, one small vermilion persimmon beside it. No people, no writing."
+  },
+  {
+   "name": "J7",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. Two samurai standing very still facing each other in tall grass, swords in their sashes, wind bending the grass, far apart, one small vermilion leaf flying between them. Exactly two people."
+  },
+  {
+   "name": "J8",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. Close view of a single straw sandal on a stone path with one small fallen vermilion maple leaf beside it, a few pebbles, empty paper around. No people."
+  },
+  {
+   "name": "J9",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A samurai in a plain kimono kneeling and pruning a small pine bonsai with small shears, one cut branch on the floor, one small vermilion detail on the pot. Exactly one person."
+  },
+  {
+   "name": "JF",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A samurai sitting calmly on a wooden veranda at dusk, his sword laid down beside him, looking out at an empty garden with one small vermilion lantern. Exactly one person."
+  }
+ ]
+}

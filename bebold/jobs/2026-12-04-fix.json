@@ -1,0 +1,40 @@
+{
+ "images": [
+  {
+   "name": "M2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Greece in the 2nd century BC, Hellenistic era, chiaroscuro, deep shadows, warm golden dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles, no wristwatches, no jewelry on wrists. Clothing: ancient Greek chitons and himations, bronze armor, bare forearms. close-up still life, no people. A bronze Greek helmet and a sheathed short sword lying dusty on a stone floor, behind them a low feast table with grapes, bread and plain bronze drinking bowls glowing in warm light. No glass, no wine glasses, no people."
+  },
+  {
+   "name": "M6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Greece in the 2nd century BC, Hellenistic era, chiaroscuro, deep shadows, warm golden dusk tones, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, inscriptions, logos or watermarks. No light bulbs, no modern objects, no medieval castles, no wristwatches, no jewelry on wrists. Clothing: ancient Greek chitons and himations, bronze armor, bare forearms. close-up. An older man in a Greek himation reading an unrolled blank papyrus scroll at a wooden table, lit by a small flame in a flat clay oil lamp, more rolled scrolls beside him. No candles. The scroll is blank. Exactly one person."
+  },
+  {
+   "name": "B2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. medium shot. A spoiled young Babylonian man in fine robes, many gold rings and heavy jeweled necklaces, lounging bored on cushions in a mud-brick room with plain walls, waving a hand dismissively. No windows with glass. Exactly one person."
+  },
+  {
+   "name": "B4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. wide shot at sunset. A dusty column of men in plain robes walking along a dirt road toward huge smooth flat-topped mud-brick city walls of Babylon with rectangular towers, a strong older farmer and a young man walking side by side in front. Flat-topped walls, no crenellations, no battlements, no castles."
+  },
+  {
+   "name": "B5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. medium shot. A young man in a plain robe carrying a wooden tray of round honey cakes through a crowded ancient street market with low mud-brick houses and cloth awnings, smiling, morning light. No balconies, no modern buildings, no glass windows."
+  },
+  {
+   "name": "B6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, ancient Mesopotamia, warm gold and lapis-blue color grade, fine film grain. Keep the lower third darker and calm for text. No text, letters, numbers, symbols, carvings, inscriptions, cuneiform, logos or watermarks. No modern objects, no light bulbs, no lamps, no pyramids, no pointed arches, no battlements, no wristwatches. Clothing: long ancient wool robes draped over one shoulder, no t-shirts, no hoods. medium shot. An older rug merchant in robes shaking hands with a young man in a plain robe without a hood, inside a shop full of hanging woven rugs with plain geometric patterns, warm light. Exactly two people. No hoods. No writing."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "images": [
+  {
+   "name": "V1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A tall arrogant Victorian gentleman in a top hat standing alone, chin raised high, arms crossed over his chest, looking down with contempt, full body, plain background. Anatomy must be correct: exactly one man, one head, two arms, two hands with five fingers each, two legs."
+  },
+  {
+   "name": "V2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. Close-up still life, no people: a tall pile of gold coins on a round wooden card table, the pile spilling over the edge, a few playing cards lying face down. No hands, no people, no letters."
+  },
+  {
+   "name": "V3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A single Victorian gentleman wearing a smiling theatre mask climbing alone up a very tall wooden ladder that rises into the clouds, seen from below, full body. Anatomy must be correct: exactly one man, one head, two arms, two hands with five fingers each, two legs."
+  },
+  {
+   "name": "V4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A Victorian gentleman standing in a dark doorway, one hand resting on the door frame, the other hand tucked inside his coat, his face full of doubt and hesitation, full body. Anatomy must be correct: exactly one man, one head, two arms, two hands with five fingers each, two legs."
+  }
+ ]
+}

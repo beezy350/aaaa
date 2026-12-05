@@ -1,0 +1,12 @@
+{
+ "job": "2026-12-05f",
+ "results": [
+  {
+   "name": "VC",
+   "quality": "medium",
+   "ok": true,
+   "model": "cf/flux-2-klein-4b",
+   "usage": null
+  }
+ ]
+}

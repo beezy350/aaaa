@@ -1,0 +1,178 @@
+[
+ {
+  "clip": "s1_1",
+  "script": "Six Japanese ideas that quietly fix your life.",
+  "heard": "6 Japanese Ideas That Quietly Fix Your Life",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 2.89
+ },
+ {
+  "clip": "s2_1",
+  "script": "One.",
+  "heard": "1",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 1.97
+ },
+ {
+  "clip": "s2_2",
+  "script": "Kaizen.",
+  "heard": "Kaizen",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.76
+ },
+ {
+  "clip": "s2_3",
+  "script": "Get a little better every day.",
+  "heard": "Get a little better every day.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.61
+ },
+ {
+  "clip": "s3_1",
+  "script": "Two.",
+  "heard": "2.",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 1.0
+ },
+ {
+  "clip": "s3_2",
+  "script": "Gah-mahn.",
+  "heard": "Gahmah.",
+  "score": 0.923,
+  "tries": 4,
+  "spike": 2.07
+ },
+ {
+  "clip": "s3_3",
+  "script": "Endure the hard thing with patience and dignity.",
+  "heard": "Endure the hard thing with patience and dignity.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.88
+ },
+ {
+  "clip": "s4_1",
+  "script": "Three.",
+  "heard": "3",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.11
+ },
+ {
+  "clip": "s4_2",
+  "script": "Oh-bye-toh-ree.",
+  "heard": "All by Tori.",
+  "score": 0.5,
+  "tries": 6,
+  "spike": 2.92
+ },
+ {
+  "clip": "s4_3",
+  "script": "Stop comparing.",
+  "heard": "Stop comparing.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.78
+ },
+ {
+  "clip": "s4_4",
+  "script": "Every tree blooms in its own season.",
+  "heard": "Every tree blooms in its own season.",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 2.15
+ },
+ {
+  "clip": "s5_1",
+  "script": "Four.",
+  "heard": "Four.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.67
+ },
+ {
+  "clip": "s5_2",
+  "script": "Wah-bee sah-bee.",
+  "heard": "Wabi Sabi",
+  "score": 0.6,
+  "tries": 1,
+  "spike": 3.07
+ },
+ {
+  "clip": "s5_3",
+  "script": "Beauty lives in what is imperfect.",
+  "heard": "Beauty lives in what is imperfect.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.35
+ },
+ {
+  "clip": "s6_1",
+  "script": "Five.",
+  "heard": "5.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.86
+ },
+ {
+  "clip": "s6_2",
+  "script": "Hah-rah hah-chee boo.",
+  "heard": "Ha ha ha ha cheeboo",
+  "score": 0.903,
+  "tries": 1,
+  "spike": 2.17
+ },
+ {
+  "clip": "s6_3",
+  "script": "Stop eating when you are eighty percent full.",
+  "heard": "stop eating when you are 80% full.",
+  "score": 0.896,
+  "tries": 1,
+  "spike": 1.78
+ },
+ {
+  "clip": "s7_1",
+  "script": "Six.",
+  "heard": "6",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 1.0
+ },
+ {
+  "clip": "s7_2",
+  "script": "Nah-nah koh-roh-bee, yah oh-kee.",
+  "heard": "nah, nah, koh-ro-bee-yah-oh-key",
+  "score": 0.933,
+  "tries": 6,
+  "spike": 2.58
+ },
+ {
+  "clip": "s7_3",
+  "script": "Fall down seven times, stand up eight.",
+  "heard": "Fall down seven times, stand up eight.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.37
+ },
+ {
+  "clip": "s8_1",
+  "script": "Which one do you need most?",
+  "heard": "Which one do you need most?",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.76
+ },
+ {
+  "clip": "s8_2",
+  "script": "Comment the number.",
+  "heard": "Comment the number.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.52
+ }
+]

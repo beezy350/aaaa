@@ -1,0 +1,162 @@
+[
+ {
+  "clip": "s1_1",
+  "script": "Everyone quotes The Prince.",
+  "heard": "Everyone quotes the prince",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.55
+ },
+ {
+  "clip": "s1_2",
+  "script": "Here are six rules from Machiavelli's other book.",
+  "heard": "Here are six rules from Machiavelli's other book.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 3.04
+ },
+ {
+  "clip": "s2_1",
+  "script": "One.",
+  "heard": "1",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 1.97
+ },
+ {
+  "clip": "s2_2",
+  "script": "Being humble will not stop an arrogant person.",
+  "heard": "Being humble will not stop an arrogant person.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.23
+ },
+ {
+  "clip": "s2_3",
+  "script": "It feeds them.",
+  "heard": "It feeds them.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.12
+ },
+ {
+  "clip": "s3_1",
+  "script": "Two.",
+  "heard": "2.",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 1.0
+ },
+ {
+  "clip": "s3_2",
+  "script": "Win, then stop.",
+  "heard": "Win, then stop.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.52
+ },
+ {
+  "clip": "s3_3",
+  "script": "Push for more, and the win can turn into a loss.",
+  "heard": "Push for more and the wind can turn into a loss.",
+  "score": 0.986,
+  "tries": 1,
+  "spike": 2.36
+ },
+ {
+  "clip": "s4_1",
+  "script": "Three.",
+  "heard": "3",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.11
+ },
+ {
+  "clip": "s4_2",
+  "script": "Watch who rises fast.",
+  "heard": "Watch Who Rises Fast!",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.8
+ },
+ {
+  "clip": "s4_3",
+  "script": "He saw more men climb by fraud than by force.",
+  "heard": "He saw more men climb by fraud than by force.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.15
+ },
+ {
+  "clip": "s5_1",
+  "script": "Four.",
+  "heard": "Four.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.67
+ },
+ {
+  "clip": "s5_2",
+  "script": "Most people are neither fully good nor fully bad.",
+  "heard": "Most people are neither fully good nor fully bad.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.05
+ },
+ {
+  "clip": "s5_3",
+  "script": "So at the big moment, they freeze.",
+  "heard": "So at the big moment, they freeze.",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 2.13
+ },
+ {
+  "clip": "s6_1",
+  "script": "Five.",
+  "heard": "5.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.86
+ },
+ {
+  "clip": "s6_2",
+  "script": "Strong people keep the same spirit in good times and bad.",
+  "heard": "Strong people keep the same spirit in good times and bad.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.97
+ },
+ {
+  "clip": "s7_1",
+  "script": "Six.",
+  "heard": "6",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 1.0
+ },
+ {
+  "clip": "s7_2",
+  "script": "When the normal way fails, boldness often wins.",
+  "heard": "When the normal way fails, boldness often wins.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.26
+ },
+ {
+  "clip": "s8_1",
+  "script": "Which one hit home?",
+  "heard": "Which one hit home?",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.73
+ },
+ {
+  "clip": "s8_2",
+  "script": "Comment the number.",
+  "heard": "Comment the number.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.52
+ }
+]

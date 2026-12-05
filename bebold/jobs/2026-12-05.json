@@ -1,0 +1,148 @@
+{
+ "images": [
+  {
+   "name": "VC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A Victorian gentleman in a dark frock coat opening a heavy wooden door into a dark hidden room, warm light spilling out onto his face. Exactly one man, one head, two arms, two legs."
+  },
+  {
+   "name": "V1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A small Victorian gentleman bowing very low, while a tall arrogant gentleman in a top hat stands over him with his chin raised high, looking down his nose. Exactly two men."
+  },
+  {
+   "name": "V2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A Victorian gentleman at a card table pushing a huge pile of gold coins forward to bet everything again, a tense crowd watching in shadow. Playing cards face down, no letters."
+  },
+  {
+   "name": "V3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A Victorian gentleman wearing a smiling theatre mask climbing a very tall ladder fast, passing honest workers who climb slowly with heavy loads."
+  },
+  {
+   "name": "V4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A Victorian gentleman frozen in a dark doorway, hiding a dagger behind his back, hesitating, his face full of doubt. Exactly one man, one head, two arms, two legs."
+  },
+  {
+   "name": "V5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A tall stone lighthouse standing steady, the left half of the sky calm and sunny, the right half a violent storm with huge waves. No people."
+  },
+  {
+   "name": "V6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A Victorian gentleman in a long coat leaping boldly across a wide gap between two cliffs, coat flying. Exactly one man, one head, two arms, two legs."
+  },
+  {
+   "name": "VF",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A Victorian gentleman standing before a tall ornate mirror, hand on his chin, studying his own reflection thoughtfully. Exactly one man, one head, two arms, two legs."
+  },
+  {
+   "name": "CC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old Chinese scholar with a long white beard in plain robes sitting under a blossoming apricot tree, teaching, calm face. Exactly one person."
+  },
+  {
+   "name": "C1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A young scholar in plain robes sitting by a window with eyes closed, thinking deeply, a closed blank scroll resting on his knees. Exactly one person."
+  },
+  {
+   "name": "C2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A young student bowing honestly before an old teacher with open empty hands, a simple room. Exactly two people."
+  },
+  {
+   "name": "C3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A young archer watching an old master archer draw a bow and copying his stance beside him, one small vermilion tassel on the bow. Exactly two people."
+  },
+  {
+   "name": "C4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A traveler setting down a heavy sack by the roadside and walking on with light steps, one small vermilion sash. Exactly one person."
+  },
+  {
+   "name": "C5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A farmer patiently watering one young tree with a wooden ladle, a straw hat, calm. Exactly one person."
+  },
+  {
+   "name": "C6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A snowy winter mountain landscape with bare leafless trees and one tall green pine standing strong in the snow, one small vermilion bird on a branch. No people."
+  },
+  {
+   "name": "CF",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old scholar with a long white beard walking away along a misty mountain path with a staff, seen from behind. Exactly one person."
+  },
+  {
+   "name": "NC",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A quiet Japanese garden in morning mist with a stone lantern, a small wooden bridge and one blossoming tree, one small vermilion detail on the bridge. No people."
+  },
+  {
+   "name": "N1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A person in a plain kimono kneeling and placing one more flat stone on a long stone path being built through a garden. Exactly one person."
+  },
+  {
+   "name": "N2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A man in a straw cloak standing calmly in a heavy snowfall, eyes closed, patient and still, one small vermilion detail on his hat. Exactly one person."
+  },
+  {
+   "name": "N3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. Four flowering trees in a row on a hillside, each blooming at a different stage, one bare, one budding, one in full blossom, one dropping petals, one small vermilion bird. No people."
+  },
+  {
+   "name": "N4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old weathered wooden teahouse with moss on its thatched roof and a worn stone step, autumn leaves, one small vermilion leaf. No people."
+  },
+  {
+   "name": "N5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old man in a plain kimono sitting at a low table with one small simple bowl of rice, calmly setting down his chopsticks. Exactly one person."
+  },
+  {
+   "name": "N6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. One small round vermilion daruma doll standing on a wooden step, a few autumn leaves around, empty paper background. No writing on the doll. No people."
+  },
+  {
+   "name": "NF",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old man sitting on a wooden veranda at sunset looking out at a calm garden, peaceful. Exactly one person."
+  }
+ ]
+}

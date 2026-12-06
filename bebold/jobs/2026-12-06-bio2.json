@@ -1,0 +1,16 @@
+{
+ "images": [
+  {
+   "name": "B7",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. Close-up still life, NO PEOPLE: exactly eight shiny gold championship boxing belts stacked and overlapping on a dark wooden table under a warm spotlight, plain smooth blank gold center plates, black leather straps. No people, no writing, no engravings, no letters."
+  },
+  {
+   "name": "B8",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. Low angle view of a grand white government building with tall stone columns and wide stone steps at golden hour, deep blue sky, the frieze above the columns is plain smooth stone. No people, no text, no inscriptions, no letters on the building."
+  }
+ ]
+}

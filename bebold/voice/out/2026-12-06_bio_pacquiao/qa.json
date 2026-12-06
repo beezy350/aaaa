@@ -1,0 +1,119 @@
+[
+ {
+  "clip": "reference",
+  "file": "bebold/voice/ref_deep_story_bass.wav",
+  "heard": "The crow saw it from the sky, and he flew straight to the one friend who could help.  Small teeth, big rescue, and nobody saw it coming."
+ },
+ {
+  "clip": "s1_1",
+  "script": "He was too poor to finish school.",
+  "heard": "He was too poor to finish school.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.56
+ },
+ {
+  "clip": "s1_2",
+  "script": "He became the first boxer to win world titles in eight weight divisions.",
+  "heard": "He became the first boxer to win world titles in eight weight divisions.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.4
+ },
+ {
+  "clip": "s2_1",
+  "script": "He grew up in deep poverty in the southern Philippines.",
+  "heard": "He grew up in deep poverty in the southern Philippines.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.87
+ },
+ {
+  "clip": "s3_1",
+  "script": "As a teenager, he stowed away on a ship to Manila.",
+  "heard": "As a teenager, he stowed away on a ship to Manila.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.03
+ },
+ {
+  "clip": "s4_1",
+  "script": "He lived on the streets and worked construction.",
+  "heard": "He lived on the streets and worked construction.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.99
+ },
+ {
+  "clip": "s5_1",
+  "script": "Some days he had to choose: eat, or send money to his mother.",
+  "heard": "Some days he had to choose eat or send money to his mother",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.86
+ },
+ {
+  "clip": "s6_1",
+  "script": "At sixteen, he stepped into the ring as a professional.",
+  "heard": "At 16, he stepped into the ring as a professional.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.36
+ },
+ {
+  "clip": "s7_1",
+  "script": "Eight weight divisions.",
+  "heard": "Eight weight divisions.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.83
+ },
+ {
+  "clip": "s7_2",
+  "script": "Eight world titles.",
+  "heard": "Eight World Titles.",
+  "score": 1.0,
+  "tries": 5,
+  "spike": 2.47
+ },
+ {
+  "clip": "s7_3",
+  "script": "The first boxer in history.",
+  "heard": "The first boxer in history.",
+  "score": 1.0,
+  "tries": 2,
+  "spike": 2.07
+ },
+ {
+  "clip": "s8_1",
+  "script": "Then he became a senator.",
+  "heard": "Then he became a senator.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.37
+ },
+ {
+  "clip": "s9_1",
+  "script": "His name is Manny Pacquiao.",
+  "heard": "His name is Manny Pacquiao.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 1.57
+ },
+ {
+  "clip": "s10_1",
+  "script": "Where you start does not decide where you finish.",
+  "heard": "where you start does not decide where you finish.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.75
+ },
+ {
+  "clip": "s11_1",
+  "script": "Follow Boxing Daddy for more champion stories.",
+  "heard": "Follow BoxingDaddy for more champion stories.",
+  "score": 1.0,
+  "tries": 1,
+  "spike": 2.19
+ }
+]

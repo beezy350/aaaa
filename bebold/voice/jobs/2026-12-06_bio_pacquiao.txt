@@ -1,0 +1,12 @@
+#ex=0.65 cfg=0.4 seed=1234 ref=bebold/voice/ref_deep_story_bass.wav
+He was too poor to finish school. He became the first boxer to win world titles in eight weight divisions.
+He grew up in deep poverty in the southern Philippines.
+As a teenager, he stowed away on a ship to Manila.
+He lived on the streets and worked construction.
+Some days he had to choose: eat, or send money to his mother.
+At sixteen, he stepped into the ring as a professional.
+Eight weight divisions. Eight world titles. The first boxer in history.
+Then he became a senator.
+His name is Manny Pacquiao.
+Where you start does not decide where you finish.
+Follow Boxing Daddy for more champion stories.

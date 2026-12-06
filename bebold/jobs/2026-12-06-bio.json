@@ -1,0 +1,64 @@
+{
+ "images": [
+  {
+   "name": "B1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. A thin barefoot boy in a worn shirt seen from behind, standing on a dirt path in a poor village of wooden huts with tin roofs at dawn, palm trees, hands in his pockets."
+  },
+  {
+   "name": "B2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. A thin teenage boy seen from behind sitting alone on the deck of an old rusty cargo ship at night, looking toward distant city lights across dark water."
+  },
+  {
+   "name": "B3",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. A narrow city street at night in Manila, an empty flattened cardboard box and a small cloth bag lying on the pavement against a wall under a dim street lamp. No people."
+  },
+  {
+   "name": "B4",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. A skinny teenage boy seen from behind carrying a heavy sack of cement on his shoulder across a dusty construction site, steel bars and concrete blocks, harsh midday sun."
+  },
+  {
+   "name": "B5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. Still life on a rough wooden table: one small bowl of plain white rice and a sealed blank envelope side by side, soft light from a window. No people, no writing."
+  },
+  {
+   "name": "B6",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. A young lean boxer seen from behind standing in the corner of a small old boxing ring under a single overhead light, wearing red boxing gloves and shorts, empty dark arena."
+  },
+  {
+   "name": "B7",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. Eight shiny championship boxing belts with plain blank gold plates laid out in a row on a dark wooden table under warm spotlight. No people, no writing, no engravings."
+  },
+  {
+   "name": "B8",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. A grand government building with tall white stone columns and wide steps at golden hour, blue sky. No people, no flags with text."
+  },
+  {
+   "name": "B9",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. Silhouette of a boxer seen from behind raising one gloved fist high under a bright spotlight in an empty dark arena, smoke in the air."
+  },
+  {
+   "name": "B10",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical cinematic film still, photorealistic, documentary style, Philippines in the early 1990s, warm natural light, deep shadows, fine film grain, muted colors. Keep the lower third darker and calm for text. No text, letters, numbers, logos, signs or watermarks anywhere. NO VISIBLE HANDS OR FINGERS: hands hidden in pockets, behind the back, inside boxing gloves or out of frame. Exactly one person unless stated, seen from behind or in silhouette, face not visible. A small old boxing gym at sunrise, one worn heavy bag hanging still, light beams through a dusty window. No people."
+  }
+ ]
+}

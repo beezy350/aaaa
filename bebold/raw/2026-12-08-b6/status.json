@@ -1,0 +1,19 @@
+{
+ "job": "2026-12-08-b6",
+ "results": [
+  {
+   "name": "B6a",
+   "quality": "medium",
+   "ok": true,
+   "model": "cf/flux-2-klein-4b",
+   "usage": null
+  },
+  {
+   "name": "B6b",
+   "quality": "medium",
+   "ok": true,
+   "model": "cf/flux-2-klein-4b",
+   "usage": null
+  }
+ ]
+}

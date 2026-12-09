@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "name": "M2",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. An antique balance scale tipped clearly to one side: a single heavy sword lying across the LOWER pan, a small pile of gold coins on the HIGHER pan that is raised up. No people."
+  },
+  {
+   "name": "J1",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A tall stack of closed old books with plain blank grey covers on a wooden floor beside a window, a small vermilion ribbon bookmark hanging from one book. No writing, no titles, no symbols, no people."
+  },
+  {
+   "name": "J5",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. Two plain white porcelain tea cups side by side on a bamboo tray with a small white teapot, a small vermilion cloth napkin folded beside them. No patterns, no people."
+  }
+ ]
+}

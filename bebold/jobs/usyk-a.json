@@ -1,0 +1,46 @@
+{
+ "images": [
+  {
+   "name": "U1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A thin, pale 9-year-old boy lies in an old 1990s Eastern European hospital bed, seen from the side and slightly behind, blanket pulled up, frost on the tall window, cold blue morning light, peeling green paint walls, an old metal IV stand. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "U2",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Winter 1990s Crimean city street, grey Soviet apartment blocks, light snow, a small boy in a worn coat and knit hat walks away from camera holding his mother's hand, warm street lamp glow against cold dusk. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "U3",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A skinny boy seen from behind kicks a worn leather football on a muddy patchy field beside Soviet apartment blocks, low golden sunset, breath visible in cold air, cheap worn sneakers. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "U4",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Close-up still life on a bare wooden floor of a poor small kitchen: a pair of worn-out child sneakers with holes and a deflated scuffed football, single window light, dust in the air, melancholy. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "U5",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A 15-year-old boy in a hoodie seen from behind stands in the doorway of an old Soviet-era boxing gym, worn ring and hanging heavy bags inside, shafts of light through dusty high windows, moment of decision. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "U6",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A lean teenage boxer seen from behind and slightly side, shirtless, gloves on, pounds a cracked leather heavy bag in an old gym, sweat drops flying in a hard backlight, chalky dust, intense motion. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  }
+ ]
+}

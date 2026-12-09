@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "name": "U9",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Inside a boxing ring, low angle from behind a smaller boxer facing a much taller, massive opponent who is a dark silhouette backlit by arena lights, smoke, tension, David vs Goliath scale. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "U10",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Dramatic boxing fight moment in a packed arena, a towering heavyweight in dark shorts staggers backward against the ropes in silhouette, sweat spray frozen in light, camera flashes, referee out of focus. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "U11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A boxing champion seen from behind with both arms raised in victory in a huge outdoor stadium at night, golden confetti falling, blue and yellow stage lights, crowd as glowing bokeh. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "U12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A lone boxer in a hooded robe seen from behind walks down a dark tunnel toward a blinding bright ring entrance, thick smoke, blue and yellow haze lights, cinematic legend moment. Face not visible or deep in shadow. Natural anatomy, exactly two arms, hands hidden or relaxed. No text, letters, numbers, logos, flags with writing, Olympic rings or watermarks."
+  }
+ ]
+}

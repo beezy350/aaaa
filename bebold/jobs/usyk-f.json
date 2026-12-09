@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "U9c",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Inside a boxing ring before the fight, camera at shoulder height directly behind a pale-skinned Eastern European boxer with a shaved head and blue and yellow trunks; we only see the back of his head and his back, no face. Across the ring, about three meters away, stands his opponent: a normal tall heavyweight boxer, only about half a head taller and a bit broader, realistic size, standing in his corner with gloves down, his face in deep shadow under the arena lights. Referee out of focus, light smoke, packed arena behind. Realistic human proportions. Natural anatomy, each person has exactly two arms, boxing gloves on. No text, letters, numbers, logos or watermarks."
+  }
+ ]
+}

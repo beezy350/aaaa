@@ -1,0 +1,81 @@
+{
+ "job": "usyk-c",
+ "results": [
+  {
+   "name": "U9",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 141,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 141
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1513
+   }
+  },
+  {
+   "name": "U10",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 139,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 139
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1511
+   }
+  },
+  {
+   "name": "U11",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 137,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 137
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1509
+   }
+  },
+  {
+   "name": "U12",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 137,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 137
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1509
+   }
+  }
+ ]
+}

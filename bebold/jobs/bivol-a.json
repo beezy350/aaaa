@@ -1,0 +1,53 @@
+{
+ "images": [
+  {
+   "name": "B1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A 6-year-old boy seen from behind sitting on a worn carpet in a small 1990s Central Asian apartment, glowing old CRT television in front of him showing a blurry martial-arts fight scene, warm lamp light, dust in the air. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B2",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A small 1990s Central Asian town at dusk, low Soviet apartment blocks and poplar trees, snowy Tian Shan mountains rising behind, a lone boy walking on a dirt road seen from behind, golden light. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B3",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A big, strong 6-year-old boy seen from behind standing in the doorway of an old Soviet-era children's boxing school, oversized red gloves hanging from his neck, worn ring and heavy bags inside, light shafts through tall windows. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B4",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Winter railway platform in early 2000s Saint Petersburg, a family seen from behind with old suitcases, an 11-year-old boy holding a sports bag, steam from the train, soft snow, cold blue light. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B5",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An amateur boxing ring in a modest sports hall, a teenage boxer seen from behind in a red singlet and red headgear raising one glove after a win, referee out of focus, warm overhead lights. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B6",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A young professional boxer seen from behind in a black hooded robe walking through a dark corridor toward a bright arena entrance, smoke, his trainer's silhouette beside him. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B7",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Inside a huge sold-out arena, low angle from directly behind a fair-skinned boxer with short dark hair and a strong athletic build in dark trunks facing a stocky opponent across the ring whose face is in deep shadow under the lights, smoke, tension before the bell. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

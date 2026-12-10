@@ -1,0 +1,138 @@
+{
+ "job": "bivol-b",
+ "results": [
+  {
+   "name": "B8",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 152,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 152
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1524
+   }
+  },
+  {
+   "name": "B9",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 138,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 138
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1510
+   }
+  },
+  {
+   "name": "B10",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 158,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 158
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1530
+   }
+  },
+  {
+   "name": "B11",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 156,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 156
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1528
+   }
+  },
+  {
+   "name": "B12",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 133,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 133
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1505
+   }
+  },
+  {
+   "name": "B13",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 145,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 145
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1517
+   }
+  },
+  {
+   "name": "B14",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 146,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 146
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1518
+   }
+  }
+ ]
+}

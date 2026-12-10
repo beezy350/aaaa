@@ -1,0 +1,10 @@
+{
+ "images": [
+  {
+   "name": "d20",
+   "engine": "cloudflare",
+   "size": "1024x1280",
+   "prompt": "Cinematic photorealistic film still, dramatic moody lighting, volumetric haze, deep shadows, teal and amber color grade, fine film grain, shallow depth of field. A vintage gold championship boxing belt with no writing resting on an old wooden stool in an empty ring corner, single spotlight from above, dust in the air, nostalgic 1990s mood. No people, no text, no letters, no logos, no watermark."
+  }
+ ]
+}

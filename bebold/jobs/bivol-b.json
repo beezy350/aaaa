@@ -1,0 +1,53 @@
+{
+ "images": [
+  {
+   "name": "B8",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Center of the ring after a fight, seen from behind: a fair-skinned boxer with short dark hair and a strong athletic build having his arm raised by a referee, confetti, camera flashes, the opponent a dark blurred silhouette walking away. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B9",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A boxer seen from behind sitting alone on the corner stool in an empty arena after the crowd has left, towel over his head, shoulders down, single spotlight, quiet defeat. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B10",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Dawn in winter Saint Petersburg, a fair-skinned boxer with short dark hair and a strong athletic build in a dark hoodie running alone along a frozen river embankment, seen from behind, breath steam, snow falling, cold blue light with a warm sunrise on the horizon. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a fair-skinned boxer with short dark hair and a strong athletic build seen from directly behind standing in the center of a ring holding four plain gold championship belts, two over each shoulder, arms relaxed at his sides with gloves on, arena lights, gold confetti. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An empty modern boxing arena the night before a big fight, ring glowing under a bank of lights, empty seats in darkness, light haze, anticipation. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a fair-skinned boxer with short dark hair and a strong athletic build seen from the side in silhouette shadowboxing in a dark gym, sharp backlight from a window, sweat spray in the light, motion. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B14",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a fair-skinned boxer with short dark hair and a strong athletic build in a black hooded robe seen from behind walking down an aisle toward the bright ring through smoke, crowd as glowing bokeh, legendary moment. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

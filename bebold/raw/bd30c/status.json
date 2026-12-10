@@ -1,0 +1,12 @@
+{
+ "job": "bd30c",
+ "results": [
+  {
+   "name": "d20",
+   "quality": "medium",
+   "ok": true,
+   "model": "cf/flux-2-klein-4b",
+   "usage": null
+  }
+ ]
+}

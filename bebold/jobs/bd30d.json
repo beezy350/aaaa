@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "name": "d09",
+   "engine": "cloudflare",
+   "size": "1024x1280",
+   "prompt": "Cinematic photorealistic film still, dramatic moody lighting, volumetric haze, deep shadows, teal and amber color grade, fine film grain, shallow depth of field. A single small boy with a backpack walking alone toward the open doorway of an old boxing gym at sunset, seen from directly behind, red boxing gloves tied to his backpack, long shadow, bare concrete walls. Plain bare walls with no posters, no signs, no paper, no calendars. No text, no letters, no numbers, no logos, no watermark. No faces visible."
+  },
+  {
+   "name": "d13",
+   "engine": "cloudflare",
+   "size": "1024x1280",
+   "prompt": "Cinematic photorealistic film still, dramatic moody lighting, volumetric haze, deep shadows, teal and amber color grade, fine film grain, shallow depth of field. An old worn leather heavy bag hanging on a chain in a gritty empty boxing gym at dawn, cold light through a high window, chalk dust in the air, bare brick wall. Plain bare walls with no posters, no signs, no paper, no calendars. No text, no letters, no numbers, no logos, no watermark. No faces visible."
+  },
+  {
+   "name": "d21",
+   "engine": "cloudflare",
+   "size": "1024x1280",
+   "prompt": "Cinematic photorealistic film still, dramatic moody lighting, volumetric haze, deep shadows, teal and amber color grade, fine film grain, shallow depth of field. A single boy boxer seen from behind standing at the ring ropes, gloves held together in front of him respectfully, empty gym with bare walls, warm window light. Plain bare walls with no posters, no signs, no paper, no calendars. No text, no letters, no numbers, no logos, no watermark. No faces visible."
+  }
+ ]
+}

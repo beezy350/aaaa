@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "U15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A pale-skinned Eastern European heavyweight boxer with a shaved head seen from directly behind, walking down the aisle toward a brightly lit boxing ring in a packed stadium at night, wearing a military-style green camouflage ring-walk jacket with the hood down, blue and yellow trunks below, gloves on, his team silhouetted behind him, thick smoke, spotlights, crowd as glowing phone-light bokeh, blue and yellow stage lights. Face not visible. Natural anatomy, exactly two arms. No text, letters, numbers, logos, flags or watermarks."
+  }
+ ]
+}

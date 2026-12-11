@@ -1,0 +1,138 @@
+{
+ "job": "dus-a",
+ "results": [
+  {
+   "name": "D1",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 155,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 155
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1527
+   }
+  },
+  {
+   "name": "D2",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 151,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 151
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1523
+   }
+  },
+  {
+   "name": "D3",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 150,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 150
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1522
+   }
+  },
+  {
+   "name": "D4",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 139,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 139
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1511
+   }
+  },
+  {
+   "name": "D5",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 156,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 156
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1528
+   }
+  },
+  {
+   "name": "D6",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 131,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 131
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1503
+   }
+  },
+  {
+   "name": "D8",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 154,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 154
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1526
+   }
+  }
+ ]
+}

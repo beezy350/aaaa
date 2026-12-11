@@ -1,0 +1,24 @@
+{
+ "job": "navy-camo",
+ "results": [
+  {
+   "name": "N1",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 170,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 170
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1542
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "images": [
+  {
+   "name": "D9",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Two gold medals with blue ribbons and one silver championship belt laid on dark wood, soft spotlight, bokeh, plain designs with no text. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "D10",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a small, lean Central Asian boxer with short black hair and a light flyweight build seen from the side in silhouette shadowboxing in a southpaw stance in a dark gym, sharp window backlight, calm and precise, sweat in the light. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "D11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Packed Istanbul arena at night, low angle from directly behind a small, lean Central Asian boxer with short black hair and a light flyweight build in dark trunks facing a taller Filipino opponent whose face is in shadow across the ring, smoke and lights, tension. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "D12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Dramatic boxing moment: a small, lean Central Asian boxer with short black hair and a light flyweight build seen from behind down on one knee on the canvas with one glove touching the mat, referee counting beside him, crowd blurred, harsh overhead light. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "D13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Center of the ring after a win, a small, lean Central Asian boxer with short black hair and a light flyweight build seen from behind with his arm raised by the referee, a championship belt over his shoulder, gold confetti, camera flashes. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "D15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a small, lean Central Asian boxer with short black hair and a light flyweight build in a white and gold hooded ring-walk robe seen from behind walking down a smoky aisle toward a bright ring, crowd phone lights glowing. Face not visible or in deep shadow. Natural anatomy, exactly two arms, hands relaxed or in gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "images": [
+  {
+   "name": "z1",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A lone ancient Chinese strategist in flowing robes seen from behind on a misty mountain path at dawn, looking down at distant armies in the valley. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "z2",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. An ancient Chinese courtier in robes bowing with a polite smile in a palace hall, his long sleeve hiding something, shadows behind him. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "z3",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. Two ancient Chinese warlords on horseback clashing in the distance while a third figure watches calmly from a hilltop pavilion. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "z4",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. An ancient Chinese general resting under a pine tree drinking tea while an exhausted enemy army marches in the far distance through dust. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "z5",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. Ancient Chinese soldiers beating huge war drums on the east wall of a fortress at night while shadows of troops slip silently over the west wall. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "z6",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A fierce tiger walking down from a misty mountain toward a valley where hunters wait hidden in tall reeds. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "z7",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A small boat with a lone figure rowing away across a calm misty river at sunset, a burning fortress far behind. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "z8",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A single ancient Chinese scholar's empty chair and a game board of black and white stones beside a window with bamboo, quiet contemplation. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "j1",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A lone samurai in armor seen from behind standing on a hill beneath a cherry tree at dusk, looking toward a distant castle. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "j2",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A samurai kneeling alone in a quiet temple courtyard at night under a lantern, back straight, moonlight. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "j3",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A samurai seen from behind walking calmly toward a much larger enemy force across a snowy field. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "j4",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A samurai offering his straw cloak to an old traveler on a rainy mountain road. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "j5",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. Two samurai bowing deeply to each other before a duel in a bamboo grove, swords sheathed. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "j6",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A samurai standing alone on a bridge under falling cherry blossoms, his sword sheathed, calm and upright, seen from the side. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "j7",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A samurai's helmet and sheathed sword resting on a wooden stand in an empty dojo with morning light. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  },
+  {
+   "name": "j8",
+   "engine": "cloudflare",
+   "size": "1024x1152",
+   "prompt": "Traditional East Asian ink wash painting (sumi-e) on warm cream rice paper, expressive black ink brush strokes with soft grey washes, one restrained touch of muted vermilion, generous empty paper space, museum-quality masterpiece, delicate and poetic. A solitary samurai seen from behind watching the sunrise over Mount Fuji from a cliff edge. No text, no calligraphy, no letters, no seal stamps, no red blobs, no signatures, no watermark. Hands hidden or not shown. Figures small, faces not detailed."
+  }
+ ]
+}

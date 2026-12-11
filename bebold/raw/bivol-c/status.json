@@ -1,0 +1,62 @@
+{
+ "job": "bivol-c",
+ "results": [
+  {
+   "name": "B7c",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 179,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 179
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1551
+   }
+  },
+  {
+   "name": "B8c",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 178,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 178
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1550
+   }
+  },
+  {
+   "name": "B12c",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 127,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 127
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1499
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "name": "B7c",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Inside a huge sold-out arena, low angle from directly behind a fair-skinned boxer with short dark hair and a strong athletic build in dark trunks (we see only his back and the back of his head), facing across the ring a stocky fair-skinned Latino opponent with short copper-red hair and a short red beard, pale skin, his face partly in shadow, standing in his corner in white-gold trunks, smoke, tension before the bell. Natural anatomy, each person has exactly two arms, gloves on. No text, letters, numbers, logos, flags or watermarks.",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536"
+  },
+  {
+   "name": "B8c",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Center of the ring after a fight, seen from behind: a fair-skinned boxer with short dark hair and a strong athletic build (back of head only) having his arm raised by a referee in a blue shirt, gold confetti, camera flashes; in the background a stocky fair-skinned Latino opponent with short copper-red hair and a short red beard, pale skin, his face partly in shadow walks away disappointed, slightly out of focus. Natural anatomy, each person has exactly two arms, gloves on. No text, letters, numbers, logos, flags or watermarks.",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536"
+  },
+  {
+   "name": "B12c",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A completely empty modern boxing arena the night before a big fight, the ring glowing under a bank of lights, rows of empty seats in darkness, light haze, anticipation. No people at all. Natural anatomy, each person has exactly two arms, gloves on. No text, letters, numbers, logos, flags or watermarks.",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536"
+  }
+ ]
+}

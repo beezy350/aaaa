@@ -28,6 +28,7 @@ def grad_mask():
 
 
 GRAD = None
+EN = []
 
 
 def shade(im):
@@ -278,9 +279,24 @@ def build_sfx(scenes, shots, timeline, D, path, subs=(), SR=44100):
     sf.write(path, mix[: int(D * SR)], SR)
 
 
+def captions2(im, uz, en):
+    """Uzbek line(s) in white with the English translation under it in smaller yellow, one dark box."""
+    if not uz: return im
+    d = ImageDraw.Draw(im); fu, fe = F(MONT, 42, 800), F(MONT, 34, 600)
+    lu = wrap(uz, fu, 940, d); le = wrap(en, fe, 940, d) if en else []
+    h = len(lu) * 54 + (12 + len(le) * 44 if le else 0); y1 = 1800; y0 = y1 - h
+    box = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(box).rounded_rectangle([40, y0 - 26, W - 40, y1 + 22], radius=18, fill=(0, 0, 0, 165))
+    im.alpha_composite(box); d = ImageDraw.Draw(im); y = y0 + 27
+    for l in lu: d.text((W / 2, y), l, font=fu, fill=WHT + (255,), anchor="mm"); y += 54
+    if le: y += 7
+    for l in le: d.text((W / 2, y), l, font=fe, fill=(255, 205, 60, 255), anchor="mm"); y += 44
+    return im
+
+
 def main(spec_path, vdir, froot, out):
     spec = json.load(open(spec_path)); scenes = spec["scenes"]
     tim = json.load(open(spec["timing"])); timeline = tim["timeline"]; sub = tim["subs"]; D = tim["dur"]
+    global EN; EN = json.load(open(spec["subs_en"])) if spec.get("subs_en") else []
     tmp = tempfile.mkdtemp()
     shots = []
     for i, sc in enumerate(scenes):
@@ -302,8 +318,10 @@ def main(spec_path, vdir, froot, out):
         PANELS[sc["kind"]](im, sc, lt, dur)
         if lt < 0.1 and k > 0:
             im.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(110 * (1 - lt / 0.1)))))
-        cap = next((s for (s0, s1, s) in sub if s0 - 0.05 <= tt < s1 + 0.25), "")
-        im = B.captions(im, cap, tt)
+        ci = next((i for i, (s0, s1, s) in enumerate(sub) if s0 - 0.05 <= tt < s1 + 0.25), None)
+        if ci is None: pass
+        elif EN: im = captions2(im, sub[ci][2], EN[ci] if ci < len(EN) else "")
+        else: im = B.captions(im, sub[ci][2], tt)
         d = ImageDraw.Draw(im)
         d.rectangle([0, H - 12, W * tt / D, H], fill=RED + (255,))
         d.text((W - 60, 150), "@BOXING_DADY", font=F(MONT, 28, 800), fill=(255, 255, 255, 150), anchor="rm")

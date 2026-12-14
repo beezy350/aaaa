@@ -22,7 +22,7 @@ add(21.0, {'p0': [-3.2, 4.6, 0.6], 'p1': [-2.8, 4.2, 0.5], 'l0': [0.3, 0, 0], 'f
 # 7 pendulum: slow motion side view, step in - jab - step out
 add(7.4, {'p0': [0, 1.2, 2.5], 'p1': [-0.15, 1.2, 2.3], 'l0': [-0.15, 1.0, 0], 'fov0': 50, 'ease': 'lin'}, speed=0.35)
 # 8 quote: close on Bivol bouncing
-add(37.0, {'p0': [0.6, 1.55, 1.5], 'p1': [0.4, 1.5, 1.3], 'l0': [-0.6, 1.4, 0], 'fov0': 40}, speed=0.6)
+add(37.0, {'p0': [-0.4, 1.45, -2.2], 'p1': [-0.2, 1.45, -2.0], 'l0': [-0.25, 1.3, 0], 'fov0': 46}, speed=0.6)
 # 9 science: low angle, 0.3x: hook, Smith's right hand, slip, liver
 add(16.6, {'p0': [-0.2, 0.75, 2.2], 'p1': [0.1, 0.8, 2.0], 'l0': [0, 1.3, 0], 'fov0': 50, 'ease': 'lin'}, speed=0.3)
 # 10 distance: from behind Smith, his zone, Bivol always just outside
@@ -32,13 +32,13 @@ add(27.9, {'p0': [-0.4, 3.3, -2.7], 'p1': [-0.2, 3.0, -2.5], 'l0': [0.0, 0.85, 0
 # 12 R7/R12: low angle, right hand lands, Smith's legs dip
 add(34.0, {'p0': [-0.7, 0.9, -2.4], 'p1': [-0.5, 0.9, -2.2], 'l0': [0.1, 1.3, 0], 'fov0': 58, 'shake': 0.02, 'ease': 'lin'}, speed=0.8)
 # 13 pros: hero orbit through the 1-2-3
-add(12.0, {'p0': [0.2, 1.15, -2.1], 'p1': [-1.6, 1.25, -1.9], 'l0': [-0.4, 1.25, 0], 'fov0': 46, 'ease': 'lin'})
+add(12.0, {'p0': [0.1, 1.2, -2.4], 'p1': [-1.1, 1.3, -2.2], 'l0': [-0.2, 1.2, 0], 'fov0': 46, 'ease': 'lin'})
 # 14 cons: Smith pressing, Bivol giving ground - high over Smith's shoulder
 add(23.0, {'p0': [1.9, 2.4, 1.2], 'p1': [1.6, 2.2, 0.9], 'l0': [-0.6, 1.0, 0], 'fov0': 44, 'ease': 'lin'})
 # 15 son's footage (not rendered in 3D)
 add(0, {'p0': [0, 1.3, 2.5], 'l0': [0, 1, 0], 'fov0': 50}); S[-1]['dur'] = 0.5
 # 16 quote: backlit, slow
-add(43.5, {'p0': [-0.5, 1.4, -2.2], 'p1': [-0.3, 1.45, -2.0], 'l0': [-0.5, 1.35, 0], 'fov0': 40}, speed=0.6)
+add(43.5, {'p0': [-0.5, 1.4, -2.2], 'p1': [-0.3, 1.45, -2.0], 'l0': [-0.2, 1.3, 0], 'fov0': 46}, speed=0.6)
 # 17 CTA: face-off orbit
 add(40.0, {'p0': [-1.3, 1.45, 2.4], 'p1': [-0.5, 1.5, 2.6], 'l0': [0.15, 1.3, 0], 'fov0': 50, 'ease': 'lin'})
 json.dump(S, open('shots2.json', 'w'), indent=1)

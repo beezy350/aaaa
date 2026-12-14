@@ -1,0 +1,39 @@
+{
+ "images": [
+  {
+   "name": "S1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Inside a huge dark arena under a bank of ring lights, low angle from behind a fair-skinned boxer with short dark hair and an athletic build wearing silver trunks, facing a noticeably taller, longer-armed pale-skinned opponent with short dark hair in black trunks with a gold waistband across the ring, both with gloves up, haze in the light beams. The opponent is backlit so his face is in shadow. Natural anatomy, exactly two arms and two legs per person, hands in boxing gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "S2",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Extreme close-up at canvas level of a boxer's feet in black boxing shoes up on the balls of the feet mid-bounce on a dark blue ring canvas, one heel lifted, rim light, dust particles in the light, motion blur on the feet. Only feet and lower legs visible. Natural anatomy, exactly two arms and two legs per person, hands in boxing gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "S3",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Close-up from the side of a single straight jab fully extended, a silver-and-white boxing glove sharp in focus at the end of a long arm, the opponent behind blurred and out of reach, sweat droplets frozen in the light, dark arena background. Natural anatomy, exactly two arms and two legs per person, hands in boxing gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "S4",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A boxer pinned against the ring ropes in a corner, covering up with gloves high, while a heavy pressure fighter leans in throwing a body punch, both seen from behind and the side in silhouette against bright ring lights, faces not visible. Natural anatomy, exactly two arms and two legs per person, hands in boxing gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "S5",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A very tall pale-skinned boxer with short dark hair seen from directly behind, wearing black trunks with a gold waistband, standing in his corner of a ring under bright lights before the bell, long arms hanging, huge crowd blurred beyond. Face not visible. Natural anatomy, exactly two arms and two legs per person, hands in boxing gloves. No text, letters, numbers, logos, flags, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

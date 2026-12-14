@@ -12,7 +12,7 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 - Days 6-12 of the batch already hold the 7 PM slot Dec 14-20; features start Mon Dec 21.
 
 ## Topic queues (log every used topic in content_log.json; never repeat)
-- Biographies: Hasanboy Dusmatov (images + voice already made Dec 11, not posted yet: finish it first), Israil Madrimov (script ready, see below), Bakhodir Jalolov, Ruslan Chagaev, Artur Beterbiev, Shakhram Giyasov, Murodjon Akhmadaliev, Terence Crawford, Naoya Inoue, Canelo Alvarez. Already posted: Usyk (Dec 9), Bivol (Dec 11). Pacquiao edit was made Dec 6-8; skip him.
+- Biographies: Israil Madrimov first (script ready, see below), Bakhodir Jalolov, Ruslan Chagaev, Artur Beterbiev, Shakhram Giyasov, Murodjon Akhmadaliev, Terence Crawford, Naoya Inoue, Canelo Alvarez. Already posted: Usyk (Dec 9), Bivol (Dec 11), Hasanboy Dusmatov (owner posted it himself). Pacquiao edit was made Dec 6-8; skip him.
 - Legend breakdowns: Mike Tyson, Lennox Lewis, Andre Ward, Bernard Hopkins, Zab Judah, Kostya Tszyu, then Floyd Mayweather, Manny Pacquiao, Roy Jones Jr, Marvin Hagler.
 - Madrimov script: Claude Doc "Boxing Dady: Madrimov biography and Bivol vs Smith breakdown" (verified facts table inside).
 

@@ -38,3 +38,9 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 4. Cover photo: freely licensed Wikimedia Commons photo via bebold/commons_jobs/<name>.json (fetch-commons workflow, meta.json holds licence + author). Credit line in the caption.
 5. Render: tools/boxingdady/viralbio.py <slides_dir> lines_uz.txt <voice_dir> out.mp4 with env like tools/boxingdady/env.sh (HOOK_TXT, CTA, CALL number callouts, SFX from janob-voice- voice/sfx/). Needs fonts in /home/claude/fonts (anton.ttf, barlow800.ttf) and /home/claude/models/midas_small.onnx (MiDaS v2.1 small).
 6. QA: watch frames at 1 fps, check voice vs subtitles, then post as Instagram reel (metadata.instagram {type: reel, shouldShareToFeed: true}) with caption like the Usyk post: 2-4 line hook story, "oxirigacha ko'ring", one comment question, follow line, 5 hashtags, photo credit + "Videodagi tasvirlar sun'iy intellekt yordamida yaratilgan."
+
+## Default subscribe line (ALWAYS use this recording, never generate a new one)
+- Audio: bebold/boxingdady/assets/obuna_cta_boxing_daddy.wav (owner's own ElevenLabs voice, approved Dec 14 2026)
+- Source: Janob-Voice- voice/eleven_out/2026-12-07_dady_variants/s1_1.wav
+- Text: "Boshqa chempionlar hikoyalari uchun Boxing Dady sahifasiga obuna bo'ling." ("Dady" pronounced like English "Daddy")
+- Do NOT use the Pacquiao recording (2026-12-07_pacquiao_janob_uz/s16_1.wav): it says "Dedi".

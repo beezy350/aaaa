@@ -43,3 +43,7 @@ add(43.5, {'p0': [-0.5, 1.4, -2.2], 'p1': [-0.3, 1.45, -2.0], 'l0': [-0.2, 1.3, 
 add(40.0, {'p0': [-1.3, 1.45, 2.4], 'p1': [-0.5, 1.5, 2.6], 'l0': [0.15, 1.3, 0], 'fov0': 50, 'ease': 'lin'})
 json.dump(S, open('shots2.json', 'w'), indent=1)
 print(len(S))
+# 18 outro: slow face-off orbit behind the follow card
+S.append({'dur': 6.6, 't0': 46.5, 'speed': 0.7, 'cam': {'p0': [-0.9, 1.5, -2.6], 'p1': [0.9, 1.5, -2.6], 'l0': [0, 1.3, 0], 'fov0': 50, 'ease': 'lin'}})
+json.dump(S, open('shots2.json', 'w'), indent=1)
+print('with outro', len(S))

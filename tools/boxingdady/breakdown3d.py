@@ -8,7 +8,7 @@ data panel low in frame, Uzbek captions at the bottom.
 Scene kinds (spec3d.json "scenes"[i]["kind"]): title, scores, bars, chips, tape, steps, quote, science,
 list, cta, video.  Every scene may have: small, big, accent, acol, title2 ([t, small, big, accent]).
 """
-import json, os, subprocess, sys, tempfile
+import json, math, os, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -293,6 +293,48 @@ def captions2(im, uz, en):
     return im
 
 
+def follow_pill(im, t, x1=None, y=200, label="🔔 OBUNA BO'LING"):
+    """small reminder pill under the handle; t = seconds since it appeared (3.2 s life)."""
+    a = max(0.0, min(1.0, t / 0.25)) * max(0.0, min(1.0, (3.2 - t) / 0.35))
+    if a <= 0: return
+    d = ImageDraw.Draw(im); f = F(MONT, 30, 800); lab = "OBUNA BO'LING"
+    w = d.textlength(lab, font=f) + 90; x1 = x1 or W - 50; x0 = x1 - w; sc = 1 + 0.06 * max(0, 1 - abs(t - 0.6) / 0.3)
+    yy = y + (1 - a) * -20
+    d.rounded_rectangle([x0, yy, x1, yy + 58 * sc], radius=29, fill=RED + (int(240 * a),))
+    bx, by = x0 + 34, yy + 29 * sc   # little bell
+    d.pieslice([bx - 13, by - 15, bx + 13, by + 13], 180, 360, fill=WHT + (int(255 * a),)); d.rectangle([bx - 13, by - 1, bx + 13, by + 7], fill=WHT + (int(255 * a),))
+    d.ellipse([bx - 4, by + 8, bx + 4, by + 15], fill=WHT + (int(255 * a),))
+    d.text((x0 + 60 + (w - 60) / 2 - 10, yy + 29 * sc), lab, font=f, fill=WHT + (int(255 * a),), anchor="mm")
+
+
+def outro(im, t, od, cfg):
+    im = shade(im); im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 90))); d = ImageDraw.Draw(im)
+    title(im, "BOSHQA CHEMPIONLAR HIKOYALARI UCHUN", "@BOXING_DADY", "@BOXING_DADY", RED, t, y=420)
+    # follow button: pops in, gets tapped, turns to "followed"
+    a = pop(t, 0.6, 0.3); tap = 2.6
+    if a > 0:
+        f = F(ANTON, 76); done = t > tap + 0.12
+        lab = "OBUNA BO'LDINGIZ" if done else "OBUNA BO'LING"
+        if done: f = F(ANTON, 64)
+        w = 640; x0 = (W - w) / 2; y0 = 790; sc = 1 + (0.05 * math.sin((t - 0.6) * 6) if t < tap else 0) - (0.06 if tap < t < tap + 0.12 else 0)
+        ww, hh = w * sc, 140 * sc; cx = W / 2
+        d.rounded_rectangle([cx - ww / 2, y0 + (140 - hh) / 2, cx + ww / 2, y0 + (140 + hh) / 2], radius=70, fill=((255, 255, 255) if done else RED) + (int(250 * a),))
+        if done:
+            d.text((cx + 30, y0 + 70), lab, font=F(MONT, 50, 800), fill=RED + (255,), anchor="mm")
+            tw_ = d.textlength(lab, font=F(MONT, 50, 800)); kx = cx + 30 - tw_ / 2 - 50
+            d.line([(kx - 16, y0 + 70), (kx - 4, y0 + 84), (kx + 18, y0 + 54)], fill=RED + (255,), width=9, joint="curve")
+        else: d.text((cx, y0 + 70), lab, font=f, fill=WHT + (int(255 * a),), anchor="mm")
+        if tap <= t < tap + 0.6:   # tap ripple
+            u = (t - tap) / 0.6; r = 40 + 160 * u
+            d.ellipse([cx + 150 - r, y0 + 95 - r, cx + 150 + r, y0 + 95 + r], outline=WHT + (int(220 * (1 - u)),), width=6)
+        if t < tap + 0.5:   # finger dot
+            fx, fy = cx + 150 + 120 * max(0, 1 - (t - 1.6) / 1.0) if t < tap else cx + 150, y0 + 95 + 120 * max(0, 1 - (t - 1.6) / 1.0) if t < tap else y0 + 95
+            if t > 1.4: d.ellipse([fx - 30, fy - 30, fx + 30, fy + 30], fill=(255, 255, 255, 170), outline=(0, 0, 0, 120), width=3)
+    text(d, (W / 2, 1540), "LAYK · IZOH · SAQLASH", F(ANTON, 58), YEL, alpha=pop(t, 3.0), img=im)
+    if cfg.get("uz") and t > 0.3: im = captions2(im, cfg["uz"], cfg.get("en", ""))
+    return im
+
+
 def main(spec_path, vdir, froot, out):
     spec = json.load(open(spec_path)); scenes = spec["scenes"]
     tim = json.load(open(spec["timing"])); timeline = tim["timeline"]; sub = tim["subs"]; D = tim["dur"]
@@ -304,12 +346,20 @@ def main(spec_path, vdir, froot, out):
         else: shots.append(Shot(os.path.join(froot, str(i))))
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"{tmp}/v.mp4"], stdin=subprocess.PIPE)
-    n = int(D * FPS); k = 0
+    OUT = spec.get("outro"); od = OUT["dur"] if OUT else 0.0
+    oshot = Shot(os.path.join(froot, str(OUT["shot"]))) if OUT else None
+    nudges = spec.get("nudges", [])
+    n = int((D + od) * FPS); k = 0
     lim = int(os.environ.get("ONLY_FRAMES", "0"))
     for fi in range(n):
         tt = fi / FPS
-        while k < len(timeline) - 1 and tt >= timeline[k][1]: k += 1
         if lim and fi % lim: continue
+        if tt >= D:   # follow card
+            im = outro(oshot.frame(tt - D), tt - D, od, OUT); d = ImageDraw.Draw(im)
+            d.rectangle([0, H - 12, W, H], fill=RED + (255,))
+            if lim: im.convert("RGB").save(f"{out}_f{fi:05d}.jpg", quality=85); continue
+            p.stdin.write(im.convert("RGB").tobytes()); continue
+        while k < len(timeline) - 1 and tt >= timeline[k][1]: k += 1
         a, b = timeline[k]; sc = scenes[k]; dur = b - a; lt = tt - a
         im = shots[k].frame(lt / dur, dur) if sc["kind"] == "video" else shots[k].frame(lt)
         im = shade(im)
@@ -325,6 +375,8 @@ def main(spec_path, vdir, froot, out):
         d = ImageDraw.Draw(im)
         d.rectangle([0, H - 12, W * tt / D, H], fill=RED + (255,))
         d.text((W - 60, 150), "@BOXING_DADY", font=F(MONT, 28, 800), fill=(255, 255, 255, 150), anchor="rm")
+        for t0n in nudges:
+            if t0n <= tt < t0n + 3.2: follow_pill(im, tt - t0n)
         if lim: im.convert("RGB").save(f"{out}_f{fi:05d}.jpg", quality=85); continue
         p.stdin.write(im.convert("RGB").tobytes())
         if fi % 600 == 0: print(f"frame {fi}/{n}", flush=True)
@@ -342,7 +394,10 @@ def main(spec_path, vdir, froot, out):
     inputs = ["-i", voice, "-i", boom, "-i", sfx]; fc = "[2]adelay=0|0[b0];[3]volume=0.55[fx];"; mix = "[1][b0][fx]"; idx = 4
     for (s0, _) in timeline[1:]:
         ms = max(0, int((s0 - 0.35) * 1000)); inputs += ["-i", whoosh]; fc += f"[{idx}]adelay={ms}|{ms},volume=0.6[w{idx}];"; mix += f"[w{idx}]"; idx += 1
-    fc += f"{mix}amix=inputs={idx - 1}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5[a]"
+    if OUT:
+        ms = int((D + OUT.get("voice_at", 0.35)) * 1000); inputs += ["-i", OUT["wav"]]; fc += f"[{idx}]aresample=44100,volume={OUT.get('gain', 1.0)},adelay={ms}|{ms}[ov];"; mix += "[ov]"; idx += 1
+        ms = int((D + 2.6) * 1000); inputs += ["-i", whoosh]; fc += f"[{idx}]adelay={ms}|{ms},volume=0.5[tp];"; mix += "[tp]"; idx += 1
+    fc += f"{mix}amix=inputs={idx - 1}:normalize=0:duration=longest,atrim=0:{D + od:.3f},loudnorm=I=-15:TP=-1.5[a]"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{tmp}/v.mp4"] + inputs + ["-filter_complex", fc, "-map", "0:v", "-map", "[a]",
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
     print("done", D)

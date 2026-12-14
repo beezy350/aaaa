@@ -6,8 +6,12 @@
   "Oleksandr Usyk": "2026-12-09 (Reel)",
   "Dmitry Bivol": "2026-12-11 (Reel)",
   "Manny Pacquiao": "2026-12-08 (edit made; skip)",
-  "Hasanboy Dusmatov": "posted by owner (Dec 2026)"
+  "Hasanboy Dusmatov": "posted by owner (Dec 2026)",
+  "Israil Madrimov": "planned Wed 2026-12-16 7 PM"
  },
  "legends": {},
- "batch_next_day": 13
+ "batch_next_day": 13,
+ "batch_sundays": {
+  "2026-12-27": "day 8 (already in Buffer)"
+ }
 }

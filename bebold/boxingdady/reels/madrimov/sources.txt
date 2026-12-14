@@ -1,0 +1,9 @@
+Madrimov biography Reel (Wed 2026-12-16 7 PM). Facts from the verified-facts table in the Claude Doc "Boxing Dady: Madrimov biography and Bivol vs Smith breakdown":
+https://en.wikipedia.org/wiki/Israil_Madrimov
+https://www.espn.com/boxing/story/_/id/40668701/why-israil-madrimov-uzbekistan-chance-shine-terence-crawford
+https://www.uzdaily.uz/en/isroil-madrimov-defeated-by-vergil-ortiz-in-12-round-bout/
+https://boxingnewsonline.net/news/israil-madrimov-pinpoints-reason-for-defeat-to-vergil-ortiz-jr-and-plans-for-a-rematch/
+https://zamin.uz/en/sport/229484-israil-madrimov-knocked-out-his-opponent-in-the-fourth-round-video.html
+https://zamin.uz/en/sport/229307-10-fights-at-humo-arena-card-headlined-by-israil-madrimov-announced.html
+Voice job: beezy350/janob-voice- voice/eleven_jobs/2026-12-14_madrimov_janob_uz.txt
+Image jobs: bebold/jobs/madrimov-a.json, madrimov-b.json; cover: bebold/commons_jobs/madrimov.json

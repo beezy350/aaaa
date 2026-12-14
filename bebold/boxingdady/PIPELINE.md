@@ -12,14 +12,14 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 - Days 6-12 of the batch already hold the 7 PM slot Dec 14-20; features start Mon Dec 21.
 
 ## Topic queues (log every used topic in content_log.json; never repeat)
-- Biographies: Hasanboy Dusmatov (images + voice already made Dec 11, not posted yet: finish it first), Israil Madrimov (script ready, see below), Bakhodir Jalolov, Hasanboy Dusmatov, Ruslan Chagaev, Artur Beterbiev, Shakhram Giyasov, Murodjon Akhmadaliev, Terence Crawford, Naoya Inoue, Canelo Alvarez. Already posted: Usyk (Dec 9), Bivol (Dec 11). Pacquiao edit was made Dec 6-8; skip him.
+- Biographies: Hasanboy Dusmatov (images + voice already made Dec 11, not posted yet: finish it first), Israil Madrimov (script ready, see below), Bakhodir Jalolov, Ruslan Chagaev, Artur Beterbiev, Shakhram Giyasov, Murodjon Akhmadaliev, Terence Crawford, Naoya Inoue, Canelo Alvarez. Already posted: Usyk (Dec 9), Bivol (Dec 11). Pacquiao edit was made Dec 6-8; skip him.
 - Legend breakdowns: Mike Tyson, Lennox Lewis, Andre Ward, Bernard Hopkins, Zab Judah, Kostya Tszyu, then Floyd Mayweather, Manny Pacquiao, Roy Jones Jr, Marvin Hagler.
 - Madrimov script: Claude Doc "Boxing Dady: Madrimov biography and Bivol vs Smith breakdown" (verified facts table inside).
 
 ## Rules
 - Latin Uzbek, natural spoken style (no robotic phrasing), ASCII apostrophe in o' g'.
 - Facts only from pages actually opened; keep each source URL in the day's sources.txt. No invented quotes.
-- No copyrighted photos (no TV, Getty, AP, other pages). Backgrounds: assets/bg*.jpg (own gym footage) only.
+- No copyrighted photos (no TV, Getty, AP, other pages). News cards and carousels use assets/bg*.jpg (own gym footage); biography Reels use AI stills + a freely licensed Commons cover.
 - Caption: hook line, 2-4 short lines, one comment question, "🔔 ... @boxing_dady", max 5 hashtags.
 - QA every image at full size: text inside frame, readable, Uzbek spelling, no overlap.
 - Buffer free plan: max 10 scheduled posts on the channel.

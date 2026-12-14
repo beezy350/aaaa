@@ -9,7 +9,7 @@ Scene kinds (spec3d.json "scenes"[i]["kind"]): title, scores, bars, chips, tape,
 list, cta, video.  Every scene may have: small, big, accent, acol, title2 ([t, small, big, accent]).
 """
 import json, os, subprocess, sys, tempfile
-import numpy as np
+import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import breakdown as B
@@ -180,10 +180,32 @@ PANELS = dict(title=p_lines, scores=p_scores, bars=p_bars, chips=p_chips, tape=p
 
 
 class Shot:
-    def __init__(self, folder): self.folder = folder; self.files = sorted(os.listdir(folder))
+    def __init__(self, folder):
+        self.folder = folder; self.files = sorted(f for f in os.listdir(folder) if f.endswith(".jpg"))
+        mp = os.path.join(folder, "marks.json"); self.marks = json.load(open(mp)) if os.path.exists(mp) else []
     def frame(self, lt):
-        i = min(len(self.files) - 1, int(lt * FPS))
+        i = min(len(self.files) - 1, int(lt * FPS)); self.i = i
         return Image.open(os.path.join(self.folder, self.files[i])).convert("RGB").resize((W, H), Image.BICUBIC).convert("RGBA")
+    def marks_now(self): return self.marks[self.i] if self.marks and self.i < len(self.marks) else []
+
+
+def draw_marks(im, marks):
+    """impact tags that track the contact point: ring + label; misses get a grey XATO tag."""
+    d = ImageDraw.Draw(im)
+    for m in marks:
+        x, y = m["x"] * W, m["y"] * H
+        if not (40 < x < W - 40 and 380 < y < 1640): continue
+        age = m["age"]; a = max(0.0, min(1.0, age / 0.06)) * max(0.0, min(1.0, (0.85 - age) / 0.3))
+        if a <= 0: continue
+        col = RED if m["hit"] else (150, 150, 158)
+        r = 34 + 50 * min(1, age / 0.25)
+        d.ellipse([x - r, y - r, x + r, y + r], outline=col + (int(230 * a),), width=5)
+        if m["hit"]: d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=WHT + (int(255 * a),))
+        lab = m["lab"] + (" ✓" if False else ""); f = F(ANTON, 50)
+        tw = d.textlength(lab, font=f) + 40; lx = min(W - tw - 30, x + 60); ly = max(400, y - 130)
+        d.line([(x + r * 0.7, y - r * 0.7), (lx, ly + 34)], fill=col + (int(220 * a),), width=4)
+        d.rounded_rectangle([lx, ly, lx + tw, ly + 68], radius=12, fill=(col if m["hit"] else (30, 30, 34)) + (int(235 * a),), outline=WHT + (int(120 * a),), width=2)
+        d.text((lx + tw / 2, ly + 34), lab, font=f, fill=WHT + (int(255 * a),), anchor="mm")
 
 
 def head(im, sc, t, D):
@@ -191,15 +213,69 @@ def head(im, sc, t, D):
     if sc["kind"] == "steps":
         steps = sc["steps"]; t0 = sc.get("intro", 0.0)
         if t < t0: title(im, sc.get("small", ""), sc.get("big", ""), sc.get("accent"), tuple(sc.get("acol", RED)), t); return
-        seg = (D - t0) / len(steps); k = min(len(steps) - 1, int((t - t0) / seg))
-        if sc.get("loop"): seg = sc["loop"]; k = int((t - t0) / seg) % len(steps)
-        lt = (t - t0) - k * seg if not sc.get("loop") else (t - t0) % seg
+        if sc.get("at"):   # explicit start time of each step, synced to the action
+            k = max(i for i, a in enumerate(sc["at"]) if t >= a) if t >= sc["at"][0] else 0; lt = t - sc["at"][k]
+        else:
+            seg = (D - t0) / len(steps); k = min(len(steps) - 1, int((t - t0) / seg)); lt = (t - t0) - k * seg
         title(im, "STEP", steps[k], steps[k], tuple(sc.get("acol", RED)) if False else RED, lt, bars=(k + 1, len(steps)))
         return
     small, big, acc = sc.get("small", ""), sc.get("big", ""), sc.get("accent"); tt = t
     for alt in sc.get("alts", []):   # [t_start, small, big, accent]
         if t >= alt[0]: small, big, acc, tt = alt[1], alt[2], alt[3], t - alt[0]
     title(im, small, big, acc, tuple(sc.get("acol", RED)), tt)
+
+
+def build_sfx(scenes, shots, timeline, D, path, subs=(), SR=44100):
+    """synthetic, royalty-free fight sound: impact thuds at every landed punch, swing whooshes, crowd bed with swells."""
+    rng = np.random.default_rng(7); n = int(D * SR) + SR; out = np.zeros(n, np.float32)
+    def pink(m):
+        w = rng.standard_normal(m).astype(np.float32); b = np.cumsum(w); b -= np.convolve(b, np.ones(400) / 400, "same"); return b / (np.abs(b).max() + 1e-6)
+    def lp(x, k):  # crude one-pole low-pass
+        y = np.empty_like(x); acc = 0.0
+        for i in range(len(x)): acc += k * (x[i] - acc); y[i] = acc
+        return y
+    def thud(k, body):
+        m = int(0.32 * SR); t = np.arange(m) / SR
+        f0 = (62 if body else 85) + 40 * np.exp(-t * 30)
+        tone = np.sin(2 * np.pi * np.cumsum(f0) / SR) * np.exp(-t * (14 if body else 20))
+        snap = rng.standard_normal(m).astype(np.float32) * np.exp(-t * 90)
+        slap = lp(snap, 0.35 if not body else 0.15)
+        return (0.9 * tone + 0.55 * slap + 0.12 * snap) * min(1.3, 0.55 + 0.5 * k)
+    def whoosh(dur=0.22, amp=0.25):
+        m = int(dur * SR); t = np.arange(m) / SR; x = rng.standard_normal(m).astype(np.float32)
+        env = np.sin(np.pi * t / dur) ** 2; k = 0.08 + 0.25 * env
+        y = np.empty_like(x); acc = 0.0
+        for i in range(m): acc += k[i] * (x[i] - acc); y[i] = acc
+        return (x - y) * env * amp * 0.6 + y * env * amp
+    def put(sig, t0):
+        i = int(t0 * SR)
+        if i < 0 or i >= n: return
+        e = min(n, i + len(sig)); out[i:e] += sig[: e - i]
+    crowd_gain = np.full(n, 0.05, np.float32)
+    for k, (sc, sh) in enumerate(zip(scenes, shots)):
+        if sc["kind"] == "video" or not getattr(sh, "marks", None): continue
+        a, b = timeline[k]; seen = set()
+        for fi, ms in enumerate(sh.marks):
+            for m in ms:
+                key = (m["lab"], round((fi / FPS) - m["age"], 2))
+                if key in seen: continue
+                seen.add(key); t0 = a + fi / FPS - m["age"]
+                if t0 < a or t0 > b: continue
+                put(whoosh(0.2 if m["hit"] else 0.28, 0.22 if m["hit"] else 0.3), t0 - 0.17)
+                if m["hit"]:
+                    put(thud(m.get("k", 1), m["lab"] == "JIGARGA"), t0)
+                    if m.get("k", 1) >= 0.9:   # crowd reacts to the big ones
+                        i0 = int(t0 * SR); L = int(1.6 * SR); env = np.sin(np.linspace(0, np.pi, L)) ** 2 * 0.16
+                        crowd_gain[i0:i0 + L] += env[: max(0, min(L, n - i0))]
+    crowd = lp(pink(n), 0.08) * crowd_gain * 1.3
+    mix = out * 0.9 + crowd
+    # duck everything under the voice: ~-10 dB while he talks, full level in the gaps
+    g = np.ones(n, np.float32)
+    for (s0, s1, _) in subs: g[max(0, int((s0 - 0.12) * SR)): int((s1 + 0.2) * SR)] = 0.32
+    w = int(0.15 * SR); g = np.convolve(g, np.ones(w, np.float32) / w, "same")
+    mix = mix * g
+    mix = mix / (np.abs(mix).max() + 1e-6) * 0.7
+    sf.write(path, mix[: int(D * SR)], SR)
 
 
 def main(spec_path, vdir, froot, out):
@@ -221,6 +297,7 @@ def main(spec_path, vdir, froot, out):
         a, b = timeline[k]; sc = scenes[k]; dur = b - a; lt = tt - a
         im = shots[k].frame(lt / dur, dur) if sc["kind"] == "video" else shots[k].frame(lt)
         im = shade(im)
+        if sc["kind"] != "video": draw_marks(im, shots[k].marks_now())
         head(im, sc, lt, dur)
         PANELS[sc["kind"]](im, sc, lt, dur)
         if lt < 0.1 and k > 0:
@@ -243,9 +320,10 @@ def main(spec_path, vdir, froot, out):
     whoosh, boom = f"{tmp}/wh.wav", f"{tmp}/bm.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anoisesrc=d=0.6:c=pink:a=0.5:r=44100", "-af", "bandpass=f=1600:w=1400,afade=t=in:d=0.4:curve=exp,afade=t=out:st=0.4:d=0.2,volume=0.5", whoosh], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "aevalsrc='0.9*sin(2*PI*(40+80*exp(-9*t))*t)*exp(-3*t)':s=44100:d=1.6", "-af", "lowpass=f=800,volume=0.8", boom], check=True)
-    inputs = ["-i", voice, "-i", boom]; fc = "[2]adelay=0|0[b0];"; mix = "[1][b0]"; idx = 3
+    sfx = f"{tmp}/sfx.wav"; build_sfx(scenes, shots, timeline, D, sfx, sub)
+    inputs = ["-i", voice, "-i", boom, "-i", sfx]; fc = "[2]adelay=0|0[b0];[3]volume=0.55[fx];"; mix = "[1][b0][fx]"; idx = 4
     for (s0, _) in timeline[1:]:
-        ms = max(0, int((s0 - 0.35) * 1000)); inputs += ["-i", whoosh]; fc += f"[{idx}]adelay={ms}|{ms}[w{idx}];"; mix += f"[w{idx}]"; idx += 1
+        ms = max(0, int((s0 - 0.35) * 1000)); inputs += ["-i", whoosh]; fc += f"[{idx}]adelay={ms}|{ms},volume=0.6[w{idx}];"; mix += f"[w{idx}]"; idx += 1
     fc += f"{mix}amix=inputs={idx - 1}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5[a]"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{tmp}/v.mp4"] + inputs + ["-filter_complex", fc, "-map", "0:v", "-map", "[a]",
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)

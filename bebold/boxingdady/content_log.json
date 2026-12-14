@@ -1,4 +1,12 @@
-{"news": {"2026-12-14": "Bivol def. Callum Smith UD (Dec 12)"},
- "biographies": {"Oleksandr Usyk": "2026-12-09 (Reel)"},
+{
+ "news": {
+  "2026-12-14": "Bivol def. Callum Smith UD (Dec 12)"
+ },
+ "biographies": {
+  "Oleksandr Usyk": "2026-12-09 (Reel)",
+  "Dmitry Bivol": "2026-12-11 (Reel)",
+  "Manny Pacquiao": "2026-12-08 (edit made; skip)"
+ },
  "legends": {},
- "batch_next_day": 13}
+ "batch_next_day": 13
+}

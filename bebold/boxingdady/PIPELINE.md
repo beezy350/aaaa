@@ -5,14 +5,14 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 
 ## Slots
 - 7:00 PM — feature
-  - Mon / Wed / Fri: champion biography carousel (6-8 slides)
+  - Mon / Wed / Fri: champion biography REEL in the Usyk/Bivol "viralbio" format (owner, Dec 13: no biography carousels)
   - Tue / Thu / Sat: legend fight breakdown carousel (6-8 slides)
   - Sun: next unused post from the approved 30-day batch (caps2.json + 30days/DayNN.jpg, day 13 onward)
 - 10:00 PM — daily boxing news card (single image, newscard.py)
 - Days 6-12 of the batch already hold the 7 PM slot Dec 14-20; features start Mon Dec 21.
 
 ## Topic queues (log every used topic in content_log.json; never repeat)
-- Biographies: Israil Madrimov (script ready, see below), Bakhodir Jalolov, Hasanboy Dusmatov, Ruslan Chagaev, Artur Beterbiev, Dmitry Bivol, Shakhram Giyasov, Murodjon Akhmadaliev, Terence Crawford, Naoya Inoue, Canelo Alvarez. Usyk was already posted (Dec 9).
+- Biographies: Hasanboy Dusmatov (images + voice already made Dec 11, not posted yet: finish it first), Israil Madrimov (script ready, see below), Bakhodir Jalolov, Hasanboy Dusmatov, Ruslan Chagaev, Artur Beterbiev, Shakhram Giyasov, Murodjon Akhmadaliev, Terence Crawford, Naoya Inoue, Canelo Alvarez. Already posted: Usyk (Dec 9), Bivol (Dec 11). Pacquiao edit was made Dec 6-8; skip him.
 - Legend breakdowns: Mike Tyson, Lennox Lewis, Andre Ward, Bernard Hopkins, Zab Judah, Kostya Tszyu, then Floyd Mayweather, Manny Pacquiao, Roy Jones Jr, Marvin Hagler.
 - Madrimov script: Claude Doc "Boxing Dady: Madrimov biography and Bivol vs Smith breakdown" (verified facts table inside).
 
@@ -29,3 +29,11 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 - tools/carousel.py — carousel slides (create on first use in the same visual style, then reuse)
 - daily/YYYY-MM-DD/ — that day's specs, images, sources.txt
 - Images are served from raw.githubusercontent.com/beezy350/aaaa/main/bebold/boxingdady/...
+
+## Biography Reel ("viralbio", same as Usyk and Bivol)
+1. Script: 14-16 short Uzbek lines (one per slide), hook first, verified facts only, numbers written as words for the voice; English translation per line in subs_en.txt (same sentence split).
+2. Voice: owner's ElevenLabs voice. Repo beezy350/janob-voice-: add voice/eleven_jobs/<date>_<name>_janob_uz.txt with first line `#voice=name:Janob_Uzbek model=eleven_v4 lang=uz speed=0.95 stability=0.6 style=0.1`, one line per slide; push; the eleven-voice workflow writes voice/eleven_out/<job>/s<line>_<n>.wav. Never use the Chatterbox Uzbek voice (owner: terrible).
+3. Images: one cinematic photoreal still per line via beezy350/aaaa bebold/jobs/<name>-a.json (GitHub Actions gen_images, results in bebold/raw/<id>/). Fighters must look like themselves (hair, build, skin, real belt/robe colours); count heads, hands, arms; no fake text.
+4. Cover photo: freely licensed Wikimedia Commons photo via bebold/commons_jobs/<name>.json (fetch-commons workflow, meta.json holds licence + author). Credit line in the caption.
+5. Render: tools/boxingdady/viralbio.py <slides_dir> lines_uz.txt <voice_dir> out.mp4 with env like tools/boxingdady/env.sh (HOOK_TXT, CTA, CALL number callouts, SFX from janob-voice- voice/sfx/). Needs fonts in /home/claude/fonts (anton.ttf, barlow800.ttf) and /home/claude/models/midas_small.onnx (MiDaS v2.1 small).
+6. QA: watch frames at 1 fps, check voice vs subtitles, then post as Instagram reel (metadata.instagram {type: reel, shouldShareToFeed: true}) with caption like the Usyk post: 2-4 line hook story, "oxirigacha ko'ring", one comment question, follow line, 5 hashtags, photo credit + "Videodagi tasvirlar sun'iy intellekt yordamida yaratilgan."

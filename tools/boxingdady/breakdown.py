@@ -421,6 +421,7 @@ def main(spec_path, vdir, out):
     tail = spec.get("tail", 1.4); audio.append(np.zeros(int(SR * tail))); t += tail
     timeline[-1] = (timeline[-1][0], t); D = t
     sf.write(f"{tmp}/voice.wav", np.concatenate(audio), SR)
+    if os.environ.get("VOICE_OUT"): sf.write(os.environ["VOICE_OUT"], np.concatenate(audio), SR)
     json.dump({"timeline": timeline, "subs": sub, "dur": D}, open(out + ".timing.json", "w"), indent=1)
     if os.environ.get("TIMING_ONLY"): print(D); return
     # assets per scene

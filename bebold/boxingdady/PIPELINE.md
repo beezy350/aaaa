@@ -20,6 +20,7 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 ## Rules
 - Latin Uzbek, natural spoken style (no robotic phrasing), ASCII apostrophe in o' g'.
 - Facts only from pages actually opened; keep each source URL in the day's sources.txt. No invented quotes.
+- assets/bg4.jpg has old reel text burned in (PANJA ISHI, timer): do NOT use it; rotate bg1-3 only.
 - No copyrighted photos (no TV, Getty, AP, other pages). News cards and carousels use assets/bg*.jpg (own gym footage); biography Reels use AI stills + a freely licensed Commons cover.
 - Caption: hook line, 2-4 short lines, one comment question, "🔔 ... @boxing_dady", max 5 hashtags.
 - QA every image at full size: text inside frame, readable, Uzbek spelling, no overlap.

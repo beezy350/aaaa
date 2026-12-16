@@ -1,0 +1,36 @@
+{
+ "images": [
+  {
+   "name": "N14",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "ref": "bebold/raw/inoue-ref/REF.png",
+   "prompt": "Use the man in the reference image as the SAME person in this new photo: same Japanese face, same light ash-brown tousled hair with darker roots, same slim lean bantamweight build (lean wiry arms, narrow waist, NOT bulky), same skin tone, same black trunks with thin gold waistband. New scene, vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. After training, an older Japanese man in his fifties with short greying hair and the reference man sit side by side on the edge of an empty ring in a quiet gym, both seen from behind, towels over their shoulders, warm evening light through tall windows. Natural anatomy: exactly one head, two arms, two hands with five fingers each per person. No text, letters, numbers, logos, flags or watermarks anywhere."
+  },
+  {
+   "name": "N15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "ref": "bebold/raw/inoue-ref/REF.png",
+   "prompt": "Use the man in the reference image as the SAME person in this new photo: same Japanese face, same light ash-brown tousled hair with darker roots, same slim lean bantamweight build (lean wiry arms, narrow waist, NOT bulky), same skin tone, same black trunks with thin gold waistband. New scene, vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. The reference man in black trunks and black gloves faces an Uzbek boxer with short dark hair in white trunks and white gloves across a smoky ring, both in guard, side view silhouettes with red rim light on one and blue rim light on the other. Natural anatomy: exactly one head, two arms, two hands with five fingers each per person. No text, letters, numbers, logos, flags or watermarks anywhere."
+  },
+  {
+   "name": "N16",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "ref": "bebold/raw/inoue-ref/REF.png",
+   "prompt": "Use the man in the reference image as the SAME person in this new photo: same Japanese face, same light ash-brown tousled hair with darker roots, same slim lean bantamweight build (lean wiry arms, narrow waist, NOT bulky), same skin tone, same black trunks with thin gold waistband. New scene, vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. Seen from behind, the reference man in a black hoodie with a gym bag on his shoulder walks out of an empty arena toward a bright open exit door, long shadow on the floor. Natural anatomy: exactly one head, two arms, two hands with five fingers each per person. No text, letters, numbers, logos, flags or watermarks anywhere."
+  },
+  {
+   "name": "K1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "ref": "bebold/raw/inoue-ref/REF.png",
+   "prompt": "Use the man in the reference image as the SAME person in this new photo: same Japanese face, same light ash-brown tousled hair with darker roots, same slim lean bantamweight build (lean wiry arms, narrow waist, NOT bulky), same skin tone, same black trunks with thin gold waistband. New scene, vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. Medium shot, facing the camera, the reference man stands in the ring of a dark arena with a large plain gold championship belt resting on his right shoulder, held with his right hand wrapped in black hand wraps, left hand relaxed, calm proud expression, looking just past the camera, spotlight from above, haze, confetti starting to fall, crowd lights blurred behind. No writing on the belt. Natural anatomy: exactly one head, two arms, two hands with five fingers each per person. No text, letters, numbers, logos, flags or watermarks anywhere."
+  }
+ ]
+}

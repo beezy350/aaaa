@@ -1,0 +1,145 @@
+{
+ "job": "inoue-a",
+ "results": [
+  {
+   "name": "I01",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 161,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 161
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1533
+   }
+  },
+  {
+   "name": "I02",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 152,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 152
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1524
+   }
+  },
+  {
+   "name": "I03",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 164,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 164
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1536
+   }
+  },
+  {
+   "name": "I04",
+   "quality": "medium",
+   "ok": true,
+   "model": "cf/flux-2-klein-4b",
+   "usage": null
+  },
+  {
+   "name": "I05",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 164,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 164
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1536
+   }
+  },
+  {
+   "name": "I06",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 165,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 165
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1537
+   }
+  },
+  {
+   "name": "I07",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 160,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 160
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1532
+   }
+  },
+  {
+   "name": "I08",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 155,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 155
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1527
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.png",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "RULES THAT FEEL",
+    "WRONG BUT WORK:"
+   ],
+   "sizes": [
+    130,
+    96,
+    96
+   ],
+   "sub": "Swipe. Number 4 is where most people slip."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Bad news all at once",
+   "body": [
+    "Injuries should be done all together;",
+    "benefits given little by little,",
+    "so their flavour lasts longer."
+   ],
+   "kicker": "Rip the bandage. Drip the rewards.",
+   "src": "\u2014 The Prince, ch. 8"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Be the lion and the fox",
+   "body": [
+    "The fox spots the traps.",
+    "The lion frightens the wolves.",
+    "One alone is not enough."
+   ],
+   "kicker": "Strength without cunning walks into snares.",
+   "src": "\u2014 The Prince, ch. 18"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Few see who you really are",
+   "body": [
+    "Everyone sees what you appear to be;",
+    "few really know what you are."
+   ],
+   "kicker": "Guard the image. Keep the core private.",
+   "src": "\u2014 The Prince, ch. 18"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Never sit on the fence",
+   "body": [
+    "The winner wants no doubtful allies,",
+    "and the loser won't shelter",
+    "those who refused to help him."
+   ],
+   "kicker": "Pick a side, or both will drop you.",
+   "src": "\u2014 The Prince, ch. 21"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Your best wall is goodwill",
+   "body": [
+    "The best fortress there is:",
+    "not to be hated by the people."
+   ],
+   "kicker": "Stone crumbles. Respect holds.",
+   "src": "\u2014 The Prince, ch. 20"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Pure virtue gets devoured",
+   "body": [
+    "Whoever tries to be virtuous in everything",
+    "is ruined among so many who are not."
+   ],
+   "kicker": "Be kind, not naive.",
+   "src": "\u2014 The Prince, ch. 15"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which one felt wrong to you?",
+   "body": [
+    "Comment the number.",
+    "Send this to whoever",
+    "still plays fair in a rigged game."
+   ]
+  }
+ ]
+}

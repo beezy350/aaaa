@@ -1,0 +1,76 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.png",
+   "title": "A samurai asked for his book to be burned. These 6 lines survived.",
+   "accent": [
+    "burned."
+   ],
+   "size": 68,
+   "sub": "Yamamoto Tsunetomo, Hagakure, around 1716."
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I \u00b7 Seven breaths",
+   "title": "Decide within seven breaths.",
+   "accent": [
+    "seven breaths."
+   ],
+   "sub": "Long deliberation lets doubt creep in."
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II \u00b7 Big and small",
+   "title": "Treat big matters lightly, small matters seriously.",
+   "accent": [
+    "small matters seriously."
+   ],
+   "sub": "Big ones are rare. Small ones never stop coming."
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III \u00b7 This moment",
+   "title": "Life is a succession of moment after moment.",
+   "accent": [
+    "moment after moment."
+   ],
+   "sub": "Master this one, and nothing else is left to do."
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV \u00b7 One purpose",
+   "title": "It is bad when one thing becomes two.",
+   "accent": [
+    "becomes two."
+   ],
+   "sub": "Split focus is how strong people lose."
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V \u00b7 Beyond yesterday",
+   "title": "Be more skillful than yesterday, every day.",
+   "accent": [
+    "than yesterday,"
+   ],
+   "sub": "The path has no end. That is the point."
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI \u00b7 More than talent",
+   "title": "Wisdom and talent alone are the lowest tier.",
+   "accent": [
+    "the lowest tier."
+   ],
+   "sub": "Brains without character only go so far."
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which line would you write on your wall?",
+   "accent": [
+    "on your wall?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

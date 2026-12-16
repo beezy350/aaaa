@@ -1,0 +1,75 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.png",
+   "title": "6 Zhuangzi stories that make your problems feel smaller.",
+   "accent": [
+    "feel smaller."
+   ],
+   "sub": "A Daoist sage from the 4th century BC."
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I \u00b7 The useless tree",
+   "title": "The tree nobody could use lived the longest.",
+   "accent": [
+    "lived the longest."
+   ],
+   "sub": "All know the use of the useful. Few know the use of the useless."
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II \u00b7 Cook Ding",
+   "title": "His knife stayed sharp for 19 years.",
+   "accent": [
+    "19 years."
+   ],
+   "sub": "He never hacked. He slid through the natural gaps."
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III \u00b7 The well frog",
+   "title": "A frog in a well can't imagine the ocean.",
+   "accent": [
+    "the ocean."
+   ],
+   "sub": "Your view is only as wide as where you sit."
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV \u00b7 Three in the morning",
+   "title": "Same seven nuts. Only the order changed.",
+   "accent": [
+    "the order changed."
+   ],
+   "sub": "Three, then four: furious. Four, then three: delighted."
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V \u00b7 The butterfly",
+   "title": "Zhuangzi dreamed he was a butterfly.",
+   "accent": [
+    "a butterfly."
+   ],
+   "sub": "Waking, he wondered which one was the dream."
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI \u00b7 Forget the trap",
+   "title": "Once you catch the fish, forget the trap.",
+   "accent": [
+    "forget the trap."
+   ],
+   "sub": "Words exist for meaning. Get the meaning, drop the words."
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which story will you think about tonight?",
+   "accent": [
+    "tonight?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

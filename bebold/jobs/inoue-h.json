@@ -1,0 +1,16 @@
+{
+ "images": [
+  {
+   "name": "N11",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. Side view in the centre of a ring before the first bell: on the left a slim, lean Japanese boxer (lean wiry arms, narrow waist, NOT bulky) with short tousled light ash-brown dyed hair, black trunks with a thin gold waistband and black gloves, on the right a Central Asian Uzbek boxer with short dark hair, light olive skin and a strong jaw, white trunks and white gloves, touching gloves, a referee in a black shirt standing between and slightly behind them, bright spotlight behind them, crowd in haze. Faces in deep shadow, strong backlight silhouettes. Natural anatomy, one head, two arms, two hands per person. No text, letters, numbers, logos, flags or watermarks."
+  },
+  {
+   "name": "N15",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. Side view, face-off across a smoky ring: on the left a slim, lean Japanese boxer (lean wiry arms, narrow waist, NOT bulky) with short tousled light ash-brown dyed hair, black trunks with a thin gold waistband and black gloves with a red rim light, on the right a Central Asian Uzbek boxer with short dark hair, light olive skin and a strong jaw, white trunks and white gloves with a blue rim light, both in guard, a metre apart. Faces in deep shadow, strong backlight silhouettes. Natural anatomy, one head, two arms, two hands per person. No text, letters, numbers, logos, flags or watermarks."
+  }
+ ]
+}

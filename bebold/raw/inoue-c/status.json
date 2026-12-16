@@ -1,0 +1,43 @@
+{
+ "job": "inoue-c",
+ "results": [
+  {
+   "name": "I13",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 162,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 162
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1534
+   }
+  },
+  {
+   "name": "I07b",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 172,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 172
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1544
+   }
+  }
+ ]
+}

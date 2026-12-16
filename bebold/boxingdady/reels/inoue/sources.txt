@@ -1,0 +1,6 @@
+Naoya Inoue biography Reel. Facts from:
+https://en.wikipedia.org/wiki/Naoya_Inoue
+https://www.aljazeera.com/sports/2026/5/3/japans-inoue-beats-nakatani-to-retain-undisputed-super-bantamweight-title
+https://www.nippon.com/en/japan-topics/g00734/the-monster-shaking-up-the-world-of-boxing.html (Shingo quote, started at six)
+Voice job: beezy350/Janob-Voice- voice/eleven_jobs/2026-12-16_inoue_janob_uz.txt (line 16 replaced by assets/obuna_cta_boxing_daddy.wav)
+Image jobs: bebold/jobs/inoue-a.json, inoue-b.json; cover: bebold/commons_jobs/inoue.json

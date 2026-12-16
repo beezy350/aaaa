@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "I09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a lean, compact, very muscular Japanese boxer in his early thirties with short black hair rising from one knee on the canvas, pushing up with one glove, jaw set, seen from a low side angle, ring lights flaring, crowd blurred. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, flags or watermarks."
+  },
+  {
+   "name": "I10",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A Las Vegas arena ring, a lean, compact, very muscular Japanese boxer in his early thirties with short black hair getting back up off the canvas and turning to face his opponent, red and purple arena lights, low angle from behind. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, flags or watermarks."
+  },
+  {
+   "name": "I11",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Two boxers touching gloves in the center of a ring in a Japanese arena before the opening bell, one Japanese boxer in black trunks and one Central Asian boxer in white trunks, seen from the side, referee between them, crowd in haze. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, flags or watermarks."
+  },
+  {
+   "name": "I12",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A 1940s heavyweight boxing ring captured as a grainy black-and-white photograph, a powerful boxer standing over a fallen opponent, old-fashioned crowd in suits and hats around the ring. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, flags or watermarks."
+  },
+  {
+   "name": "I13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a lean, compact, very muscular Japanese boxer in his early thirties with short black hair on the ropes of a ring in a huge packed dome stadium, both arms raised in victory toward tens of thousands of fans, confetti falling, phone lights in the crowd, seen from behind. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, flags or watermarks."
+  },
+  {
+   "name": "I14",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. After training, an older Japanese man and a lean, compact, very muscular Japanese boxer in his early thirties with short black hair sitting side by side on the edge of an empty ring in a quiet gym, both seen from behind, towels on shoulders, warm evening light through windows. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, flags or watermarks."
+  },
+  {
+   "name": "I15",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Two boxers silhouetted facing each other across a smoky ring, one Japanese and one Central Asian, dramatic backlight, red rim light on one and blue on the other. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, flags or watermarks."
+  },
+  {
+   "name": "I16",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a lean, compact, very muscular Japanese boxer in his early thirties with short black hair seen from behind walking out of an empty arena toward a bright exit door, gym bag on his shoulder, long shadow. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, flags or watermarks."
+  }
+ ]
+}

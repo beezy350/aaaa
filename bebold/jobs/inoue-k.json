@@ -1,0 +1,12 @@
+{
+ "images": [
+  {
+   "name": "K1",
+   "engine": "openai",
+   "quality": "high",
+   "size": "1024x1536",
+   "ref": "bebold/raw/inoue-ref/REF.png",
+   "prompt": "Use the man in the reference image as the SAME person in this new photo: same Japanese face, same light ash-brown tousled hair with darker roots, same slim lean bantamweight build (lean wiry arms, narrow waist, NOT bulky), same skin tone, same black trunks with thin gold waistband. New scene, vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. Medium shot, facing the camera, the reference man stands in the ring of a dark arena with a large plain gold championship belt resting on his right shoulder, held with his right hand wrapped in black hand wraps, left hand relaxed, calm proud expression, looking just past the camera, spotlight from above, haze, confetti starting to fall, crowd lights blurred behind. No writing on the belt. Natural anatomy: exactly one head, two arms, two hands with five fingers each per person. No text, letters, numbers, logos, flags or watermarks anywhere."
+  }
+ ]
+}

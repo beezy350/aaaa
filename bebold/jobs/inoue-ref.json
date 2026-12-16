@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "REF",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 photorealistic cinematic portrait, shot on ARRI Alexa, soft dramatic studio key light from the left, dark grey seamless background, fine 35mm film grain, documentary realism. Character reference of one Japanese professional boxer, early thirties, about 165 cm tall, slim and lean bantamweight build: narrow waist, flat defined abs, lean wiry arms and shoulders, NOT bulky, NOT a bodybuilder. East Asian Japanese face: narrow almond-shaped dark eyes, straight dark eyebrows, smooth skin, small straight nose, clean-shaven, calm focused expression. Short tousled hair, dyed light ash-brown on top with darker roots, longer fringe falling to the eyebrows. Wearing plain black boxing trunks with a thin gold waistband and black hand wraps, no gloves. Waist-up, facing the camera, arms relaxed at his sides. Natural anatomy, one head, two arms, two hands with five fingers each. No text, letters, numbers, logos or watermarks."
+  }
+ ]
+}

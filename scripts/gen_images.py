@@ -1,7 +1,8 @@
 """Generate images for Be Bold job files using the OpenAI Images API.
 
 A job file is bebold/jobs/<job_id>.json:
-{"images": [{"name": "1A", "prompt": "...", "size": "1024x1536", "quality": "medium", "engine": "openai|cloudflare"}]}
+{"images": [{"name": "1A", "prompt": "...", "size": "1024x1536", "quality": "medium", "engine": "openai|cloudflare",
+             "ref": "bebold/raw/<id>/<file>.png" (optional, openai only: image edit from a reference so the same character repeats)}]}
 Output goes to bebold/raw/<job_id>/<name>.png plus status.json.
 Jobs that already have a status.json are skipped.
 """
@@ -70,13 +71,33 @@ def call(model, prompt, size, quality):
         return json.load(r)
 
 
+def call_edit(model, prompt, size, quality, ref_paths):
+    """image edit with reference image(s): keeps the same character across scenes."""
+    b = "----bebold" + str(int(time.time() * 1000))
+    parts = []
+    for k, v in (("model", model), ("prompt", prompt), ("size", size), ("quality", quality), ("n", "1")):
+        parts.append((f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n").encode())
+    for rp in ref_paths:
+        data = open(rp, "rb").read(); ext = "png" if rp.endswith(".png") else "jpeg"
+        parts.append((f"--{b}\r\nContent-Disposition: form-data; name=\"image[]\"; filename=\"{os.path.basename(rp)}\"\r\nContent-Type: image/{ext}\r\n\r\n").encode() + data + b"\r\n")
+    body = b"".join(parts) + f"--{b}--\r\n".encode()
+    req = urllib.request.Request("https://api.openai.com/v1/images/edits", data=body,
+                                 headers={"Authorization": f"Bearer {KEY}", "Content-Type": f"multipart/form-data; boundary={b}"})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        return json.load(r)
+
+
 def gen(img):
     errors = []
     for model in MODELS:
         model = model.strip()
         for attempt in range(2):
             try:
-                res = call(model, img["prompt"], img.get("size", "1024x1536"), img.get("quality", "medium"))
+                if img.get("ref"):
+                    refs = img["ref"] if isinstance(img["ref"], list) else [img["ref"]]
+                    res = call_edit(model, img["prompt"], img.get("size", "1024x1536"), img.get("quality", "medium"), refs)
+                else:
+                    res = call(model, img["prompt"], img.get("size", "1024x1536"), img.get("quality", "medium"))
                 return model, base64.b64decode(res["data"][0]["b64_json"]), res.get("usage"), None
             except urllib.error.HTTPError as e:
                 msg = e.read().decode(errors="replace")[:400]

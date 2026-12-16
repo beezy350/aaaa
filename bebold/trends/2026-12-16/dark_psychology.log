@@ -1,5 +1,5 @@
 /last30days · researching: dark psychology
-⏳ [95mProcessing[0m Organizing findings...
+⏳ [95mProcessing[0m Crunching the data...
 [AutoResolve] entity-shaped topic with no --x-handle; resolving the subject's handle so its own posts are not pruned
 [Resolve] Resolved 0 subreddits, x_handle='', github_user='', github_repos=[], trustpilot_domain='', context_len=0, category=None
 [Planner] No --plan passed. If you are the reasoning model hosting this skill (Claude Code, Codex, Hermes, Gemini, or any agent runtime), YOU ARE the planner: generate a JSON query plan yourself and pass it via --plan. You do not need an API key or credentials; you ARE the LLM. The deterministic fallback below is the headless/cron path only. See LAW 7 in SKILL.md and Step 0.75 in references/research-runbook.md for the plan schema.
@@ -18,20 +18,17 @@
 [HN] Enriching top 5 stories with comments
 [GitHub] Found 2 issues/PRs
 [RedditWeb] 0 threads from 2 web queries (brave throttled, ddg skipped, startpage skipped; 0 non-thread links skipped)
+[Podcasts] No in-window podcast episodes for 'dark psychology'; running evergreen Long fallback
 [YouTube] YouTube search failed (rc=1): ERROR: [youtube] 57txLqQLbGY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
 [YouTube] Found 0 videos (0 within date range, keeping all)
 [YouTube] Searching YouTube for 'dark psychology review reaction breakdown' (since 2026-11-16, count=8)
-[Podcasts] No in-window podcast episodes for 'dark psychology'; running evergreen Long fallback
 [YouTube] YouTube search failed (rc=1): ERROR: [youtube] b9kDIdIwE50: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
 [YouTube] Found 0 videos (0 within date range, keeping all)
 [Podcasts] 0 long-form videos checked; 0 matched topic/window
-[ArcticShift] listing search failed r/socialskills: HTTP 422: Unprocessable Entity
-[ArcticShift] listing search failed r/DecidingToBeBetter: HTTP 422: Unprocessable Entity
 [ArcticShift] listing search failed r/DecidingToBeBetter: HTTP 422: Unprocessable Entity
 [RedditKeyless] arctic-shift supplement: 75 new posts from 75 arctic results
 [RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; listing discovery 75
 [RedditKeyless] Relevance floor dropped 74 off-topic posts
-[ArcticShift] comments lookup failed t3_1yie9x2: HTTP 422: Unprocessable Entity
 [RedditKeyless] site search skipped (skipped-cached)
 [RedditWeb] 0 threads from 2 web queries (no rung; 0 non-thread links skipped)
 [GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
@@ -40,11 +37,10 @@
 [RedditKeyless] arctic-shift supplement: 75 new posts from 75 arctic results
 [RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; listing discovery 75
 [RedditKeyless] Relevance floor dropped 74 off-topic posts
-[RedditKeyless] comments on 1 of 1 kept threads (1 fetched after ranking)
-✓ Research complete (59.8s) - Reddit: 1 thread, YouTube: 0 videos, Podcasts: 0 episodes, TikTok: 0 videos, Instagram: 0 posts, HN: 12 stories, Web: 0 results, Github: 2 results
+✓ Research complete (54.3s) - Reddit: 1 thread, YouTube: 0 videos, Podcasts: 0 episodes, TikTok: 0 videos, Instagram: 0 posts, HN: 12 stories, Web: 0 results, Github: 2 results
 
 💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
-[last30days] Follow-up cache ID: d2d2a9023b22427a92759b4bd495210f
+[last30days] Follow-up cache ID: 15b8012696154f14bfe602cb83156646
 
 Research quality: 3/4 core sources.
 Missing: YouTube (errored this run).

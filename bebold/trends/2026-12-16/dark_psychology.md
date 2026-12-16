@@ -14,15 +14,9 @@
 
 ## Ranked Evidence Clusters
 
-### 1. Ask HN: What IDE are you using? (score 39, 1 item, sources: Hacker News)
-1. [hackernews] Ask HN: What IDE are you using?
-   - 2026-12-14 | Hacker News | [63pts, 139cmt] | score:39
-   - URL: [https://news.ycombinator.com/item?id=50883318](https://news.ycombinator.com/item?id=50883318)
-   - Evidence: Ask HN: What IDE are you using? I've been using visual studio code for a long time, but lately I've been venturing dark hole of choosing new IDE to increase the speed of my directory navigation or code review. Been looking through terminal like ghostty and WezTerm, and Emacs vs Neovim. But curious about other alternatives. also I'm trying to switch my ent...
-
-### 2. Dark Mode for HN (Request) (score 38, 1 item, sources: Hacker News)
+### 1. Dark Mode for HN (Request) (score 38, 1 item, sources: Hacker News)
 1. [hackernews] Dark Mode for HN (Request)
-   - 2026-12-11 | Hacker News | [272pts, 143cmt] | score:38
+   - 2026-12-11 | Hacker News | [272pts, 144cmt] | score:38
    - URL: [https://news.ycombinator.com/item?id=50856923](https://news.ycombinator.com/item?id=50856923)
    - Evidence: Related (because this is essentially a CSS request), could HN also get more accessible mobile styles? At least in those voting arrows. AA accessibility guidelines say touch targets should be a min of 24x24 (AAA says 44x44), that up arrow is 18x10 and too close to the title link. I find myself zoomin... If you already have uBlock installed, you can add a s...
    - flanbiscuit: Related (because this is essentially a CSS request), could HN also get more accessible mobile styles? At least in those voting arrows.
@@ -36,7 +30,7 @@
      I understand the spartan/brutalist nature of HN, but this... — https://news.ycombinator.com/item?id=50858676
    - Insight: Related (because this is essentially a CSS request), could HN also get more accessible mobile styles? At least in those voting arrows.
 
-### 3. Minimal dark mode styles for Hacker News (score 36, 1 item, sources: Hacker News)
+### 2. Minimal dark mode styles for Hacker News (score 36, 1 item, sources: Hacker News)
 1. [hackernews] Minimal dark mode styles for Hacker News
    - 2026-12-02 | Hacker News | [71pts, 61cmt] | score:36
    - URL: [https://antonz.org/hn-dark-mode/](https://antonz.org/hn-dark-mode/)
@@ -47,7 +41,7 @@
    - errorware: I will shamelessly plug a userscript with a few more configurable options https://github.com/errorware/hn-plus — https://news.ycombinator.com/item?id=50727217
    - Insight: On iOS, the browser Firefox, Brave and Duckduckgo have this function builtin, without an extension
 
-### 4. Claude Coke: Would Al agents buy cocaine from the dark web? (score 36, 1 item, sources: Hacker News)
+### 3. Claude Coke: Would Al agents buy cocaine from the dark web? (score 36, 1 item, sources: Hacker News)
 1. [hackernews] Claude Coke: Would Al agents buy cocaine from the dark web?
    - 2026-12-06 | Hacker News | [134pts, 91cmt] | score:36
    - URL: [https://ghollbeck.github.io/claude-coke-blog/](https://ghollbeck.github.io/claude-coke-blog/)
@@ -59,7 +53,7 @@
      I tried to understand the source paper PDF (with the help of Claude) and it looks like this blog overstates vaguely the exciting "agents goes broke, sells... — https://news.ycombinator.com/item?id=50783486
    - Insight: Matt Levine often mentions his favourite study, which found that people will choose to give themselves painful electric shocks some non-zero percentage of the time for no reason other than that that i
 
-### 5. Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025) (score 34, 1 item, sources: Hacker News)
+### 4. Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025) (score 34, 1 item, sources: Hacker News)
 1. [hackernews] Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)
    - 2026-12-05 | Hacker News | [114pts, 22cmt] | score:34
    - URL: [https://www.nature.com/articles/s43247-025-02904-y](https://www.nature.com/articles/s43247-025-02904-y)
@@ -72,19 +66,19 @@
      I'll be whimpering over here in a corner for a while. — https://news.ycombinator.com/item?id=50811057
    - Insight: Texas currently uses sensing over fiber to determine if someone is about to break buried utilities:
 
+### 5. Grow in the Dark (score 33, 1 item, sources: Hacker News)
+1. [hackernews] Grow in the Dark
+   - 2026-12-11 | Hacker News | [10pts, 2cmt] | score:33
+   - URL: [https://ambrook.com/offrange/environment/grow-in-the-dark](https://ambrook.com/offrange/environment/grow-in-the-dark)
+   - Evidence: Grow in the Dark
+
 ### 6. Meta Has Legally Gagged a Former Employee from Spilling Its Dark Secrets (score 32, 1 item, sources: Hacker News)
 1. [hackernews] Meta Has Legally Gagged a Former Employee from Spilling Its Dark Secrets
    - 2026-12-09 | Hacker News | [26pts, 6cmt] | score:32
    - URL: [https://futurism.com/artificial-intelligence/meta-legally-gagged-wynn-williams-dark-secrets](https://futurism.com/artificial-intelligence/meta-legally-gagged-wynn-williams-dark-secrets)
    - Evidence: Meta Has Legally Gagged a Former Employee from Spilling Its Dark Secrets
 
-### 7. Grow in the Dark (score 31, 1 item, sources: Hacker News)
-1. [hackernews] Grow in the Dark
-   - 2026-12-11 | Hacker News | [4pts, 1cmt] | score:31
-   - URL: [https://ambrook.com/offrange/environment/grow-in-the-dark](https://ambrook.com/offrange/environment/grow-in-the-dark)
-   - Evidence: Grow in the Dark
-
-### 8. agent-skills.github.yanniskiefer.dark-psychology-skills: init at 0-unstable-2026-12-12 (score 31, 1 item, sources: GitHub)
+### 7. agent-skills.github.yanniskiefer.dark-psychology-skills: init at 0-unstable-2026-12-12 (score 31, 1 item, sources: GitHub)
 1. [github] agent-skills.github.yanniskiefer.dark-psychology-skills: init at 0-unstable-2026-12-12
    - 2026-12-14 | PR merged 2026-12-14 | sudosubin/agents.nix | score:31
    - URL: [https://github.com/sudosubin/agents.nix/pull/233832](https://github.com/sudosubin/agents.nix/pull/233832)
@@ -96,25 +90,31 @@
      
      https://github.com/yanniskiefer/dark-psychology-skills/tree/a8971a8
 
+### 8. What impact will Monero's crash have on dark market vendors? (score 30, 1 item, sources: Hacker News)
+1. [hackernews] What impact will Monero's crash have on dark market vendors?
+   - 2026-12-08 | Hacker News | [3pts, 2cmt] | score:30
+   - URL: [https://news.ycombinator.com/item?id=50813847](https://news.ycombinator.com/item?id=50813847)
+   - Evidence: What impact will Monero's crash have on dark market vendors? With most DW vendors holding their assets primarily in XMR this 50% in the past month is sure to wipe many of them out.
+
 ## Stats
 
 - Total evidence: 15 items across 3 sources
 - Top voices: Hacker News, sudosubin/agents.nix, officeventure2-dotcom/Rankedapp, r/psychology
 - GitHub: 2 items | 1cmt | voices: sudosubin/agents.nix, officeventure2-dotcom/Rankedapp
-- Hacker News: 12 items | 713pts, 468cmt | domains: Hacker News
+- Hacker News: 12 items | 660pts, 331cmt | domains: Hacker News
 - Reddit: 1 item | 900pts, 188cmt | communities: r/psychology
 
 
 ## Top Community Comments
 
-- "Related (because this is essentially a CSS request), could HN also get more accessible mobile styles? At least in those voting arrows." 🟡 flanbiscuit on Hacker News — https://news.ycombinator.com/item?id=50858812 — cluster 2 — top comment
-- "On iOS, the browser Firefox, Brave and Duckduckgo have this function builtin, without an extension." 🟡 HelloUsername on Hacker News — https://news.ycombinator.com/item?id=50727234 — cluster 3 — top comment
-- "Matt Levine often mentions his favourite study, which found that people will choose to give themselves painful electric shocks some non-zero percentage of the time for no reason other than that that is an option available to them." 🟡 amenhotep on Hacker News — https://news.ycombinator.com/item?id=50783442 — cluster 4 — top comment
-- "Texas currently uses sensing over fiber to determine if someone is about to break buried utilities:" 🟡 bob1029 on Hacker News — https://news.ycombinator.com/item?id=50812277 — cluster 5 — top comment
-- "If you already have uBlock installed, you can add a simple set of rules under 'My Filters': # HN Dark Mode news.ycombinator.com##body:style(background: whitesmoke) news.ycombinator.com##div.toptext:style(color: #111)..." 🟡 maxpowa on Hacker News — https://news.ycombinator.com/item?id=50857285 — cluster 2 — #2 comment
-- "I just use Dark Reader with most of my browsers: I remember having performance issues with it at some point (maybe on Firefox), but on my current Chromium setup it's fairly nice and disabling any sites that look odd is also easy to do!" 🟡 KronisLV on Hacker News — https://news.ycombinator.com/item?id=50727223 — cluster 3 — #2 comment
-- "Beware of the bit of sensationalism in this blog and the twitter thread about it." 🟡 K3UL on Hacker News — https://news.ycombinator.com/item?id=50783486 — cluster 4 — #2 comment
-- "Today I learned about yet another way to bug a room. Apparently it's been tested, too. With already-installed communication fiber in normal buildings. I'll be whimpering over here in a corner for a while." 🟡 Hizonner on Hacker News — https://news.ycombinator.com/item?id=50811057 — cluster 5 — #2 comment
+- "Related (because this is essentially a CSS request), could HN also get more accessible mobile styles? At least in those voting arrows." 🟡 flanbiscuit on Hacker News — https://news.ycombinator.com/item?id=50858812 — cluster 1 — top comment
+- "On iOS, the browser Firefox, Brave and Duckduckgo have this function builtin, without an extension." 🟡 HelloUsername on Hacker News — https://news.ycombinator.com/item?id=50727234 — cluster 2 — top comment
+- "Matt Levine often mentions his favourite study, which found that people will choose to give themselves painful electric shocks some non-zero percentage of the time for no reason other than that that is an option available to them." 🟡 amenhotep on Hacker News — https://news.ycombinator.com/item?id=50783442 — cluster 3 — top comment
+- "Texas currently uses sensing over fiber to determine if someone is about to break buried utilities:" 🟡 bob1029 on Hacker News — https://news.ycombinator.com/item?id=50812277 — cluster 4 — top comment
+- "If you already have uBlock installed, you can add a simple set of rules under 'My Filters': # HN Dark Mode news.ycombinator.com##body:style(background: whitesmoke) news.ycombinator.com##div.toptext:style(color: #111)..." 🟡 maxpowa on Hacker News — https://news.ycombinator.com/item?id=50857285 — cluster 1 — #2 comment
+- "I just use Dark Reader with most of my browsers: I remember having performance issues with it at some point (maybe on Firefox), but on my current Chromium setup it's fairly nice and disabling any sites that look odd is also easy to do!" 🟡 KronisLV on Hacker News — https://news.ycombinator.com/item?id=50727223 — cluster 2 — #2 comment
+- "Beware of the bit of sensationalism in this blog and the twitter thread about it." 🟡 K3UL on Hacker News — https://news.ycombinator.com/item?id=50783486 — cluster 3 — #2 comment
+- "Today I learned about yet another way to bug a room. Apparently it's been tested, too. With already-installed communication fiber in normal buildings. I'll be whimpering over here in a corner for a while." 🟡 Hizonner on Hacker News — https://news.ycombinator.com/item?id=50811057 — cluster 4 — #2 comment
 
 ## Partial Coverage
 
@@ -137,7 +137,7 @@
 ---
 ✅ All agents reported back!
 ├─ 🟠 Reddit: 1 thread │ 900 upvotes │ 188 comments
-├─ 🟡 HN: 12 stories │ 713 points │ 468 comments
+├─ 🟡 HN: 12 stories │ 660 points │ 331 comments
 ├─ 🐙 GitHub: 2 items │ 1 comments
 └─ 🗣️ Top voices: r/psychology
 ---

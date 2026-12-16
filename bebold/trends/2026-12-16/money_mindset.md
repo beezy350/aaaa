@@ -16,7 +16,7 @@
 
 ### 1. Which UK city leaves you with the most money after rent? (score 40, 1 item, sources: Hacker News)
 1. [hackernews] Which UK city leaves you with the most money after rent?
-   - 2026-12-12 | Hacker News | [88pts, 106cmt] | score:40
+   - 2026-12-12 | Hacker News | [88pts, 107cmt] | score:40
    - URL: [https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
    - Evidence: Which UK city leaves you with the most money after rent?
 
@@ -80,11 +80,11 @@
 
 ## Stats
 
-- Total evidence: 17 items across 3 sources
-- Top voices: Hacker News, TheJoyDigi/thejoydigi, sageshadrin/shadrinmethod-website, logan-hills/basement-inventory, r/personalfinance
+- Total evidence: 16 items across 3 sources
+- Top voices: Hacker News, TheJoyDigi/thejoydigi, sageshadrin/shadrinmethod-website, logan-hills/basement-inventory, r/Entrepreneur
 - GitHub: 3 items | 1cmt | voices: TheJoyDigi/thejoydigi, sageshadrin/shadrinmethod-website, logan-hills/basement-inventory
-- Hacker News: 12 items | 1,104pts, 865cmt | domains: Hacker News
-- Reddit: 2 items | 60pts, 191cmt | communities: r/personalfinance, r/Entrepreneur
+- Hacker News: 12 items | 1,104pts, 866cmt | domains: Hacker News
+- Reddit: 1 item | 60pts, 54cmt | communities: r/Entrepreneur
 
 
 ## Top Community Comments
@@ -92,13 +92,15 @@
 - "This is really what the article is about, ho..." 🟡 Jgrubb on Hacker News — https://news.ycombinator.com/item?id=50794563 — cluster 2 — top comment
 - "I was curious who is directly funding AI doom messaging but the video doesn't say, so I did a little research." 🟡 mrandish on Hacker News — https://news.ycombinator.com/item?id=50842978 — cluster 3 — top comment
 - "Congratz on the launch I hope it'll be good for you guys. I used to work on fraud and chargebacks at a payments company. The hard part was never sending the money, it was the dispute after." 🟡 atakanelik on Hacker News — https://news.ycombinator.com/item?id=50635274 — cluster 4 — top comment
+- "pretty much nails the trap a lot of first time founders fall into. the marketing one is the killer too, people treat it like a dirty word until they realize nobody finds a product by vibes alone" 🟠 u/bytezvex on r/Entrepreneur · 6 upvotes — https://reddit.com/r/Entrepreneur/comments/1y6qlue/step_by_step_guide_on_how_to_make_no_startup/19t9mc5djonsx/ — re: "Step by step guide on how to make NO Startup money in 2027." — top comment
 - "The moat is service. I realized this when Red Hat went public, though the code was open source." 🟡 lubujackson on Hacker News — https://news.ycombinator.com/item?id=50795254 — cluster 2 — #2 comment
 - "At some level I appreciate her (El's, not Sabine's) 'show me the research' stance." 🟡 georgemcbay on Hacker News — https://news.ycombinator.com/item?id=50842531 — cluster 3 — #2 comment
 - "Since payments are final, the trusted-contacts list becomes the most valuable target for prompt injection." 🟡 meruntime on Hacker News — https://news.ycombinator.com/item?id=50653742 — cluster 4 — #2 comment
+- "Building features instead of finding customers is procrastination in disguise." 🟠 u/cooljcook4 on r/Entrepreneur · 6 upvotes — https://reddit.com/r/Entrepreneur/comments/1y6qlue/step_by_step_guide_on_how_to_make_no_startup/19t9opl88sozn/ — re: "Step by step guide on how to make NO Startup money in 2027." — #2 comment
 
 ## Partial Coverage
 
-> Web unreachable: Keyless web search unavailable (run doctor for fixes); Instagram error: oss discovery empty (run doctor for fixes); TikTok error: oss discovery empty (run doctor for fixes); YouTube rate-limited: yt-dlp search failed: ERROR: [youtube] qy4CC-k71uQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the... (run doctor for fixes).
+> Web unreachable: Keyless web search unavailable (run doctor for fixes); Instagram error: oss discovery empty (run doctor for fixes); TikTok error: oss discovery empty (run doctor for fixes); YouTube rate-limited: yt-dlp search failed: ERROR: [youtube] HucO6cp--CU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the... (run doctor for fixes).
 > A failed source is not evidence of no discussion. Coverage is limited to available evidence; `doctor` provides fix prescriptions.
 ## Source Coverage
 
@@ -107,19 +109,19 @@
 - Hacker News: 12 items
 - Instagram: 0 items (error: oss discovery empty (run doctor for fixes))
 - Podcasts: 0 items (no results)
-- Reddit: 2 items
+- Reddit: 1 item
 - TikTok: 0 items (error: oss discovery empty (run doctor for fixes))
-- YouTube: 0 items (rate-limited: yt-dlp search failed: ERROR: [youtube] qy4CC-k71uQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the... (run doctor for fixes))
+- YouTube: 0 items (rate-limited: yt-dlp search failed: ERROR: [youtube] HucO6cp--CU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the... (run doctor for fixes))
 
 <!-- END EVIDENCE FOR SYNTHESIS -->
 
 ```text
 ---
 ✅ All agents reported back!
-├─ 🟠 Reddit: 2 threads │ 60 upvotes │ 191 comments
-├─ 🟡 HN: 12 stories │ 1,104 points │ 865 comments
+├─ 🟠 Reddit: 1 thread │ 60 upvotes │ 54 comments
+├─ 🟡 HN: 12 stories │ 1,104 points │ 866 comments
 ├─ 🐙 GitHub: 3 items │ 1 comments
-└─ 🗣️ Top voices: r/personalfinance, r/Entrepreneur
+└─ 🗣️ Top voices: r/Entrepreneur
 ---
 ```
 

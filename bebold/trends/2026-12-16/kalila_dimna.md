@@ -19,7 +19,7 @@
 
 ### 1. Ancient DNA shows no sign of modern dog breeds until the Middle Ages (score 39, 1 item, sources: Hacker News)
 1. [hackernews] Ancient DNA shows no sign of modern dog breeds until the Middle Ages
-   - 2026-12-11 | Hacker News | [229pts, 174cmt] | score:39
+   - 2026-12-11 | Hacker News | [230pts, 175cmt] | score:39
    - URL: [https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
    - Evidence: It's interesting that dogs were a universal constant across all human societies. Literally every society that had access to canines had dogs. We had dogs before we had farming, we had dogs before we had writing. The time span is so huge that we have possibly literally evolved with them - they have d... Dogs diversified so quickly because of human interven...
    - AnneTrotter: It's interesting that dogs were a universal constant across all human societies. Literally every society that had access to canines had dogs. We had dogs before we had farming, we had dogs before we had writing. The time span is so huge... — https://news.ycombinator.com/item?id=50852640
@@ -56,7 +56,7 @@
 
 - Total evidence: 6 items across 2 sources
 - Top voices: Hacker News, r/folklore
-- Hacker News: 4 items | 267pts, 190cmt | domains: Hacker News
+- Hacker News: 4 items | 268pts, 191cmt | domains: Hacker News
 - Reddit: 2 items | 49pts, 11cmt | communities: r/folklore
 
 
@@ -88,7 +88,7 @@
 ---
 ✅ All agents reported back!
 ├─ 🟠 Reddit: 2 threads │ 49 upvotes │ 11 comments
-├─ 🟡 HN: 4 stories │ 233 points │ 175 comments
+├─ 🟡 HN: 4 stories │ 234 points │ 176 comments
 ├─ 🗣️ Top voices: r/folklore
 └─ 🕒 Limited recent data: only 2 of 6 dated items are from the last 7 days.
 ---

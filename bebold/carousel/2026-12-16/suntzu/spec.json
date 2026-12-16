@@ -1,0 +1,75 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.png",
+   "title": "6 Sun Tzu rules for winning before the fight starts.",
+   "accent": [
+    "before the fight starts."
+   ],
+   "sub": "From The Art of War, written about 2,500 years ago."
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I \u00b7 Win without fighting",
+   "title": "The best victory is the fight you never had.",
+   "accent": [
+    "never had."
+   ],
+   "sub": "The supreme art is to subdue the enemy without fighting."
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II \u00b7 Win first",
+   "title": "Winners win first, then go to battle.",
+   "accent": [
+    "win first,"
+   ],
+   "sub": "Losers fight first, then look for a way to win."
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III \u00b7 Know both sides",
+   "title": "Know your enemy and know yourself.",
+   "accent": [
+    "know yourself."
+   ],
+   "sub": "Then a hundred battles hold no danger."
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV \u00b7 Hide your strength",
+   "title": "When you are strong, look weak.",
+   "accent": [
+    "look weak."
+   ],
+   "sub": "All warfare is based on deception."
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V \u00b7 Move in silence",
+   "title": "Keep your plans dark as night.",
+   "accent": [
+    "dark as night."
+   ],
+   "sub": "When you move, strike like a thunderbolt."
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI \u00b7 Be like water",
+   "title": "Water has no fixed shape. Neither should you.",
+   "accent": [
+    "no fixed shape."
+   ],
+   "sub": "It shapes its course to the ground it flows through."
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which rule do you need right now?",
+   "accent": [
+    "right now?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

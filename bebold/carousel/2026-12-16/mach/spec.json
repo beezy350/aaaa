@@ -1,0 +1,89 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.png",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "WARNINGS ABOUT THE",
+    "PEOPLE AROUND YOU:"
+   ],
+   "sizes": [
+    130,
+    96,
+    96
+   ],
+   "sub": "Swipe. Number 4 is the one most people ignore."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Careful who you make powerful",
+   "body": [
+    "The one who lifts another to power",
+    "often becomes the first one they fear."
+   ],
+   "kicker": "Raise people slowly. Watch who they become.",
+   "src": "\u2014 The Prince, ch. 3"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "You are judged by your circle",
+   "body": [
+    "People measure your mind",
+    "by the people you keep close."
+   ],
+   "kicker": "Choose your circle on purpose.",
+   "src": "\u2014 The Prince, ch. 22"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Reward the truth-tellers",
+   "body": [
+    "The only defense against flatterers:",
+    "let people know the truth",
+    "won't offend you."
+   ],
+   "kicker": "Praise is cheap. Honesty is rare.",
+   "src": "\u2014 The Prince, ch. 23"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Favors don't erase old wounds",
+   "body": [
+    "New gifts rarely make people",
+    "forget old injuries."
+   ],
+   "kicker": "You can't buy back trust with presents.",
+   "src": "\u2014 The Prince, ch. 7"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Never touch what's theirs",
+   "body": [
+    "Men forget the death of a father",
+    "sooner than the loss of their inheritance."
+   ],
+   "kicker": "Take what's theirs, and they won't forget it.",
+   "src": "\u2014 The Prince, ch. 17"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Aim higher than the target",
+   "body": [
+    "Wise archers aim above the mark,",
+    "so the arrow lands where they want."
+   ],
+   "kicker": "Copy the greatest. Even falling short, you land high.",
+   "src": "\u2014 The Prince, ch. 6"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which one hit home?",
+   "body": [
+    "Comment the number.",
+    "Send this to the friend",
+    "who keeps trusting the wrong people."
+   ]
+  }
+ ]
+}

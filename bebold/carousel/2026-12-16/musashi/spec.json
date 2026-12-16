@@ -1,0 +1,76 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.png",
+   "title": "A swordsman who said he never lost a duel wrote these a week before he died.",
+   "accent": [
+    "never lost a duel"
+   ],
+   "size": 68,
+   "sub": "Miyamoto Musashi, Dokkodo, 1645."
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I \u00b7 Accept",
+   "title": "Accept everything just the way it is.",
+   "accent": [
+    "the way it is."
+   ],
+   "sub": "Fighting reality only tires you."
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II \u00b7 Perspective",
+   "title": "Think lightly of yourself, deeply of the world.",
+   "accent": [
+    "deeply"
+   ],
+   "sub": "Your problems shrink when your view grows."
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III \u00b7 No regret",
+   "title": "Do not regret what you have done.",
+   "accent": [
+    "regret"
+   ],
+   "sub": "Learn from it. Then walk on."
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV \u00b7 No envy",
+   "title": "Never be jealous.",
+   "accent": [
+    "jealous."
+   ],
+   "sub": "Someone else's path is not your race."
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V \u00b7 No complaint",
+   "title": "Resentment and complaint suit no one.",
+   "accent": [
+    "suit no one."
+   ],
+   "sub": "Not you, and not the people around you."
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI \u00b7 Travel light",
+   "title": "Let go of things you no longer need.",
+   "accent": [
+    "Let go"
+   ],
+   "sub": "What you carry decides how far you go."
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which rule would you keep for life?",
+   "accent": [
+    "for life?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

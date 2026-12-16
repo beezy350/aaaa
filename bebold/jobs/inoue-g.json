@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "name": "N13",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. Seen from directly behind, a slim, lean Japanese boxer in his early thirties (lean wiry arms, narrow waist, NOT bulky) with short tousled light ash-brown dyed hair with darker roots, in black trunks with a thin gold waistband, with white hand wraps, stands on the second rope of the ring in a packed dome stadium with both arms raised in victory, confetti falling, thousands of phone lights in the crowd. Natural anatomy, one head, two arms, two hands per person. No text, letters, numbers, logos, flags or watermarks."
+  },
+  {
+   "name": "N14",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. After training, an older Japanese man in his fifties with short greying hair and a slim, lean Japanese boxer in his early thirties (lean wiry arms, narrow waist, NOT bulky) with short tousled light ash-brown dyed hair with darker roots, in black trunks with a thin gold waistband sit side by side on the edge of an empty ring in a quiet gym, both seen from behind, towels over their shoulders, warm evening light through tall windows. Natural anatomy, one head, two arms, two hands per person. No text, letters, numbers, logos, flags or watermarks."
+  },
+  {
+   "name": "N16",
+   "engine": "cloudflare",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, dramatic motivated lighting, volumetric haze, teal-and-amber grade, fine 35mm film grain. Seen from behind, a slim, lean Japanese boxer in his early thirties (lean wiry arms, narrow waist, NOT bulky) with short tousled light ash-brown dyed hair with darker roots, in black trunks with a thin gold waistband, now wearing a black hoodie with the hood down and a gym bag on his shoulder, walks out of an empty arena toward a bright open exit door, long shadow on the floor. Natural anatomy, one head, two arms, two hands per person. No text, letters, numbers, logos, flags or watermarks."
+  }
+ ]
+}

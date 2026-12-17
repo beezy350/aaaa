@@ -1,0 +1,157 @@
+{
+ "job": "ahmadaliev-a",
+ "results": [
+  {
+   "name": "A01",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 195,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 195
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1567
+   }
+  },
+  {
+   "name": "A02",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 167,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 167
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1539
+   }
+  },
+  {
+   "name": "A03",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 171,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 171
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1543
+   }
+  },
+  {
+   "name": "A04",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 162,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 162
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1534
+   }
+  },
+  {
+   "name": "A05",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 165,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 165
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1537
+   }
+  },
+  {
+   "name": "A06",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 170,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 170
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1542
+   }
+  },
+  {
+   "name": "A07",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 184,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 184
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1556
+   }
+  },
+  {
+   "name": "A08",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 179,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 179
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1551
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "images": [
+  {
+   "name": "B01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A roaring arena in London, low angle from behind an extremely tall, broad-shouldered Uzbek super-heavyweight boxer in his early thirties with short black hair, light olive skin and a short trimmed black beard, in dark blue trunks, standing in the center of the ring with both gloves raised, two Olympic-style gold medals on ribbons hanging around his neck, plain medals with no markings, white spotlights and haze, fans waving plain blue, white and green flags. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B02",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Sariosiyo in southern Uzbekistan at golden hour: a mountain village of flat-roofed clay houses at the foot of tall rocky mountains, poplar trees, a small dirt road, warm dusty light, no people close to the camera. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B03",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A dusty village football pitch in Uzbekistan at sunset, a tall thin boy of about ten seen from behind kicking a worn football toward a simple goal made of wooden posts, mountains in the background. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B04",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. The doorway of an old Soviet-era sports school gym, a strong middle-aged Uzbek father in a simple jacket seen from behind with his hand on the shoulder of a tall eleven-year-old boy, both looking in at a boxing ring and heavy bags, warm light from inside. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B05",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An Olympic amateur boxing ring in a large arena, a very tall young Uzbek boxer in a blue vest and blue headgear sitting on the stool in his corner seen from behind, head lowered after a loss, the opponent, a very large boxer in red, celebrating out of focus across the ring. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B06",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A world championship amateur boxing medal ceremony, a very tall young Uzbek boxer in a plain blue tracksuit seen from behind standing on the top step of a plain podium, a gold medal on a ribbon around his neck, spotlights and a blurred crowd. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. The Olympic super-heavyweight final in a quiet arena with empty seats and a few spectators, over the shoulder of a very tall Uzbek boxer in a blue vest and blue headgear landing a straight left hand on a big American boxer in a red vest and red headgear whose face is turned away, sweat spraying, bright television lights. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B08",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Low angle portrait from behind and slightly to the side of an extremely tall, broad-shouldered Uzbek super-heavyweight boxer in his early thirties with short black hair, light olive skin and a short trimmed black beard, in dark blue trunks, standing in a southpaw stance in an empty ring, towering, a single overhead spotlight, smoke, the ring ropes reaching only to his waist. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A grand indoor Olympic arena in Paris, a very tall Uzbek boxer in a blue vest seen from behind with his gloved right arm raised by a referee in white, a Spanish boxer in red with his face turned away, confetti and a packed crowd, warm golden light. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B10",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A very tall Uzbek boxer in a plain blue tracksuit seen from behind wrapped in a large plain blue, white and green flag with no emblems, standing alone in a huge empty arena after the ceremony, a gold medal glinting on his chest, soft spotlight. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B11",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A professional boxing gym at night, an extremely tall, broad-shouldered Uzbek super-heavyweight boxer in his early thirties with short black hair, light olive skin and a short trimmed black beard seen from behind hitting a heavy bag hard with a southpaw left hand, the bag swinging, sweat and chalk dust in a single lamp beam. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B12",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A packed arena in Manchester, an extremely tall, broad-shouldered Uzbek super-heavyweight boxer in his early thirties with short black hair, light olive skin and a short trimmed black beard in dark blue trunks seen from behind walking to a neutral corner while his opponent, a white heavyweight with a shaved head, lies on the canvas facing away and the referee waves off the fight, red and white lights. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. The O2 Arena in London, a heavyweight fight, over the shoulder of an extremely tall, broad-shouldered Uzbek super-heavyweight boxer in his early thirties with short black hair, light olive skin and a short trimmed black beard in dark blue trunks as his opponent, a Black British heavyweight with short hair in white trunks, goes down to one knee on the canvas facing away, the referee stepping in, purple and white lights, sweat in the air. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B14",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. an extremely tall, broad-shouldered Uzbek super-heavyweight boxer in his early thirties with short black hair, light olive skin and a short trimmed black beard in dark blue trunks seen from behind standing in a dark ring under a ring of stadium lights, eighteen small spotlight beams forming a circle around him, smoke, a feeling of an unbeaten streak. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A grand empty arena, an extremely tall, broad-shouldered Uzbek super-heavyweight boxer in his early thirties with short black hair, light olive skin and a short trimmed black beard seen from behind standing at the ropes looking up at a huge gold world championship belt with a plain unreadable plate, lit by a single spotlight and hanging above the ring, smoke drifting. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B16",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An empty boxing ring in a dark arena, a pair of dark blue boxing gloves and a plain blue, white and green towel resting on the corner stool under a single spotlight, smoke drifting. No people. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

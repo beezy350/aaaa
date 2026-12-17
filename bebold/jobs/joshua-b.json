@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "J09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An open-air arena in the Saudi Arabian desert at night with palm trees and lit sand-coloured walls, a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard seen from behind holding three gold championship belts with plain unreadable plates on his shoulders, fireworks over the desert. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J10",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A tense stare-down in a boxing ring, over the shoulder of a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard, facing a shorter, compact white Eastern European boxer with a shaved head and a long dark forelock on top, wearing blue and yellow trunks, his face in deep shadow, cold blue light and smoke. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A huge stadium at night, a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard lying on his back on the canvas seen from above at an angle with his face turned away from the camera, gloves at his sides, the referee kneeling, the other boxer, a young muscular Black heavyweight, walking away to a corner, out of focus. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An empty football stadium in the rain after a big fight, a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard in a black hooded jacket sitting alone in the empty seats seen from behind, looking down at the empty ring far below, cold stadium lights. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A stadium under a closed roof packed with 74,000 fans, Welsh red and white lights, over the shoulder of a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard in white and gold trunks facing an extremely tall, heavy white boxer with short dark hair and a full dark beard in black trunks, his face in deep shadow, the referee between them, smoke. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J14",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. The moment the decision is read, a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard seen from behind, the referee in a white shirt lifting his gloved right arm high, his team rushing into the ring, a gold championship belt with a black leather strap held up beside him, confetti and camera flashes. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Ringside at a stadium boxing event, a compact white man with a shaved head and a long dark forelock on top, wearing a dark coat, sitting in the front row seen from behind and slightly to the side, his face turned away toward the brightly lit ring where a tall Black boxer stands with a belt. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J16",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An empty boxing ring in a dark empty stadium, a gold championship belt with a black leather strap and a plain unreadable plate resting on the corner stool under a single spotlight, smoke drifting. No people. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

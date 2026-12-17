@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "J01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A packed stadium of 74,000 people at night under a closed roof, low angle from behind a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard, in white and gold trunks, standing on the ring ropes holding a gold championship belt with a black leather strap high above his head with both hands, the belt plate plain and unreadable, gold confetti and fireworks, blinding lights. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A rainy terraced street of red-brick houses in an English town in the 1990s, a small Black boy of about six in a red hooded coat walking away from the camera holding his mother's hand, wet pavement reflecting warm street lamps. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J03",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An old amateur boxing club in North London at dusk, worn ring and heavy bags, a tall eighteen-year-old Black teenager in a grey hoodie seen from behind stepping through the door for the first time, another young man beside him holding the door open, warm light inside. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J04",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A small bare prison cell at night, a tall young Black man in a plain grey tracksuit sitting on the edge of a narrow bunk seen from behind, head lowered, a black electronic tag on his ankle, cold moonlight through a small barred window. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J05",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A night street in London splitting two ways, a tall young Black man in a dark hoodie seen from behind standing at the corner: to the left a dark alley with hooded figures in shadow, to the right the warm lit doorway of a boxing gym. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An Olympic boxing final in a huge indoor arena, a tall muscular Black boxer in a red amateur vest and red headgear seen from behind with both gloved arms raised in victory, the referee beside him, fans waving plain red, white and blue flags with no writing, gold confetti. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A gigantic open-air football stadium at night packed with 90,000 fans, phone lights everywhere, over the shoulder of a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard in white trunks, facing a very tall white boxer with short blond hair in red trunks whose face is in deep shadow, the referee between them. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "J08",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A famous New York arena, a very tall, heavily muscular Black British heavyweight boxer in his thirties with closely cropped black hair and a short black beard down on one knee on the canvas seen from the side with his head lowered and face turned away, his gloves on the canvas, the referee counting over him, a stocky Mexican-American boxer in a neutral corner blurred in the background, harsh white light. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

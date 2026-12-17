@@ -1,0 +1,53 @@
+{
+ "images": [
+  {
+   "name": "B01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A roaring arena in London, low angle from behind a very tall, lanky Uzbek heavyweight boxer in his early thirties, 2.01 metres tall with very long arms and long legs, lean athletic build, narrow waist, flat stomach with no belly, long lean muscles (not bulky, not fat), short black hair, light olive skin and a short trimmed black beard, in dark blue trunks, standing in the center of the ring with both gloves raised, two Olympic-style gold medals on ribbons hanging around his neck, plain medals with no markings, white spotlights and haze, fans waving plain blue, white and green flags. Face not visible or in deep shadow. His body must look tall and slim like a long-limbed super-heavyweight, never chubby. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B08",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Low angle portrait from behind and slightly to the side of a very tall, lanky Uzbek heavyweight boxer in his early thirties, 2.01 metres tall with very long arms and long legs, lean athletic build, narrow waist, flat stomach with no belly, long lean muscles (not bulky, not fat), short black hair, light olive skin and a short trimmed black beard, in dark blue trunks, standing in a southpaw stance in an empty ring, towering, a single overhead spotlight, smoke, the ring ropes reaching only to his waist. Face not visible or in deep shadow. His body must look tall and slim like a long-limbed super-heavyweight, never chubby. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B11",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A professional boxing gym at night, a very tall, lanky Uzbek heavyweight boxer in his early thirties, 2.01 metres tall with very long arms and long legs, lean athletic build, narrow waist, flat stomach with no belly, long lean muscles (not bulky, not fat), short black hair, light olive skin and a short trimmed black beard seen from behind hitting a heavy bag hard with a southpaw left hand, the bag swinging, sweat and chalk dust in a single lamp beam. Face not visible or in deep shadow. His body must look tall and slim like a long-limbed super-heavyweight, never chubby. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B12",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A packed arena in Manchester, a very tall, lanky Uzbek heavyweight boxer in his early thirties, 2.01 metres tall with very long arms and long legs, lean athletic build, narrow waist, flat stomach with no belly, long lean muscles (not bulky, not fat), short black hair, light olive skin and a short trimmed black beard in dark blue trunks seen from behind walking to a neutral corner while his opponent, a white heavyweight with a shaved head, lies on the canvas facing away and the referee waves off the fight, red and white lights. Both boxers wear boxing gloves and black boxing boots, no bare feet. Face not visible or in deep shadow. His body must look tall and slim like a long-limbed super-heavyweight, never chubby. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. The O2 Arena in London, a heavyweight fight, over the shoulder of a very tall, lanky Uzbek heavyweight boxer in his early thirties, 2.01 metres tall with very long arms and long legs, lean athletic build, narrow waist, flat stomach with no belly, long lean muscles (not bulky, not fat), short black hair, light olive skin and a short trimmed black beard in dark blue trunks as his opponent, a Black British heavyweight with short hair in white trunks, goes down to one knee on the canvas facing away, the referee stepping in, purple and white lights, sweat in the air. Face not visible or in deep shadow. His body must look tall and slim like a long-limbed super-heavyweight, never chubby. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B14",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a very tall, lanky Uzbek heavyweight boxer in his early thirties, 2.01 metres tall with very long arms and long legs, lean athletic build, narrow waist, flat stomach with no belly, long lean muscles (not bulky, not fat), short black hair, light olive skin and a short trimmed black beard in dark blue trunks seen from behind standing in a dark ring under a ring of stadium lights, eighteen small spotlight beams forming a circle around him, smoke, a feeling of an unbeaten streak. He wears dark blue boxing gloves and black boxing boots, no bare feet. Face not visible or in deep shadow. His body must look tall and slim like a long-limbed super-heavyweight, never chubby. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "B15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A grand empty arena, a very tall, lanky Uzbek heavyweight boxer in his early thirties, 2.01 metres tall with very long arms and long legs, lean athletic build, narrow waist, flat stomach with no belly, long lean muscles (not bulky, not fat), short black hair, light olive skin and a short trimmed black beard seen from behind standing at the ropes looking up at a huge gold world championship belt with a plain unreadable plate, lit by a single spotlight and hanging above the ring, smoke drifting. Face not visible or in deep shadow. His body must look tall and slim like a long-limbed super-heavyweight, never chubby. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

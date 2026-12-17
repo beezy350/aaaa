@@ -20,6 +20,8 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 ## Rules
 - Editing (owner, Dec 17): use tools/boxingdady/viralbio4.py with HOOK_STYLE=cards and vary MOVE/TRANS per scene (roll, vertigo, crane, drone, handheld; iris, push, spin, glitch, flash, fade). Don't reuse the same opening every time.
 - Fighter look (owner, Dec 17): match each fighter's real body type in every image prompt (e.g. Jalolov: 2.01 m, lanky, long arms, lean, no belly).
+- Place names (owner, Dec 17): the voice misreads Sariosiyo; in the VOICE job write "Sari Osiyo" (keep the correct spelling on screen).
+- Red-team QA (owner, Dec 17): check every still at full size before render: count heads, arms, hands/fingers, legs/feet; no fused, glued, stretched or extra limbs; no blurry patches; gloves must read as a real left+right pair (or drop the shot); medals hang on the chest, not the back; no readable or fake text; no clear AI faces (keep faces in shadow); real flag designs; fighter's real body type in every shot.
 - Voice pronunciation (owner, Dec 17): never leave "final" alone in a script (the voice reads it the English way). Always write it with the word for the bout: "final jangida", "chorak final jangida", "yarim final jangida".
 - Latin Uzbek, natural spoken style (no robotic phrasing), ASCII apostrophe in o' g'.
 - Facts only from pages actually opened; keep each source URL in the day's sources.txt. No invented quotes.

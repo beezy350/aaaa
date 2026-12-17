@@ -1,0 +1,62 @@
+{
+ "job": "jalolov-d",
+ "results": [
+  {
+   "name": "B12",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 303,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 303
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1675
+   }
+  },
+  {
+   "name": "B16",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 137,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 137
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1509
+   }
+  },
+  {
+   "name": "B05",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 209,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 209
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1581
+   }
+  }
+ ]
+}

@@ -6,3 +6,5 @@ https://www.espn.com.au/boxing/story/_/id/46254484/naoya-inoue-beats-murodjon-ak
 https://boxingnewsonline.net/news/inoue-outpoints-akhmadaliev-to-retain-undisputed-title/
 https://3kingsboxing.com/akhmadaliev-faces-career-crossroads-after-comeback-victory/
 Birthplace: Wikipedia says Chust, Olympedia says Namangan; both are in Namangan region, so the script says "Namangan viloyati".
+Voice job: beezy350/janob-voice- voice/eleven_jobs/2026-12-16_ahmadaliev_janob_uz.txt
+Image jobs: bebold/jobs/ahmadaliev-a.json, -c.json (8-16), -d.json (redo 9). No freely licensed Commons photo exists (3 categories tried), so no photo credit.

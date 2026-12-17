@@ -1,0 +1,172 @@
+{
+ "images": [
+  {
+   "name": "MC",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A gigantic old leather-bound book standing upright like a building in an empty stone hall, its front cover slightly open like a heavy door, warm golden light pouring out of the opening onto a short flight of stone steps leading inside. Blank plain cover. No people."
+  },
+  {
+   "name": "M1",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A bouquet of fresh roses wrapped in plain cloth lying on a marble table, the handle of a sharp dagger half hidden among the stems. No people."
+  },
+  {
+   "name": "M2",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A large paper wasp nest hanging from an oak branch, cracked by a thrown stone, a furious swarm of wasps bursting out of it. No people."
+  },
+  {
+   "name": "M3",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A great fallen oak tree lying across a rushing mountain stream, forming a natural bridge, a footpath leading up to it on both sides. No people."
+  },
+  {
+   "name": "M4",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. Two identical stone archways side by side in an old wall, the left one blocked with thorny brambles, the right one with deep dark water flooding its floor. No people, no signs."
+  },
+  {
+   "name": "M5",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. Looking straight down the centre of an endless spiral stone staircase, the same turns repeating again and again into the depth, one small light at the bottom. No people."
+  },
+  {
+   "name": "M6",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A golden laurel wreath hanging on the cold iron bars of an old prison cell window, pale light behind. No people."
+  },
+  {
+   "name": "MX",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A wise old barn owl perched on a bare branch in front of a huge pale full moon. No people."
+  },
+  {
+   "name": "SC",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A single tiny traveler seen from far behind, crossing a long narrow wooden plank bridge toward enormous misty mountains, carrying one small vermilion umbrella. Exactly one person."
+  },
+  {
+   "name": "S1",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A single pair of worn straw sandals resting on a dusty road that winds away to a far horizon, one small vermilion cord on one sandal. No people."
+  },
+  {
+   "name": "S2",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. ONE thin tired old horse walking slowly up a long mountain road, seen from the side, one head, four legs, one tail, a small vermilion saddle cloth. No people, no cart."
+  },
+  {
+   "name": "S3",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A half-carved stone lion statue emerging from a rough block of rock, an iron chisel and a wooden mallet resting at its base, stone chips on the ground, one small vermilion cloth. No people."
+  },
+  {
+   "name": "S4",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. Cross-section view of the ground: grass on top, deep dark soil below, a thin winding tunnel with ONE tiny earthworm leading down to a clear underground spring at the bottom. One small vermilion flower in the grass. No people."
+  },
+  {
+   "name": "S5",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An empty bamboo raft with a long bamboo pole resting on it, pulled up at the bank of a very wide misty river, the far shore faint in the distance, one small vermilion lantern on the raft. No people."
+  },
+  {
+   "name": "S6",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, the only colour is deep indigo blue on the cloth and dye, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A large clay vat of deep indigo dye with a length of bright blue cloth hanging to dry on a bamboo pole above it. No people."
+  },
+  {
+   "name": "SX",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A small neat heap of pebbles in the foreground, and far behind it an enormous misty mountain with exactly the same shape, one small vermilion maple leaf beside the pebbles. No people."
+  },
+  {
+   "name": "UC",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A Buddhist monk with a shaved head in dark robes sitting at a low desk in front of a large open round window at night, seen from behind, looking out at misty hills, a small vermilion cushion beneath him. Exactly one person."
+  },
+  {
+   "name": "U1",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. ONE single arrow with white feathers standing upright, stuck in the centre of a round straw archery target on a wooden stand in an empty field, one small vermilion tassel on the arrow. No people."
+  },
+  {
+   "name": "U2",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. One extremely tall straight cedar tree seen from below, a climbing rope hanging down its trunk and coiled on the ground at the roots, one small vermilion leaf on the ground. No people."
+  },
+  {
+   "name": "U3",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A traditional Japanese biwa lute resting on an empty open wooden stage facing a garden, a small vermilion cord tied to its neck. No people."
+  },
+  {
+   "name": "U4",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. An old wooden board game box with rows of small round black and white stone pieces lined up along its edges, two small dice beside it on a tatami mat, one small vermilion cloth pouch. No people, no writing."
+  },
+  {
+   "name": "U5",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A full moon half hidden behind drifting clouds, seen through the bare thin branches of an old cherry tree, one last small vermilion leaf on a twig. No people."
+  },
+  {
+   "name": "U6",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A half-finished woven bamboo basket on a wooden floor, long loose bamboo strips still sticking out from its unfinished rim, one small vermilion flower beside it. No people."
+  },
+  {
+   "name": "UX",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A tiny thatched hermit hut among tall bamboo in quiet falling snow, one small vermilion lantern hanging by its door. No people."
+  }
+ ]
+}

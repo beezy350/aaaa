@@ -18,6 +18,7 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 - Madrimov script: Claude Doc "Boxing Dady: Madrimov biography and Bivol vs Smith breakdown" (verified facts table inside).
 
 ## Rules
+- Voice pronunciation (owner, Dec 17): never leave "final" alone in a script (the voice reads it the English way). Always write it with the word for the bout: "final jangida", "chorak final jangida", "yarim final jangida".
 - Latin Uzbek, natural spoken style (no robotic phrasing), ASCII apostrophe in o' g'.
 - Facts only from pages actually opened; keep each source URL in the day's sources.txt. No invented quotes.
 - assets/bg4.jpg has old reel text burned in (PANJA ISHI, timer): do NOT use it; rotate bg1-3 only.

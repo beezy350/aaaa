@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "A01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Inside a roaring arena under blinding white ring lights, low angle from behind a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin, in dark trunks, standing on the ring ropes with two championship belts, one with a black leather strap and one with a red leather strap, slung over his shoulders, both belt plates plain gold and unreadable, gold confetti falling, haze. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. The Fergana Valley in Namangan region, Uzbekistan at golden hour: a dirt road lined with tall poplar trees, apricot orchards, distant snow-capped mountains, a small boy of about eight in simple clothes walking alone away from the camera, long warm shadows, dust in the air. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A03",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A dark old boxing gym lit by one hanging lamp, side view of a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin, shadowboxing in a southpaw stance with his right foot and right hand forward, wrapped hands, sweat and dust in the light beam. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A04",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An amateur boxing medal ceremony in a large hall, a young Central Asian boxer with short black hair seen from behind standing on the second-place step of a plain podium in a blue tracksuit with no writing, a silver medal ribbon around his neck, spotlights and a blurred crowd. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A05",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An amateur boxing ring with blue corner pads, a young Central Asian boxer in a blue singlet and blue headgear sitting on the stool in his corner, seen from behind, head slightly lowered, his coach's hand on his shoulder, bright television lights and a blurred crowd, bittersweet mood. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An ornate old theatre converted into a boxing venue, gilded balconies and red velvet seats, a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin seen from behind in a plain black robe walking down the aisle toward a brightly lit ring, crowd silhouettes and smoke. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A tense face-off in the center of a boxing ring under purple and magenta lights in Miami, over the shoulder of a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin, facing a stocky Latino boxer with short black hair and a trimmed beard whose face is in deep shadow, the referee's arm between them, smoke. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A08",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. The moment after a decision is announced, a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin seen from behind in dark trunks, his gloved left arm raised high by the referee, his corner team rushing in, two championship belts held up beside him with plain unreadable plates, camera flashes and haze. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

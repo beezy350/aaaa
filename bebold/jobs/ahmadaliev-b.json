@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "A09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A packed home arena in Tashkent, fans waving plain blue, white and green flags and scarves with no writing, ring ropes in the foreground, a slim Central Asian boxer seen from behind walking to a neutral corner while the referee waves off the fight and the opponent sits against the ropes with his face turned away, warm spotlights. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A10",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A quiet locker room after a loss, a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin sitting alone on a bench seen from the side, a white towel over his bowed head hiding his face, taped hands resting on his knees, an empty hook on the wall, cold fluorescent light. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Dawn in the mountains of Uzbekistan, a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin in a dark hooded sweatshirt seen from behind running uphill on a rocky trail, his breath visible in the cold air, first orange sunlight on the peaks. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An elegant seaside arena in Monaco at night with the roof open to the starry sky, crystal chandeliers and palm trees, a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin in dark trunks seen from behind lifting a gold championship belt with a black leather strap above his head with both hands, the belt plate plain and unreadable, warm golden light. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A packed arena in Japan, a fierce exchange in the final round, over the shoulder of a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin, throwing a straight left hand at a muscular Japanese boxer in white trunks with short black hair whose face is turned away and in shadow, sweat spraying in the bright ring lights. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A14",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A home arena in Tashkent, a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin in dark trunks seen from behind standing over his opponent who is down on one knee on the canvas facing away, the referee stepping in with arms spread, a crowd waving plain blue, white and green flags, sweat in the lights. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An empty dark arena, a slim, compact Central Asian boxer in his late twenties, short height, with short black hair and light olive skin seen from behind standing alone at the ring apron holding his gloves in one hand, looking up at a single spotlight on the empty ring, smoke drifting, calm and determined mood. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  },
+  {
+   "name": "A16",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. An empty boxing ring under a single spotlight in a dark arena, a pair of red boxing gloves hanging by their laces from the top rope, smoke drifting through the beam. No people. Face not visible or in deep shadow. Natural anatomy, exactly one head per person, exactly two arms and two hands per person. No text, letters, numbers, logos, posters with writing, Olympic rings or watermarks."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "images": [
+  {
+   "name": "B01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A roaring arena, low angle from behind and slightly to the side of a very tall, lanky Uzbek boxer, 2.01 metres tall with very long arms and legs, lean athletic build, narrow waist, flat stomach, long lean muscles (not bulky, not fat), short black hair, light olive skin, short trimmed black beard, in plain dark blue trunks and dark blue gloves, standing in the ring with both arms raised in victory, face turned away and in shadow, white spotlights and haze, a crowd waving the flag of Uzbekistan: horizontal stripes of light blue, white and green separated by thin red lines, a small white crescent and white stars on the blue stripe. No medals. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, writing on clothing or ribbons, Olympic rings or watermarks."
+  },
+  {
+   "name": "B03",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A dusty village football pitch in Uzbekistan at sunset, side view from a distance of a thin boy of about ten in a white t-shirt and shorts, wearing sneakers, running toward a worn football lying on the ground a few steps ahead of him, the ball clearly separate from his feet, simple wooden goalposts and mountains in the background. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, writing on clothing or ribbons, Olympic rings or watermarks."
+  },
+  {
+   "name": "B06",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A world championship amateur boxing medal ceremony, front view from a distance of a very tall, lanky Uzbek boxer, 2.01 metres tall with very long arms and legs, lean athletic build, narrow waist, flat stomach, long lean muscles (not bulky, not fat), short black hair, light olive skin, short trimmed black beard in a plain blue tracksuit, standing on the top step of a plain podium, a gold medal on a plain ribbon hanging on his chest in front, his face in shadow under a strong backlight, spotlights and a blurred crowd. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, writing on clothing or ribbons, Olympic rings or watermarks."
+  },
+  {
+   "name": "B07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. The Olympic super-heavyweight final in a quiet arena with empty seats, over the shoulder of a very tall, lanky Uzbek boxer, 2.01 metres tall with very long arms and legs, lean athletic build, narrow waist, flat stomach, long lean muscles (not bulky, not fat), short black hair, light olive skin, short trimmed black beard in a plain blue vest, blue shorts and blue headgear, landing a long straight left hand on a stocky Mexican-American boxer with a buzz cut in a plain red vest, red shorts and red headgear whose face is turned away, the taller boxer clearly much taller and slimmer, sweat spraying, bright television lights. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, writing on clothing or ribbons, Olympic rings or watermarks."
+  },
+  {
+   "name": "B10",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A very tall, lean Uzbek boxer in a plain blue tracksuit seen from behind standing alone in a huge empty arena, the flag of Uzbekistan draped over his shoulders like a cape: three horizontal stripes of light blue on top, white in the middle and green at the bottom, separated by two thin red lines, a small white crescent and twelve small white stars in the top left of the blue stripe, soft spotlight from above. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, writing on clothing or ribbons, Olympic rings or watermarks."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.jpg",
+   "title": "6 Xunzi lines for anyone who feels behind.",
+   "accent": [
+    "feels behind."
+   ],
+   "sub": "A Chinese philosopher from the 3rd century BC.",
+   "text_y": 1400,
+   "img_h": 1390
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I · Half steps",
+   "title": "Skip the small steps and you never go a thousand miles.",
+   "accent": [
+    "a thousand miles."
+   ],
+   "sub": "Every long road is just short ones added up."
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II · The old horse",
+   "title": "A worn-out horse still gets there in ten days.",
+   "accent": [
+    "in ten days."
+   ],
+   "sub": "Its whole secret: it doesn't give up."
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III · The chisel",
+   "title": "Keep carving, and even metal and stone give way.",
+   "accent": [
+    "metal and stone"
+   ],
+   "sub": "Quit halfway, and rotten wood won't even break."
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV · The earthworm",
+   "title": "No claws. No fangs. It still drinks from the deepest springs.",
+   "accent": [
+    "deepest springs."
+   ],
+   "sub": "What an earthworm does have is total focus."
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V · The boat",
+   "title": "You don't have to swim to cross the river.",
+   "accent": [
+    "cross the river."
+   ],
+   "sub": "Take a boat. Wise people aren't born different, they use good tools."
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI · The dye",
+   "title": "Blue comes from indigo, yet it's bluer than the plant.",
+   "accent": [
+    "bluer than the plant."
+   ],
+   "sub": "Where you started doesn't cap how far you get."
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which one do you need this week?",
+   "accent": [
+    "this week?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.jpg",
+   "title": "6 notes a Japanese monk left 700 years ago. They still sting.",
+   "accent": [
+    "still sting."
+   ],
+   "sub": "Yoshida Kenko, Essays in Idleness, around 1330.",
+   "text_y": 1330,
+   "img_h": 1300
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I · The archer",
+   "title": "Never hold two arrows.",
+   "accent": [
+    "two arrows."
+   ],
+   "sub": "Counting on the second makes you careless with the first."
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II · The tree climber",
+   "title": "You slip when it starts to feel easy.",
+   "accent": [
+    "feel easy."
+   ],
+   "sub": "A master climber kept silent up high. He warned his man near the bottom."
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III · The beginner",
+   "title": "Practice where people can laugh at you.",
+   "accent": [
+    "laugh at you."
+   ],
+   "sub": "Those who hide until they're good never master any art."
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV · The dice player",
+   "title": "Don't play to win. Play not to lose.",
+   "accent": [
+    "not to lose."
+   ],
+   "sub": "Advice from a champion of sugoroku, an old Japanese board game."
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V · The cloudy moon",
+   "title": "Beauty isn't only in full bloom.",
+   "accent": [
+    "full bloom."
+   ],
+   "sub": "Buds about to open and fallen petals deserve a look too."
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI · The loose end",
+   "title": "Leave something unfinished.",
+   "accent": [
+    "unfinished."
+   ],
+   "sub": "Kenko found a gap more charming than a perfect set."
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which note will you keep?",
+   "accent": [
+    "you keep?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

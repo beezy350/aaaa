@@ -1,0 +1,92 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.jpg",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "LINES MOST PEOPLE",
+    "NEVER READ:"
+   ],
+   "sizes": [
+    130,
+    96,
+    96
+   ],
+   "sub": "They're not in The Prince. They're in his other book."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Keep the plan quiet",
+   "body": [
+    "It's enough to ask a man",
+    "for his weapons, without adding",
+    "what you mean to do with them."
+   ],
+   "kicker": "Never announce your next move.",
+   "src": "— Discourses, Book I, ch. 44"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Insults arm your enemy",
+   "body": [
+    "Threats only make him careful.",
+    "Abuse only deepens his hatred."
+   ],
+   "kicker": "Neither one costs him any strength.",
+   "src": "— Discourses, Book II, ch. 26"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Make it look like a choice",
+   "body": [
+    "When you're forced to act,",
+    "do it as if you wanted to,",
+    "and you still earn the goodwill."
+   ],
+   "kicker": "Same step, far more credit.",
+   "src": "— Discourses, Book I, ch. 51"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "No option is clean",
+   "body": [
+    "Get rid of one problem",
+    "and you run into another.",
+    "Take the path that does least harm."
+   ],
+   "kicker": "Stop waiting for perfect.",
+   "src": "— Discourses, Book I, ch. 6"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "The past is a forecast",
+   "body": [
+    "To see what's about to happen,",
+    "look at what already has.",
+    "Human passions stay the same in every age."
+   ],
+   "kicker": "Study old patterns first.",
+   "src": "— Discourses, Book III, ch. 43"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Old glory buys no pardon",
+   "body": [
+    "A well-run state never weighs",
+    "someone's services against their crimes."
+   ],
+   "kicker": "Keep the two accounts separate.",
+   "src": "— Discourses, Book I, ch. 24"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which line surprised you?",
+   "body": [
+    "Comment the number.",
+    "Save this for the week",
+    "somebody tests you."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "images": [
+  {
+   "name": "U4",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A traditional Japanese furin wind chime, a small clear glass bell open at the bottom, hanging on a thin string from the wooden eaves of an old house, a long narrow blank vermilion paper strip swinging below it in the breeze, soft maple leaves behind. Subject in the upper two thirds of the picture. No lamp, no people, no writing."
+  },
+  {
+   "name": "U5",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. ONE folded closed Japanese wagasa oil-paper umbrella in vermilion, slim, leaning upright against a wooden pillar on the porch of a small tea house, a clear bright empty sky and a dry sunny garden beyond. Subject in the upper two thirds of the picture. No people."
+  }
+ ]
+}

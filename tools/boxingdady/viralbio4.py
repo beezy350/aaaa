@@ -70,7 +70,7 @@ for k, f in enumerate(imgs):
         VFR[k] = (np.frombuffer(raw, np.uint8).reshape(-1, vh, cw, 3), fps, off)
     else:
         im = np.asarray(ImageOps.fit(Image.open(f'{SD}/{f}').convert('RGB'), (int(W * 1.12), int(H * 1.12))), np.uint8)
-        SHOT[k] = (im, depth(im), MOVE.get(k, MOVES[k % len(MOVES)]))
+        SHOT[k] = (im, (np.full(im.shape[:2], 0.5, np.float32) if os.environ.get('FLAT') else depth(im)), MOVE.get(k, MOVES[k % len(MOVES)]))
 def video_frame(k, tsec, L):
     fr_, fps, off = VFR[k]; n = len(fr_); av = n / fps - off
     if L > av: tsec *= max(0.6, av / L)                       # slow the clip to fill the slide

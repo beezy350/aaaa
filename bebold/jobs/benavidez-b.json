@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "D02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A dim kitchen in a small house in Phoenix, Arizona at night, a chubby thirteen-year-old Mexican-American boy in an oversized grey hoodie seen from behind sitting alone at the table, a plate in front of him, warm lamp light, desert night outside the window. Face not visible or in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs; boxers wear boxing gloves and boxing boots. No text, letters, numbers, logos, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "D03",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A small hot boxing gym in Arizona at sunrise, a heavy-set teenage Mexican-American boy in a sweat-soaked grey hoodie skipping rope, seen from behind, his father, a strong middle-aged Mexican man in a cap, holding a stopwatch beside him, light shafts through dusty windows. Face not visible or in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs; boxers wear boxing gloves and boxing boots. No text, letters, numbers, logos, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "D05",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A cold empty locker room, a green championship belt lying on a bench next to a small sealed urine sample cup, harsh fluorescent light, shadows. No people. Face not visible or in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs; boxers wear boxing gloves and boxing boots. No text, letters, numbers, logos, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "D06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. A weigh-in stage with a large silver scale, a powerfully built Mexican-American cruiserweight boxer in his late twenties, 1.88 m tall, broad muscular shoulders and thick arms, short dark hair, light tan skin, a short dark beard seen from behind stepping off the scale with his head down, a blurred crowd, cold blue light, sad mood. Face not visible or in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs; boxers wear boxing gloves and boxing boots. No text, letters, numbers, logos, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "D07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Dawn in the Arizona desert, a powerfully built Mexican-American cruiserweight boxer in his late twenties, 1.88 m tall, broad muscular shoulders and thick arms, short dark hair, light tan skin, a short dark beard in a dark hooded sweatshirt seen from behind running alone up a rocky desert trail between tall saguaro cacti, orange sunrise. Face not visible or in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs; boxers wear boxing gloves and boxing boots. No text, letters, numbers, logos, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "D09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Close side view in a boxing ring of a powerfully built Mexican-American cruiserweight boxer in his late twenties, 1.88 m tall, broad muscular shoulders and thick arms, short dark hair, light tan skin, a short dark beard throwing a hard left hook, his right glove held tight to his chin, his right forearm wrapped with white tape under the glove, sweat flying, bright ring lights, the opponent out of focus. Face not visible or in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs; boxers wear boxing gloves and boxing boots. No text, letters, numbers, logos, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "D11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. a powerfully built Mexican-American cruiserweight boxer in his late twenties, 1.88 m tall, broad muscular shoulders and thick arms, short dark hair, light tan skin, a short dark beard in black and gold trunks and black gloves seen from behind standing alone in the center of a dark ring, arms at his sides, thirty-three thin spotlight beams around the ring, smoke, unbeaten feeling. Face not visible or in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs; boxers wear boxing gloves and boxing boots. No text, letters, numbers, logos, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "D12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Ringside at a big boxing event, a compact Ukrainian heavyweight boxer with a shaved head and a long dark forelock on top, light skin wearing a dark suit, sitting in the front row seen from behind and slightly to the side, looking up at the brightly lit ring where a muscular Mexican-American boxer stands, smoke and spotlights. Face not visible or in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs; boxers wear boxing gloves and boxing boots. No text, letters, numbers, logos, writing on clothing, belts with readable plates or watermarks."
+  }
+ ]
+}

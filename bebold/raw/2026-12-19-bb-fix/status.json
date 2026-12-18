@@ -1,0 +1,173 @@
+{
+ "job": "2026-12-19-bb-fix",
+ "results": [
+  {
+   "name": "M2",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 144,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 144
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1516
+   }
+  },
+  {
+   "name": "M4",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 130,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 130
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1502
+   }
+  },
+  {
+   "name": "M5",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 131,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 131
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1503
+   }
+  },
+  {
+   "name": "M6",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 152,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 152
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1524
+   }
+  },
+  {
+   "name": "S2",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 154,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 154
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1526
+   }
+  },
+  {
+   "name": "S3",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 167,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 167
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1539
+   }
+  },
+  {
+   "name": "S5",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 162,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 162
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1534
+   }
+  },
+  {
+   "name": "U1",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 164,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 164
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1536
+   }
+  },
+  {
+   "name": "U4",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "U5",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "images": [
+  {
+   "name": "M1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A large wooden ship's steering wheel with eight handles seen straight from the front, filling the centre, its left half old, cracked and wrapped in seaweed and barnacles, its right half polished and golden, a stormy sea and dark clouds behind filling the whole picture to the edges. All eight handles fully visible with space around. No people."
+  },
+  {
+   "name": "M3",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. ONE very tall thin sunflower with ochre petals bending over in a violent storm wind, its small shallow roots being torn up out of dry cracked earth, dark rain clouds and flat empty plain behind filling the whole picture to the edges. Whole plant visible from roots to flower in the middle of the picture. No people."
+  }
+ ]
+}

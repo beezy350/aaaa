@@ -252,7 +252,28 @@ def cards_frame(tt):
         bg = paste_card(bg, c, cx, cy, rot, sc, shade)
         if u < 0.12 and i > 0: bg = np.roll(bg, (int(10 * (1 - u / .12)), 0), (0, 1))
     return bg, (tt % seg) / seg
+VS = E('VS', [])
+def versus_frame(tt):
+    a, b = VS; L = shot_frame(a, 0.5); R = shot_frame(b, 0.5)
+    hit = 0.75; u = min(1, tt / hit); e = 1 - (1 - u) ** 3
+    sl = int(W * 0.12)                                   # slant of the split
+    xs = np.arange(W)[None, :]; ys = np.arange(H)[:, None]
+    split = W / 2 + sl * (0.5 - ys / H)
+    off = (1 - e) * W * 0.6
+    Ls = np.roll(L, int(-off), 1); Rs = np.roll(R, int(off), 1)
+    if tt > hit:
+        v = min(1, (tt - hit) / (HOOK - hit)); z = 1 + 0.06 * v
+        Ls = zoom(Ls, z, W * 0.3, H / 2); Rs = zoom(Rs, z, W * 0.7, H / 2)
+    left = (xs < split - off)[..., None]; right = (xs > split + off)[..., None]
+    fr = np.where(left, Ls, np.where(right, Rs, 0))
+    fr = fr.astype(np.uint8)
+    line = (np.abs(xs - split) < 5)
+    if tt >= hit * 0.9: fr[line] = (255, 196, 0)
+    if hit <= tt < hit + 0.18:
+        q = 1 - (tt - hit) / 0.18; fr = np.roll(fr, (int(srng.normal(0, 18 * q)), int(srng.normal(0, 18 * q))), (0, 1)); fr = rgb_split(fr, 16 * q)
+    return fr, (1.0 if tt < hit else (tt - hit) / 0.12)
 def montage_frame(tt):
+    if HOOK_STYLE == 'versus': return versus_frame(tt)
     if HOOK_STYLE == 'cards': return cards_frame(tt)
     seg = HOOK / len(MONTAGE); i = min(len(MONTAGE) - 1, int(tt / seg)); u = (tt - i * seg) / seg; k = MONTAGE[i]
     fr = frame_at(k, slides[k][0] + 0.5) if k in VFR else shot_frame(k, 0.5)
@@ -269,7 +290,7 @@ for fi in range(int(D * FPS)):
     if MONTAGE and tt < HOOK: fr, mu = montage_frame(tt)
     else: fr = fx(frame_at(k, tt), k, tt)
     g = grade(fr)
-    if mu is not None and mu < 0.12 and HOOK_STYLE != 'cards': g = np.clip(g + 0.45 * (1 - mu / 0.12), 0, 1)
+    if mu is not None and mu < 0.12 and HOOK_STYLE == 'montage': g = np.clip(g + 0.45 * (1 - mu / 0.12), 0, 1)
     if any(h <= tt < h + 0.12 for h in HITS): g = np.clip(g + 0.4 * (1 - min(tt - h for h in HITS if h <= tt) / 0.12), 0, 1)
     if k in LEAK and tt - a < 1.2: g = leak(g, (tt - a) / 1.2)
     tin = TRANS.get(k, '')
@@ -280,7 +301,7 @@ for fi in range(int(D * FPS)):
     d.rectangle([0, H - BAR + 6, int(W * tt / D), H - BAR + 12], fill=GOLD)              # progress bar
     if tt < HOOK and HOOK_TXT:
         al = min(1, tt / 0.25); sc = 1 + 0.2 * max(0, 1 - tt / 0.2)
-        if HOOK_STYLE == 'cards':
+        if HOOK_STYLE in ('cards', 'versus'):
             words = [(r, w) for r, line in enumerate(HOOK_TXT) for w in line.split()]; t0 = 0.25
             for r, line in enumerate(HOOK_TXT):
                 f = FA(118 if r == 0 else 138)
@@ -327,7 +348,9 @@ for k, (a, b) in enumerate(slides):
 for a, *_ in CALLS: add('stamp', a, 0.6)
 for h in HITS: add('impact_boom', h, 0.55)
 if MONTAGE:
-    if HOOK_STYLE == 'cards':
+    if HOOK_STYLE == 'versus':
+        add('whoosh', 0.05, 0.4); add('whoosh', 0.3, 0.35); add('impact_boom', 0.72, 0.7); add('punch', 0.74, 0.5)
+    elif HOOK_STYLE == 'cards':
         sg = (HOOK - 0.75) / len(MONTAGE)
         for i in range(len(MONTAGE)): add('whoosh', i * sg, 0.3); add('punch', i * sg + sg * 0.6, 0.22)
         add('impact_boom', HOOK - 0.1, 0.5)

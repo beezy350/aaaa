@@ -110,7 +110,21 @@ def frame_at(k, tt):
 vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * .75), int(H * .62)), 0, 0, 360, 1, -1)
 vig = cv2.GaussianBlur(vig, (0, 0), 160)[..., None] * 0.45 + 0.55
 rng = np.random.default_rng(7)
+LOOK = os.environ.get('LOOK', 'dark'); SOUND = os.environ.get('SOUND', 'fx')
+if LOOK == 'bright':
+    vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * .85), int(H * .7)), 0, 0, 360, 1, -1)
+    vig = cv2.GaussianBlur(vig, (0, 0), 200)[..., None] * 0.18 + 0.82
 def grade(fr):
+    if LOOK == 'bright':
+        a = fr.astype(np.float32) / 255
+        a = a ** 0.82                                            # lift shadows and mids
+        lum = a.mean(2, keepdims=True)
+        glow = cv2.GaussianBlur(np.clip(a - 0.6, 0, 1), (0, 0), 25) * 0.9   # soft bloom from highlights
+        a = a + glow * np.array([1.0, 0.85, 0.65])
+        a = a + (lum - .5) * np.array([.03, .015, -.02])         # gentle warm highlights
+        a = lum + (a - lum) * 1.05
+        a = a * vig + rng.normal(0, 0.012, (H // 2, W // 2, 1)).repeat(2, 0).repeat(2, 1)
+        return np.clip(a, 0, 1)
     a = fr.astype(np.float32) / 255; lum = a.mean(2, keepdims=True)
     a = np.clip((a - .5) * 1.1 + .5, 0, 1)
     a = a + (0.5 - lum) * np.array([-.02, .0, .035]) + (lum - .5) * np.array([.05, .02, -.04])
@@ -341,13 +355,18 @@ def add(name, at, gain):
     for ext in ('mp3', 'wav'):
         fp = f'{SFXD}/{name}.{ext}'
         if SFXD and os.path.exists(fp): ev.append((fp, at, gain * 0.5)); return
-add('impact_boom', 0.05, 0.9); add('bell', 0.1, 0.6)
-for k, (a, b) in enumerate(slides):
+if SOUND == 'scene':
+    for k, (a, b) in enumerate(slides):
+        for name, gn in SFX.get(k, []): add(name, a + 0.05, gn)
+    if HOOK_STYLE == 'versus': add('glove_hits', 0.6, 0.5)
+elif True:
+  add('impact_boom', 0.05, 0.9); add('bell', 0.1, 0.6)
+  for k, (a, b) in enumerate(slides):
     if k and TRANS.get(k, 'whip') not in ('fade', 'cut', 'iris'): add('whoosh', max(0, a - 0.15), 0.45)
     for name, gn in SFX.get(k, []): add(name, a + 0.1, gn)
-for a, *_ in CALLS: add('stamp', a, 0.6)
-for h in HITS: add('impact_boom', h, 0.55)
-if MONTAGE:
+  for a, *_ in CALLS: add('stamp', a, 0.6)
+  for h in HITS: add('impact_boom', h, 0.55)
+if MONTAGE and SOUND != 'scene':
     if HOOK_STYLE == 'versus':
         add('whoosh', 0.05, 0.4); add('whoosh', 0.3, 0.35); add('impact_boom', 0.72, 0.7); add('punch', 0.74, 0.5)
     elif HOOK_STYLE == 'cards':
@@ -356,7 +375,7 @@ if MONTAGE:
         add('impact_boom', HOOK - 0.1, 0.5)
     else:
       for i in range(1, len(MONTAGE)): add('whoosh', i * HOOK / len(MONTAGE) - 0.08, 0.35)
-if CTA: add('impact_boom', D - 3.2, 0.7)
+if CTA and SOUND != 'scene': add('impact_boom', D - 3.2, 0.7)
 inputs = ['-i', f'{tmp}/voice.wav']; fl = ['[0]highpass=f=70,acompressor=threshold=0.1:ratio=2.5:attack=8:release=120:makeup=1.5[v]']; mix = '[v]'
 for i, (fp, at, gn) in enumerate(ev):
     inputs += ['-i', fp]; fl.append(f'[{i+1}]volume={gn:.2f},adelay={int(at*1000)}|{int(at*1000)},apad[s{i}]'); mix += f'[s{i}]'

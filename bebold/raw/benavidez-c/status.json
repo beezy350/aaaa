@@ -1,0 +1,43 @@
+{
+ "job": "benavidez-c",
+ "results": [
+  {
+   "name": "D01",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 199,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 199
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1571
+   }
+  },
+  {
+   "name": "D14",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 161,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 161
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1533
+   }
+  }
+ ]
+}

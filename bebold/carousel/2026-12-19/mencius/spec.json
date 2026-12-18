@@ -1,0 +1,83 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.jpg",
+   "title": "6 mistakes Mencius caught 2,300 years ago. We still make them.",
+   "accent": [
+    "still make them."
+   ],
+   "size": 70,
+   "sub": "China's most famous sage after Confucius.",
+   "text_y": 1385,
+   "img_h": 1400
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I · Rushing it",
+   "title": "He pulled up his sprouts to help them grow.",
+   "accent": [
+    "help them grow."
+   ],
+   "sub": "His son ran out to look. The whole field had withered."
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II · Pointing fingers",
+   "title": "He ran fifty steps, then laughed at the man who ran a hundred.",
+   "accent": [
+    "laughed"
+   ],
+   "size": 70,
+   "sub": "Both were soldiers fleeing the same battle."
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III · Slow damage",
+   "title": "The bare mountain used to be covered in trees.",
+   "accent": [
+    "covered in trees."
+   ],
+   "sub": "Axes came every day. Good character gets cut down the same way."
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV · Wanting everything",
+   "title": "You can't have both the fish and the bear's paw.",
+   "accent": [
+    "both"
+   ],
+   "sub": "Two delicacies, one choice. Know what you'd give up."
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V · Cursing hard times",
+   "title": "Before Heaven hands you a great task, it makes you suffer.",
+   "accent": [
+    "makes you suffer."
+   ],
+   "size": 72,
+   "sub": "Hunger, tired bones, ruined plans. Mencius called it training."
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI · Quitting later",
+   "title": "“I'll only steal one chicken a month, and stop next year.”",
+   "accent": [
+    "stop",
+    "next",
+    "year.”"
+   ],
+   "size": 72,
+   "sub": "If you know it's wrong, he asked, why wait?"
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which mistake is yours right now?",
+   "accent": [
+    "right now?"
+   ],
+   "sub": "Be honest. Comment the number."
+  }
+ ]
+}

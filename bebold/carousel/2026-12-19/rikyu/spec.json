@@ -1,0 +1,79 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.jpg",
+   "title": "6 rules from a Japanese tea master that sound easy. Try keeping them.",
+   "accent": [
+    "Try keeping them."
+   ],
+   "size": 70,
+   "sub": "Sen no Rikyu, 16th century. The 7th is in the caption.",
+   "text_y": 1340,
+   "img_h": 1280
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I · The bowl",
+   "title": "Make a satisfying bowl of tea.",
+   "accent": [
+    "satisfying"
+   ],
+   "sub": "Get the basic thing right before you decorate it."
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II · The charcoal",
+   "title": "Lay the charcoal so the water boils.",
+   "accent": [
+    "the water boils."
+   ],
+   "sub": "Nobody notices the fire. Everyone tastes the result."
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III · The flowers",
+   "title": "Arrange flowers as they grow in the field.",
+   "accent": [
+    "in the field."
+   ],
+   "sub": "Natural beats showy, every single time."
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV · The seasons",
+   "title": "In summer, suggest coolness. In winter, warmth.",
+   "accent": [
+    "coolness.",
+    "warmth."
+   ],
+   "sub": "You can't change the weather. You can change the room."
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V · The umbrella",
+   "title": "Be prepared for rain, even when it isn't raining.",
+   "accent": [
+    "prepared for rain,"
+   ],
+   "sub": "Calm people did their worrying early."
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI · The guests",
+   "title": "Give your guests every consideration.",
+   "accent": [
+    "every consideration."
+   ],
+   "sub": "They may forget the menu. They'll remember feeling cared for."
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which rule is hardest to live by?",
+   "accent": [
+    "hardest"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

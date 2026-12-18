@@ -1,0 +1,93 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.jpg",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "REASONS TO STOP",
+    "WAITING ON LUCK:"
+   ],
+   "sizes": [
+    130,
+    96,
+    96
+   ],
+   "sub": "Number 5 stings if you're hoping to be rescued."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Half of it is yours",
+   "body": [
+    "Fortune decides half of what we do,",
+    "but she leaves the other half,",
+    "or close to it, in our hands."
+   ],
+   "kicker": "Play your part hard.",
+   "src": "— The Prince, ch. 25"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Build before the flood",
+   "body": [
+    "An angry river drowns the plains.",
+    "While the weather is still fair,",
+    "people can raise dykes and banks."
+   ],
+   "kicker": "Quiet days are for preparing.",
+   "src": "— The Prince, ch. 25"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Shallow roots snap first",
+   "body": [
+    "States that rise all of a sudden",
+    "are like plants that shot up too fast.",
+    "One storm knocks them over."
+   ],
+   "kicker": "Grow down before you grow tall.",
+   "src": "— The Prince, ch. 7"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "A chance needs skill",
+   "body": [
+    "Without the opportunity, their talent",
+    "would have been wasted. Without talent,",
+    "the opportunity would have come in vain."
+   ],
+   "kicker": "Sharpen your tools before harvest.",
+   "src": "— The Prince, ch. 6"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "No one is coming",
+   "body": [
+    "Never let yourself fall",
+    "because you trust that somebody",
+    "will turn up to lift you again."
+   ],
+   "kicker": "Be your own safety net.",
+   "src": "— The Prince, ch. 24"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Bold beats careful",
+   "body": [
+    "It is better to be adventurous",
+    "than cautious."
+   ],
+   "kicker": "Ask. Start. Leave the harbour.",
+   "src": "— The Prince, ch. 25"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which reason got you moving?",
+   "body": [
+    "Comment the number.",
+    "Tag the friend who keeps saying",
+    "“maybe next year.”"
+   ]
+  }
+ ]
+}

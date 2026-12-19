@@ -110,7 +110,7 @@ def frame_at(k, tt):
 vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * .75), int(H * .62)), 0, 0, 360, 1, -1)
 vig = cv2.GaussianBlur(vig, (0, 0), 160)[..., None] * 0.45 + 0.55
 rng = np.random.default_rng(7)
-LOOK = os.environ.get('LOOK', 'dark'); SOUND = os.environ.get('SOUND', 'voice')  # voice (default, owner Dec 19: voiceover only) | scene | fx
+LOOK = os.environ.get('LOOK', 'dark'); SOUND = os.environ.get('SOUND', 'scene')  # scene (default, owner Dec 19: voice + copyright-free ElevenLabs scene effects, no music) | voice | fx
 if LOOK == 'bright':
     vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * .85), int(H * .7)), 0, 0, 360, 1, -1)
     vig = cv2.GaussianBlur(vig, (0, 0), 200)[..., None] * 0.18 + 0.82
@@ -376,15 +376,22 @@ if MONTAGE and SOUND != 'scene':
     else:
       for i in range(1, len(MONTAGE)): add('whoosh', i * HOOK / len(MONTAGE) - 0.08, 0.35)
 if CTA and SOUND != 'scene': add('impact_boom', D - 3.2, 0.7)
-if SOUND == 'voice': ev = []; MUSIC = ''  # voiceover only: no effects, no scene sounds, no music
-inputs = ['-i', f'{tmp}/voice.wav']; fl = ['[0]highpass=f=70,acompressor=threshold=0.1:ratio=2.5:attack=8:release=120:makeup=1.5[v]']; mix = '[v]'
+if SOUND == 'voice': ev = []  # voiceover only
+if os.environ.get('MUSIC_ON') != '1': MUSIC = ''  # owner adds music in Instagram; no music in the file unless MUSIC_ON=1
+# voice + effects bus (ducked under the voice) + optional music (ducked harder)
+inputs = ['-i', f'{tmp}/voice.wav']; fl = ['[0]highpass=f=70,acompressor=threshold=0.1:ratio=2.5:attack=8:release=120:makeup=1.5[v0]']
+nk = int(bool(ev)) + int(bool(MUSIC)); fl[0] += f';[v0]asplit={nk + 1}[v]' + ''.join(f'[key{j}]' for j in range(nk)) if nk else ''
+if not nk: fl[0] = fl[0].replace('[v0]', '[v]')
+mix = '[v]'; kj = 0
 for i, (fp, at, gn) in enumerate(ev):
-    inputs += ['-i', fp]; fl.append(f'[{i+1}]volume={gn:.2f},adelay={int(at*1000)}|{int(at*1000)},apad[s{i}]'); mix += f'[s{i}]'
+    inputs += ['-i', fp]; fl.append(f'[{i+1}]volume={gn:.2f},adelay={int(at*1000)}|{int(at*1000)},apad[s{i}]')
+if ev:
+    fl.append(''.join(f'[s{i}]' for i in range(len(ev))) + f'amix=inputs={len(ev)}:duration=longest:normalize=0[fxb]')
+    fl.append(f'[fxb][key{kj}]sidechaincompress=threshold=0.04:ratio=5:attack=20:release=400[fx]'); mix += '[fx]'; kj += 1
 if MUSIC:
     n = len(ev) + 1; inputs += ['-ss', str(MUSIC_OFF), '-i', MUSIC]
-    fl[0] = fl[0].replace('[v]', '[v0]') + ';[v0]asplit=2[v][key]'
     fl.append(f'[{n}]aresample={SR},aformat=channel_layouts=mono,volume={MUSIC_GAIN},afade=t=in:d=0.6,afade=t=out:st={D-2.5:.2f}:d=2.5[m0]')
-    fl.append('[m0][key]sidechaincompress=threshold=0.03:ratio=8:attack=15:release=350[mu]'); mix += '[mu]'
+    fl.append(f'[m0][key{kj}]sidechaincompress=threshold=0.03:ratio=8:attack=15:release=350[mu]'); mix += '[mu]'
 fl.append(f'{mix}amix=inputs={mix.count("[")}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5,alimiter=limit=0.84:level=disabled[a]')
 subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *inputs, '-filter_complex', ';'.join(fl), '-map', '[a]', '-ar', '48000', f'{tmp}/mix.wav'], check=True)
 subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', f'{tmp}/v.mp4', '-i', f'{tmp}/mix.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',

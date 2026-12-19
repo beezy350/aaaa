@@ -110,7 +110,7 @@ def frame_at(k, tt):
 vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * .75), int(H * .62)), 0, 0, 360, 1, -1)
 vig = cv2.GaussianBlur(vig, (0, 0), 160)[..., None] * 0.45 + 0.55
 rng = np.random.default_rng(7)
-LOOK = os.environ.get('LOOK', 'dark'); SOUND = os.environ.get('SOUND', 'fx')
+LOOK = os.environ.get('LOOK', 'dark'); SOUND = os.environ.get('SOUND', 'voice')  # voice (default, owner Dec 19: voiceover only) | scene | fx
 if LOOK == 'bright':
     vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * .85), int(H * .7)), 0, 0, 360, 1, -1)
     vig = cv2.GaussianBlur(vig, (0, 0), 200)[..., None] * 0.18 + 0.82
@@ -376,6 +376,7 @@ if MONTAGE and SOUND != 'scene':
     else:
       for i in range(1, len(MONTAGE)): add('whoosh', i * HOOK / len(MONTAGE) - 0.08, 0.35)
 if CTA and SOUND != 'scene': add('impact_boom', D - 3.2, 0.7)
+if SOUND == 'voice': ev = []; MUSIC = ''  # voiceover only: no effects, no scene sounds, no music
 inputs = ['-i', f'{tmp}/voice.wav']; fl = ['[0]highpass=f=70,acompressor=threshold=0.1:ratio=2.5:attack=8:release=120:makeup=1.5[v]']; mix = '[v]'
 for i, (fp, at, gn) in enumerate(ev):
     inputs += ['-i', fp]; fl.append(f'[{i+1}]volume={gn:.2f},adelay={int(at*1000)}|{int(at*1000)},apad[s{i}]'); mix += f'[s{i}]'

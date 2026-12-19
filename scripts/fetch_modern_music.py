@@ -2,31 +2,39 @@
 (CC0, public domain, CC BY), download them and make 25 s previews. Writes bebold/music/modern/."""
 import json, os, re, subprocess, urllib.parse, urllib.request
 UA = {"User-Agent": "BeBoldPipeline/1.0 (https://github.com/beezy350/aaaa)"}
-OUT = "bebold/music/modern"; os.makedirs(OUT + "/previews", exist_ok=True)
+# SET picks the search list and folder. "ambient" is the original Nov 18 library; "energy" is hard/fast music for fight Reels.
+SET = os.environ.get("MUSIC_SET", "energy")
+SETS = {
+ "ambient": ("bebold/music/modern", ["ambient music", "cinematic music", "ambient electronic", "dark ambient", "piano ambient", "lofi", "atmospheric music", "film score", "chill electronic", "drone ambient", "soundtrack instrumental", "meditation music"], 999, 24),
+ "energy": ("bebold/music/modern/energy", ["trap beat instrumental", "hip hop beat", "hip hop instrumental", "phonk", "epic trailer music", "epic orchestral battle", "action music", "rock instrumental", "hard rock guitar", "dubstep", "drum and bass", "taiko drums", "percussion epic", "Kevin MacLeod action", "Kevin MacLeod rock", "filmmusic epic cc-by", "sport workout music", "aggressive electronic", "No Copyright Music trap", "industrial metal"], 5, 60),
+}
+OUT, QUERIES, PER_QUERY, MAX = SETS[SET]; os.makedirs(OUT + "/previews", exist_ok=True)
 OK = re.compile(r"^(CC0|Public domain|CC BY [0-9.]+)$", re.I)
-OLD = re.compile(r"beethoven|chopin|mozart|bach|satie|debussy|schubert|liszt|vivaldi|brahms|tchaikovsky|handel|haydn|wagner|anthem|speech|interview|bird|recording of", re.I)
+OLD = re.compile(r"beethoven|chopin|mozart|bach|satie|debussy|schubert|liszt|vivaldi|brahms|tchaikovsky|handel|haydn|wagner|anthem|speech|interview|bird|recording of|suno|udio|\bAI\b|christmas", re.I)
 def api(**p):
     p.update(format="json")
     with urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p), headers=UA), timeout=60) as r:
         return json.load(r)
 seen, picks = set(), []
-for q in ["ambient music", "cinematic music", "ambient electronic", "dark ambient", "piano ambient", "lofi", "atmospheric music", "film score", "chill electronic", "drone ambient", "soundtrack instrumental", "meditation music"]:
+for q in QUERIES:
+    n = 0
     try:
         res = api(action="query", generator="search", gsrsearch=q + " filetype:audio", gsrnamespace=6, gsrlimit=40,
                   prop="imageinfo", iiprop="url|extmetadata|mediatype|size")
     except Exception as e:
         print("search fail", q, e); continue
-    for pg in (res.get("query") or {}).get("pages", {}).values():
+    for pg in sorted((res.get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 999)):
+        if n >= PER_QUERY: break
         t = pg["title"]
         if t in seen or OLD.search(t): continue
         seen.add(t); ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
         g = lambda k: re.sub("<[^>]+>", "", (md.get(k) or {}).get("value", "")).strip()
         lic = g("LicenseShortName"); dur = float(ii.get("duration") or 0)
         if not OK.match(lic) or not (50 <= dur <= 900): continue
-        picks.append({"title": t, "url": ii["url"], "license": lic, "artist": g("Artist")[:120], "dur": dur, "query": q})
+        picks.append({"title": t, "url": ii["url"], "license": lic, "artist": g("Artist")[:120], "dur": dur, "query": q}); n += 1
 print(len(picks), "candidates")
 done = []
-for p in picks[:24]:
+for p in picks[:MAX]:
     slug = re.sub(r"[^a-z0-9]+", "_", p["title"][5:].rsplit(".", 1)[0].lower())[:40].strip("_")
     src = f"/tmp/{slug}.src"
     try:

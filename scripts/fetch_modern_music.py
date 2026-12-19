@@ -2,9 +2,10 @@
 (CC0, public domain, CC BY), download them and make 25 s previews. Writes bebold/music/modern/."""
 import json, os, re, subprocess, urllib.parse, urllib.request
 UA = {"User-Agent": "BeBoldPipeline/1.0 (https://github.com/beezy350/aaaa)"}
-# SET picks the search list and folder. "ambient" is the original Nov 18 library; "energy" is hard/fast music for fight Reels.
-SET = os.environ.get("MUSIC_SET", "energy")
+# SET picks the search list and folder. "ambient" is the original Nov 18 library; "energy" is hard/fast music for fight Reels; "story" is emotional piano/strings for biographies.
+SET = os.environ.get("MUSIC_SET", "story")
 SETS = {
+ "story": ("bebold/music/modern/story", ["emotional piano", "sad piano instrumental", "inspiring cinematic", "emotional cinematic music", "motivational background music", "inspirational piano strings", "Scott Buckley", "Kevin MacLeod piano", "Kevin MacLeod emotional", "piano strings film music cc-by", "uplifting orchestral", "melancholic piano", "Alexander Nakarada", "Sascha Ende emotional", "hopeful piano", "No Copyright Music emotional", "epic emotional", "Keys of Moon", "documentary music piano", "heroic orchestral"], 6, 70),
  "ambient": ("bebold/music/modern", ["ambient music", "cinematic music", "ambient electronic", "dark ambient", "piano ambient", "lofi", "atmospheric music", "film score", "chill electronic", "drone ambient", "soundtrack instrumental", "meditation music"], 999, 24),
  "energy": ("bebold/music/modern/energy", ["trap beat instrumental", "hip hop beat", "hip hop instrumental", "phonk", "epic trailer music", "epic orchestral battle", "action music", "rock instrumental", "hard rock guitar", "dubstep", "drum and bass", "taiko drums", "percussion epic", "Kevin MacLeod action", "Kevin MacLeod rock", "filmmusic epic cc-by", "sport workout music", "aggressive electronic", "No Copyright Music trap", "industrial metal"], 5, 60),
 }

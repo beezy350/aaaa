@@ -1,0 +1,79 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.jpg",
+   "title": "6 short stories that catch people fooling themselves.",
+   "accent": [
+    "fooling themselves."
+   ],
+   "sub": "Han Feizi, China, 3rd century BC.",
+   "text_y": 1400,
+   "img_h": 1400
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I · The salesman",
+   "title": "“Nothing can pierce my shield. My spear can pierce anything.”",
+   "accent": [
+    "pierce anything.”"
+   ],
+   "sub": "Someone asked: so what if your spear hits your shield?",
+   "size": 72
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II · The pearl",
+   "title": "He bought the fancy box and gave back the pearl.",
+   "accent": [
+    "gave back the pearl."
+   ],
+   "sub": "The packaging was that good. People still shop this way."
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III · The fake musician",
+   "title": "He faked it in a band of 300. Then came the solos.",
+   "accent": [
+    "Then came the solos."
+   ],
+   "sub": "A new king wanted to hear them one by one. So he ran."
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV · The shoes",
+   "title": "He went home to get his measurements. His feet were right there.",
+   "accent": [
+    "right there."
+   ],
+   "sub": "By the time he got back, the market had closed.",
+   "size": 72
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V · The chopsticks",
+   "title": "It started with one pair of ivory chopsticks.",
+   "accent": [
+    "ivory chopsticks."
+   ],
+   "sub": "Next came jade cups, then towers. In the end he lost his kingdom."
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI · The painter",
+   "title": "Dogs are hard to paint. Ghosts are easy.",
+   "accent": [
+    "Ghosts are easy."
+   ],
+   "sub": "Everyone knows what a dog looks like. Nobody can check a ghost."
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which story sounds like someone you know?",
+   "accent": [
+    "someone you know?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

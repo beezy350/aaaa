@@ -1,0 +1,91 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.jpg",
+   "title_lines": [
+    "6 RULES FROM",
+    "MACHIAVELLI'S OWN",
+    "ART OF WAR:"
+   ],
+   "sizes": [
+    120,
+    104,
+    120
+   ],
+   "sub": "Not Sun Tzu's. He wrote one too, around 1520."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Brave is trained",
+   "body": [
+    "Nature creates few brave men.",
+    "Hard work and training make many."
+   ],
+   "kicker": "You weren't born behind.",
+   "src": "— The Art of War, Book VII"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Discipline beats rage",
+   "body": [
+    "In war, discipline",
+    "counts for more than fury."
+   ],
+   "kicker": "Temper burns out. Routine doesn't.",
+   "src": "— The Art of War, Book VII"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Spotted? Switch",
+   "body": [
+    "Once you notice the enemy",
+    "has seen your plan coming,",
+    "change it."
+   ],
+   "kicker": "Stubborn is not the same as strong.",
+   "src": "— The Art of War, Book VII"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Empty pots lose wars",
+   "body": [
+    "Whoever doesn't stock up on food",
+    "is beaten without steel."
+   ],
+   "kicker": "Check your reserves before your courage.",
+   "src": "— The Art of War, Book VII"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Stay sharp after a win",
+   "body": [
+    "Chase a broken opponent in disorder",
+    "and you go from victor",
+    "to vanquished."
+   ],
+   "kicker": "Finish as carefully as you began.",
+   "src": "— The Art of War, Book VII"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Pick your battles",
+   "body": [
+    "Good captains never engage",
+    "unless necessity compels them",
+    "or opportunity calls."
+   ],
+   "kicker": "Let everything else fly past.",
+   "src": "— The Art of War, Book VII"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which rule fits your week?",
+   "body": [
+    "Comment the number.",
+    "Send this to someone",
+    "who only knows Sun Tzu."
+   ]
+  }
+ ]
+}

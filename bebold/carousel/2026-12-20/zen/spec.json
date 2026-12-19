@@ -1,0 +1,77 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.jpg",
+   "title": "6 Zen stories from Japan you can read in ten seconds each.",
+   "accent": [
+    "ten seconds each."
+   ],
+   "sub": "Retold from the classic collection 101 Zen Stories.",
+   "text_y": 1390,
+   "img_h": 1400
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I · The muddy road",
+   "title": "“I left the girl there. Are you still carrying her?”",
+   "accent": [
+    "still carrying her?”"
+   ],
+   "sub": "One monk helped her across the mud. The other stewed about it until night."
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II · The burglar",
+   "title": "“I wish I could give him this beautiful moon.”",
+   "accent": [
+    "this beautiful moon.”"
+   ],
+   "sub": "A thief found nothing to take, so Ryokan handed him his own clothes."
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III · The samurai",
+   "title": "He drew his sword. “Here open the gates of hell!”",
+   "accent": [
+    "the gates of hell!”"
+   ],
+   "sub": "He put it away. “Here open the gates of paradise,” said Hakuin."
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV · The false accusation",
+   "title": "Blamed or cleared, he said the same thing: “Is that so?”",
+   "accent": [
+    "“Is that so?”"
+   ],
+   "sub": "The baby wasn't his. He still cared for it a whole year."
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V · The student who stole",
+   "title": "The whole class said: him or us. Bankei chose him.",
+   "accent": [
+    "Bankei chose him."
+   ],
+   "sub": "They already knew right from wrong. This one still had to learn."
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI · The shy wrestler",
+   "title": "He could beat his own teacher. In public, he froze.",
+   "accent": [
+    "In public, he froze."
+   ],
+   "sub": "Told to imagine himself as huge waves, he never lost again."
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which one would you tell a friend?",
+   "accent": [
+    "tell a friend?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

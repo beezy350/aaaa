@@ -1,0 +1,74 @@
+{
+ "images": [
+  {
+   "name": "M1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. ONE thick old wooden sword training post standing in a stone castle courtyard at dawn, its trunk hacked with hundreds of deep splintered axe-like sword cuts, wood chips on the ground, ONE simple wooden practice sword with a cross guard leaning against it. Scene fills the whole picture, main subject centred with space around it. No people."
+  },
+  {
+   "name": "M3",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. ONE antique iron bear trap with two open toothed semicircular jaws lying on a forest path half hidden under fallen autumn leaves, and one clear line of deer hoof prints in the mud that comes up the path, stops before the trap and curves away to the right, around it, into the trees. Scene fills the whole picture, main subject centred with space around it. No people."
+  },
+  {
+   "name": "M4",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. An abandoned Renaissance army camp: ONE large completely empty black iron cauldron hanging by its single handle from a simple wooden tripod over cold grey dead ashes, no fire, plain canvas tents behind, and a neat row of shining unused swords leaning on a rack beside it. No flags. Scene fills the whole picture, main subject centred with space around it. No people."
+  },
+  {
+   "name": "M5",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A wide churned muddy track leading into a dark misty swamp, ONE plain torn banner without symbols fallen in the mud in front, a few Renaissance morion helmets and swords dropped along the track, the last ones half sunk in black water. Scene fills the whole picture, main subject centred with space around it. No people."
+  },
+  {
+   "name": "MX",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. ONE old plain Renaissance wooden military side drum with rope lacing standing in a quiet meadow of tall grass and wildflowers, exactly TWO straight slim drumsticks lying crossed on top of its skin. Scene fills the whole picture, main subject centred with space around it. No people."
+  },
+  {
+   "name": "S3",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. ONE ancient Chinese sheng mouth organ, a compact ring of slim upright bamboo pipes of different lengths rising from one small round lacquered wind chamber with a short curved mouthpiece on its side, resting on a low wooden stool, rows of empty low stools fading into mist behind, a small vermilion tassel on the instrument. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "S4",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. ONE pair of ancient Chinese black cloth slippers, flat, without laces, soft upturned toes and thin woven soles, displayed on a simple wooden market table, beside them a thin straw measuring cord with small knots, a small vermilion cloth under the slippers. Exactly two shoes, no modern shoes. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "S6",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. ONE ordinary Chinese village dog sitting upright in full view like a painter's model, one head, four legs, one tail, beside it a tall simple wooden stand with a completely blank hanging silk scroll, a small clay jar with three plain bamboo ink brushes, a small vermilion cord around the dog's neck. Black and grey ink tones. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "U1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. ONE pair of traditional Japanese geta, flat wooden clogs with two wooden teeth under each sole and plain vermilion V-shaped thong straps, left standing in the mud in the middle of a rainy country road, puddles with rain rings, misty rice fields. Exactly two geta, plain straps without any marks. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "U3",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. ONE Japanese katana resting horizontally on a traditional low wooden sword stand, its vermilion scabbard pulled back so that a hand's width of bright steel blade shows between the black wrapped handle with round guard and the mouth of the scabbard. One sword, one handle, one scabbard, all in one straight gently curved line. Empty quiet room. Subject in the upper two thirds of the picture. No people."
+  }
+ ]
+}

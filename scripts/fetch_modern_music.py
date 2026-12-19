@@ -5,7 +5,7 @@ UA = {"User-Agent": "BeBoldPipeline/1.0 (https://github.com/beezy350/aaaa)"}
 # SET picks the search list and folder. "ambient" is the original Nov 18 library; "energy" is hard/fast music for fight Reels; "story" is emotional piano/strings for biographies.
 SET = os.environ.get("MUSIC_SET", "story")
 SETS = {
- "story": ("bebold/music/modern/story", ["emotional piano", "sad piano instrumental", "inspiring cinematic", "emotional cinematic music", "motivational background music", "inspirational piano strings", "Scott Buckley", "Kevin MacLeod piano", "Kevin MacLeod emotional", "piano strings film music cc-by", "uplifting orchestral", "melancholic piano", "Alexander Nakarada", "Sascha Ende emotional", "hopeful piano", "No Copyright Music emotional", "epic emotional", "Keys of Moon", "documentary music piano", "heroic orchestral"], 6, 70),
+ "story": ("bebold/music/modern/story", ["Ross Bugden", "Scott Buckley", "Scott Buckley piano", "WinnieTheMoog", "Alexander Nakarada", "Sascha Ende", "Keys of Moon", "Alex-Productions", "Infraction cinematic", "Infraction piano", "Oleg Mazur piano", "cinematic piano", "sad piano", "emotional", "inspiring", "inspirational", "uplifting", "MacLeod Heartbreaking", "MacLeod Despair and Triumph", "MacLeod Touching Moments", "MacLeod Bittersweet", "MacLeod At Rest", "MacLeod Reawakening", "MacLeod Anguish", "MacLeod Almost in F", "MacLeod Sad Trio", "MacLeod Dreams Become Real", "MacLeod Prelude and Action", "MacLeod Immersed", "MacLeod Long Note", "MacLeod Crusade", "MacLeod Memoriam", "MacLeod piano", "Rafael Krux", "MusicLFiles piano", "Frank Schroeter piano"], 5, 90),
  "ambient": ("bebold/music/modern", ["ambient music", "cinematic music", "ambient electronic", "dark ambient", "piano ambient", "lofi", "atmospheric music", "film score", "chill electronic", "drone ambient", "soundtrack instrumental", "meditation music"], 999, 24),
  "energy": ("bebold/music/modern/energy", ["trap beat instrumental", "hip hop beat", "hip hop instrumental", "phonk", "epic trailer music", "epic orchestral battle", "action music", "rock instrumental", "hard rock guitar", "dubstep", "drum and bass", "taiko drums", "percussion epic", "Kevin MacLeod action", "Kevin MacLeod rock", "filmmusic epic cc-by", "sport workout music", "aggressive electronic", "No Copyright Music trap", "industrial metal"], 5, 60),
 }
@@ -47,4 +47,6 @@ for p in picks[:MAX]:
         p["slug"] = slug; done.append(p); print("OK", slug, p["license"], int(p["dur"]))
     except Exception as e:
         print("FAIL", slug, e)
-json.dump(done, open(f"{OUT}/licenses.json", "w"), indent=1)
+old = json.load(open(f"{OUT}/licenses.json")) if os.path.exists(f"{OUT}/licenses.json") else []  # keep earlier finds
+new = {x["slug"] for x in done}
+json.dump([x for x in old if x["slug"] not in new] + done, open(f"{OUT}/licenses.json", "w"), indent=1)

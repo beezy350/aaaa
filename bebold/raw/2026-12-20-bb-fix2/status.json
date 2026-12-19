@@ -1,0 +1,81 @@
+{
+ "job": "2026-12-20-bb-fix2",
+ "results": [
+  {
+   "name": "U1",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 166,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 166
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1538
+   }
+  },
+  {
+   "name": "U3",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 177,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 177
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1549
+   }
+  },
+  {
+   "name": "S1",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 156,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 156
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1528
+   }
+  },
+  {
+   "name": "S5",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 160,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 160
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1532
+   }
+  }
+ ]
+}

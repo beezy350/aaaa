@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "M1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. ONE small white dove bowing low on a rocky ledge, holding an olive branch in its beak, before ONE huge proud eagle that turns its head away with its wings half raised. Natural bird anatomy, each bird with one head, two wings and two legs. Scene fills the whole picture, main subject centred with space around it. No people."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "series": "AFSONAVIY JANG",
+ "subtitle": "TAYSON vs BERBIK · 1986",
+ "slides": [
+  {
+   "kind": "cover",
+   "bg": "../../assets/bg3.jpg",
+   "big": "5:35",
+   "headline": "20 YOSHLI TAYSONGA CHEMPION BO'LISH UCHUN SHUNCHA VAQT YETDI",
+   "body": [
+    "Jang qanday o'tganini slaydlarda ko'ring"
+   ]
+  },
+  {
+   "bg": "../../assets/bg1.jpg",
+   "headline": "22-NOYABR, 1986",
+   "body": [
+    "Las-Vegas Hilton, WBC og'ir vazn kamari uchun jang",
+    "Tayson: 27-0, endigina 20 yoshda",
+    "Berbik: 31-4-1, 32 yoshli chempion, kamarni birinchi marta himoya qilardi",
+    "Bukmekerlar nazarida Berbik 3 ga 1 hisobida autsayder edi"
+   ]
+  },
+  {
+   "bg": "../../assets/bg2.jpg",
+   "headline": "BERBIKNING XATOSI",
+   "body": [
+    "U harakatlanib boks qilish o'rniga Tayson qarshisida turib olishni tanladi",
+    "Boshini qimirlatmadi, sho'ng'imadi, deyarli zarba ham bermadi",
+    "Taysonning kuchiga ko'krak bilan qarshi chiqish eng xavfli reja edi"
+   ]
+  },
+  {
+   "bg": "../../assets/bg3.jpg",
+   "headline": "1-RAUND: BOSIM",
+   "body": [
+    "Gongdan boshlab hujumda faqat Tayson edi",
+    "To'rt zarbali seriya Berbikni ringning narigi tomoniga uloqtirdi",
+    "Berbik oyoqda qoldi, lekin javob qaytara olmadi"
+   ]
+  },
+  {
+   "bg": "../../assets/bg1.jpg",
+   "headline": "2-RAUND: BIRINCHI YIQILISH",
+   "body": [
+    "Raund boshlanishi bilan Tayson yana seriya berdi",
+    "Kuchli chap yon zarbadan Berbik polga tushdi",
+    "U turdi, lekin Tayson to'xtamadi"
+   ]
+  },
+  {
+   "bg": "../../assets/bg2.jpg",
+   "big": "2:35",
+   "headline": "HAL QILUVCHI ZARBA",
+   "body": [
+    "Avval o'ng qo'l bilan tanaga, keyin chap yon zarba boshga",
+    "Berbik ikki marta turishga urindi va ikki marta yana yiqildi",
+    "Hakam Mills Leyn jangni to'xtatdi"
+   ]
+  },
+  {
+   "bg": "../../assets/bg3.jpg",
+   "headline": "TARIXDAGI ENG YOSH CHEMPION",
+   "body": [
+    "Tayson Floyd Pattersonning rekordini yangiladi",
+    "Keyinroq Tony Takerni ham yengib, mutlaq chempionga aylandi"
+   ],
+   "quote": "Har bir zarbani yomon niyat bilan urmoqchi edim",
+   "quote_by": "Mayk Tayson, jangdan keyin"
+  },
+  {
+   "kind": "end",
+   "bg": "../../assets/bg1.jpg",
+   "headline": "QO'RQMASLIK YAXSHI. LEKIN REJASIZ JASORAT NOKAUTGA OLIB BORADI.",
+   "cta": "Obuna bo'ling @boxing_dady"
+  }
+ ]
+}

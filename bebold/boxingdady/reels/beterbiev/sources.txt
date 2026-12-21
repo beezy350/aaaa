@@ -4,3 +4,8 @@ https://en.wikipedia.org/wiki/Dmitry_Bivol (Oct 12 2024 Riyadh, Beterbiev MD, un
 https://www.boxing247.com/boxing-news/artur-beterbiev-returns-february-20-after-two-years-waiting-on-bivol/311963 (return Feb 20 2027, Yekaterinburg)
 Voice: janob-voice- voice/eleven_out/2026-12-21_beterbiev_janob_uz; sounds voice/sfx/beterbiev_scenes. Stills: bebold/raw/beterbiev-a. Commons: no free Beterbiev photo found.
 Preview v1 rendered Dec 21 (126 s). Slides in slides/ are the QA'd set (B03/B06 replaced from beterbiev-d, B08 cropped to hide face, rest from commit 6d64ef2 because a later job overwrote beterbiev-a). Kling clips: walk.mp4 (slide 1), stare.mp4 (slide 15, first 2.4 s only, close-up with AI faces cut). NOT scheduled: waiting for owner.
+v2 (Dec 21, owner asked for father story + beast edit + scene sounds):
+https://www.worldboxingnews.com/exclusive-artur-beterbiev-opens-up-on-father-s-death-financial-troubles-and-the-future/ (father died in accident when he was 16, five days after his medal; shuttle bus driver, only breadwinner; four older brothers; brother sold car for a trip; "He will always be with me")
+https://www.sport-express.ru/martial/boxing/professional/reviews/artur-beterbiev-biografiya-rossiyskogo-boksera-iz-kanady-karera-i-rekord-istoriya-sportsmena-iz-chechni-i-dagestana-2163570/ (2001 car crash; mother and brothers insisted he continue; "I don't enter the ring to shake hands")
+https://www.sports.ru/boxing/blogs/3301875.html (father died in car crash at 16; minibus driver)
+Scenes 1-4 and 10 made in Canva (OpenAI and Cloudflare limits reached Dec 21). Owner QA rule: every scene checked full size for anatomy/objects; v1 knee-injury scene had broken anatomy and was removed.

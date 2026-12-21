@@ -3,3 +3,4 @@ https://en.wikipedia.org/wiki/Artur_Beterbiev (born 21 Jan 1985 Khasavyurt; Euro
 https://en.wikipedia.org/wiki/Dmitry_Bivol (Oct 12 2024 Riyadh, Beterbiev MD, undisputed; Feb 22 2025 rematch Bivol MD; June 2024 date cancelled after Beterbiev ruptured meniscus in training, withdrew May 3)
 https://www.boxing247.com/boxing-news/artur-beterbiev-returns-february-20-after-two-years-waiting-on-bivol/311963 (return Feb 20 2027, Yekaterinburg)
 Voice: janob-voice- voice/eleven_out/2026-12-21_beterbiev_janob_uz; sounds voice/sfx/beterbiev_scenes. Stills: bebold/raw/beterbiev-a. Commons: no free Beterbiev photo found.
+Preview v1 rendered Dec 21 (126 s). Slides in slides/ are the QA'd set (B03/B06 replaced from beterbiev-d, B08 cropped to hide face, rest from commit 6d64ef2 because a later job overwrote beterbiev-a). Kling clips: walk.mp4 (slide 1), stare.mp4 (slide 15, first 2.4 s only, close-up with AI faces cut). NOT scheduled: waiting for owner.

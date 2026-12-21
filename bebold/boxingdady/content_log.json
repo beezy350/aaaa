@@ -18,7 +18,8 @@
   "Murodjon Akhmadaliev": "posted by owner 2026-12-17 (Reel); Buffer reminder removed",
   "Anthony Joshua": "posted 2026-12-17 (Reel)",
   "Bakhodir Jalolov": "posted by owner 2026-12-18 (Reel v3); Buffer reminder removed",
-  "David Benavidez": "2026-12-19 10:00 AM Chicago (9 PM Tashkent), Reel, Buffer reminder; versus opening, 1:34"
+  "David Benavidez": "2026-12-19 10:00 AM Chicago (9 PM Tashkent), Reel, Buffer reminder; versus opening, 1:34",
+  "Artur Beterbiev": "IN PROGRESS (owner, Dec 20): replaces Chagaev as next biography; voice + stills ready; owner said do not finalize yet (waiting for his Kling clips). Do not build or schedule another biography in its place."
  },
  "legends": {},
  "batch_next_day": 13,
@@ -29,6 +30,7 @@
   "2026-12-17": "Fri Dec 18 7 PM already held batch day 10 (D'Amato quote); no feature built this run",
   "2026-12-18 stats": "Inoue 455 views/32 shares/107s avg watch; Ahmadaliev 357/2/19s; Joshua 322/14/41s (5h); Madrimov 288/1/19s. Lessons: emotional Uzbek hook in first 3s, 75-90s length, one peak moment, debate question, post 9-10 PM Tashkent.",
   "2026-12-18": "Sat Dec 19 7 PM already held batch day 11 (Marciano); no feature built this run",
-  "2026-12-19": "Sun Dec 20 7 PM already held batch day 12 (father and son); no feature built this run. Next: Mon Dec 21 biography Reel (Ruslan Chagaev is first unused in queue)"
+  "2026-12-19": "Sun Dec 20 7 PM already held batch day 12 (father and son); no feature built this run. Next: Mon Dec 21 biography Reel (Ruslan Chagaev is first unused in queue)",
+  "2026-12-20": "Both daily builds failed (usage limit): no Dec 20 10 PM news card; Be Bold TikTok Dec 21 posts were built manually that night. Owner chose Beterbiev over Chagaev for the next biography; Chagaev postponed."
  }
 }

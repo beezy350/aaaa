@@ -1,0 +1,46 @@
+{
+ "images": [
+  {
+   "name": "H1",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with soft window light. Still life, no people: on a dark blue physiotherapy treatment table in a quiet bright room lie ONE black hinged knee brace, ONE blue gel ice pack and ONE roll of white bandage, and beside them ONE pair of black boxing gloves tied together by their laces, soft daylight from a large window. Objects must be realistic, correctly shaped and placed naturally: exactly the number of items named, nothing floating, nothing melted or merged. No text, letters, numbers, logos, engraving or writing anywhere, the medal face is plain and smooth, no watermarks."
+  },
+  {
+   "name": "H2",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with soft window light. Still life, no people: on a dark blue physiotherapy treatment table in a quiet bright room lie ONE black hinged knee brace, ONE blue gel ice pack and ONE roll of white bandage, and beside them ONE pair of black boxing gloves tied together by their laces, soft daylight from a large window. Objects must be realistic, correctly shaped and placed naturally: exactly the number of items named, nothing floating, nothing melted or merged. No text, letters, numbers, logos, engraving or writing anywhere, the medal face is plain and smooth, no watermarks."
+  },
+  {
+   "name": "H3",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with soft window light. Still life, no people: on a dark blue physiotherapy treatment table in a quiet bright room lie ONE black hinged knee brace, ONE blue gel ice pack and ONE roll of white bandage, and beside them ONE pair of black boxing gloves tied together by their laces, soft daylight from a large window. Objects must be realistic, correctly shaped and placed naturally: exactly the number of items named, nothing floating, nothing melted or merged. No text, letters, numbers, logos, engraving or writing anywhere, the medal face is plain and smooth, no watermarks."
+  },
+  {
+   "name": "A1",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with soft window light. Still life, no people: ONE plain gold medal on a red ribbon resting on top of ONE plain red amateur boxing headguard that sits on a wooden bench in an empty amateur sports hall, ONE pair of red boxing gloves beside it, overhead fluorescent lights, shallow depth of field. Objects must be realistic, correctly shaped and placed naturally: exactly the number of items named, nothing floating, nothing melted or merged. No text, letters, numbers, logos, engraving or writing anywhere, the medal face is plain and smooth, no watermarks."
+  },
+  {
+   "name": "A2",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with soft window light. Still life, no people: ONE plain gold medal on a red ribbon resting on top of ONE plain red amateur boxing headguard that sits on a wooden bench in an empty amateur sports hall, ONE pair of red boxing gloves beside it, overhead fluorescent lights, shallow depth of field. Objects must be realistic, correctly shaped and placed naturally: exactly the number of items named, nothing floating, nothing melted or merged. No text, letters, numbers, logos, engraving or writing anywhere, the medal face is plain and smooth, no watermarks."
+  },
+  {
+   "name": "A3",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with soft window light. Still life, no people: ONE plain gold medal on a red ribbon resting on top of ONE plain red amateur boxing headguard that sits on a wooden bench in an empty amateur sports hall, ONE pair of red boxing gloves beside it, overhead fluorescent lights, shallow depth of field. Objects must be realistic, correctly shaped and placed naturally: exactly the number of items named, nothing floating, nothing melted or merged. No text, letters, numbers, logos, engraving or writing anywhere, the medal face is plain and smooth, no watermarks."
+  }
+ ]
+}

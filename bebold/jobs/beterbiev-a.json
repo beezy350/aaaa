@@ -1,0 +1,116 @@
+{
+ "images": [
+  {
+   "name": "B01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A boxer seen from behind walking out of a dark tunnel toward a brightly lit ring under huge arena spotlights, a powerfully built Chechen light-heavyweight boxer in his late thirties, 1.82 m tall, extremely dense muscular torso, thick neck, broad heavy shoulders, short dark hair, a short dark beard, light olive skin, black trunks, hood of a black robe down, broad back and shoulders filling the frame, crowd silhouettes. Face not visible. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B02",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. Dawn over a small town in Dagestan in the North Caucasus, low houses with tin roofs, a mosque minaret, snowy mountains behind, warm sunrise light, a boy of about ten in a jacket walking along a dirt street seen from behind. Face not visible. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B03",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A young amateur boxer in a red headguard and red vest raising his gloved arm in victory in an amateur boxing ring in a bright sports hall lit by overhead lights, referee in white shirt beside him, seen from behind at an angle, face hidden by the headguard and shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B04",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. Two young amateur heavyweight boxers in a bright amateur competition ring lit by overhead hall lights, both wearing headguards, one in red vest (a stocky muscular young man with dark hair) and one in blue vest (a tall rangy young man), exchanging punches, seen from the side, faces hidden by headguards and motion. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B05",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A man with a sports bag over his shoulder seen from behind standing on a snowy Montreal street in winter at dusk, old stone buildings, warm street lamps and shop windows glowing, falling snow. Face not visible. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B06",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A professional boxing ring in a packed Canadian arena under bright white ring lights, a referee waving off a fight while one boxer stands in a neutral corner seen from behind, a powerfully built Chechen light-heavyweight boxer in his late thirties, 1.82 m tall, extremely dense muscular torso, thick neck, broad heavy shoulders, short dark hair, a short dark beard, light olive skin, black trunks, the other boxer sitting on the canvas. Faces in shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A boxer standing in a corner of the ring holding a red IBF-style championship belt up over his head with both gloved hands, bright arena lights and camera flashes, seen from behind and slightly below, a powerfully built Chechen light-heavyweight boxer in his late thirties, 1.82 m tall, extremely dense muscular torso, thick neck, broad heavy shoulders, short dark hair, a short dark beard, light olive skin, black trunks. Belt plate blank and unreadable. Face not visible. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B08",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. Inside a bright boxing ring under hard white lights, a muscular boxer in black trunks lands a heavy right hand on a taller opponent in blue trunks who is buckling and dropping to one knee, sweat spray, seen from a low side angle, a powerfully built Chechen light-heavyweight boxer in his late thirties, 1.82 m tall, extremely dense muscular torso, thick neck, broad heavy shoulders, short dark hair, a short dark beard, light olive skin, black trunks for the attacker. Faces turned away or blurred by motion. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. Close-up of a boxer's two gloved fists and muscular forearms resting on the top rope with three different championship belts draped over the ropes in front of him, bright ring lights, a powerfully built Chechen light-heavyweight boxer in his late thirties, 1.82 m tall, extremely dense muscular torso, thick neck, broad heavy shoulders, short dark hair, a short dark beard, light olive skin, black trunks. Belt plates blank and unreadable, no letters. Face out of frame. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B10",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A quiet physiotherapy room lit by a large window, a muscular man in black shorts lying on a treatment table with an ice pack wrapped around his left knee, boxing gloves resting on a chair beside him. Face turned away from camera. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. Two boxers in the center of a ring under brilliant arena lights in Riyadh, a referee between them raising the arm of the muscular boxer in black trunks, the other boxer in white trunks standing beside, confetti in the air, seen from behind the referee at a distance, left: a powerfully built Chechen light-heavyweight boxer in his late thirties, 1.82 m tall, extremely dense muscular torso, thick neck, broad heavy shoulders, short dark hair, a short dark beard, light olive skin, black trunks, right: a lean athletic light-heavyweight boxer, 1.83 m tall, short dark hair, clean-shaven, light skin, white trunks. Faces in shadow or turned away. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B12",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A judge's ringside table under bright arena lights, three empty chairs, blank white scorecards and pens lying on the table, the boxing ring ropes blurred in the background. No writing on the cards. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A muscular boxer in black trunks sitting on a stool in his corner after the final bell, head down, towel over his shoulders, bright arena lights above, while across the ring a referee raises the arm of the other boxer in white trunks in the blurred background, a powerfully built Chechen light-heavyweight boxer in his late thirties, 1.82 m tall, extremely dense muscular torso, thick neck, broad heavy shoulders, short dark hair, a short dark beard, light olive skin, black trunks. Faces not visible. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B14",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. A boxer in a black hooded sweatshirt seen from behind hitting a heavy bag in a gym in a snowy Russian city at sunrise, warm sunlight streaming through big windows, breath visible, muscular broad back. Face not visible. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. Two boxers standing face to face in a ring under a single bright spotlight, side view in silhouette, close stare-down, left: a powerfully built Chechen light-heavyweight boxer in his late thirties, 1.82 m tall, extremely dense muscular torso, thick neck, broad heavy shoulders, short dark hair, a short dark beard, light olive skin, black trunks, right: a lean athletic light-heavyweight boxer, 1.83 m tall, short dark hair, clean-shaven, light skin, white trunks, haze and arena lights behind. Faces in deep shadow. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  },
+  {
+   "name": "B16",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source named in the shot; no muddy shadows. An empty boxing ring in a dark arena with one bright spotlight on the center, a pair of black boxing gloves hanging on the corner post, haze in the light. No people. Natural anatomy: exactly one head, two arms, two hands with five fingers each, two legs and two feet per person; no fused, stretched or extra limbs. No text, letters, numbers, logos, flags with writing, writing on clothing, belts with readable plates or watermarks."
+  }
+ ]
+}

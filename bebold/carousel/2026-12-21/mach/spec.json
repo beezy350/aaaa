@@ -1,0 +1,94 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.jpg",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "RULES FOR",
+    "STAYING ON TOP:"
+   ],
+   "sizes": [
+    130,
+    112,
+    112
+   ],
+   "sub": "Getting there is half. These are for the other half."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Bowing won't tame arrogance",
+   "body": [
+    "Men often go wrong believing",
+    "they can overcome insolence",
+    "with humility."
+   ],
+   "kicker": "Some people read kindness as weakness.",
+   "src": "— Discourses, Book II, ch. 14"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Stop while you're ahead",
+   "body": [
+    "Be content with the victory.",
+    "Those who reach for more",
+    "often turn it into defeat."
+   ],
+   "kicker": "Greed after a win is the real enemy.",
+   "src": "— Discourses, Book II, ch. 27"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Big promises move crowds",
+   "body": [
+    "People, fooled by a false show",
+    "of advantage, often want",
+    "what would ruin them."
+   ],
+   "kicker": "Check the bait before you bite.",
+   "src": "— Discourses, Book I, ch. 53"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Same in storm and sun",
+   "body": [
+    "Strong men keep the same",
+    "spirit and bearing",
+    "through every change of fortune."
+   ],
+   "kicker": "Don't brag up. Don't break down.",
+   "src": "— Discourses, Book III, ch. 31"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Cunning beats muscle",
+   "body": [
+    "Men climb from humble beginnings",
+    "to the top more often by fraud",
+    "than by force."
+   ],
+   "kicker": "Learn the trick so nobody plays it on you.",
+   "src": "— Discourses, Book II, ch. 13"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Keep your own law",
+   "body": [
+    "It sets an evil example",
+    "when the maker of a law",
+    "doesn't keep it himself."
+   ],
+   "kicker": "People copy what you do, not what you say.",
+   "src": "— Discourses, Book I, ch. 45"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which one do you need most?",
+   "body": [
+    "Comment the number.",
+    "Save it for the day",
+    "things finally go your way."
+   ]
+  }
+ ]
+}

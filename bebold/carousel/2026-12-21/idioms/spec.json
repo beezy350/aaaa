@@ -1,0 +1,81 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.jpg",
+   "title": "6 Chinese idioms that are really tiny stories.",
+   "accent": [
+    "tiny stories."
+   ],
+   "sub": "Each one is more than 2,000 years old.",
+   "text_y": 1400,
+   "img_h": 1400
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I · The lost horse",
+   "title": "His horse ran off. The old man said: maybe that's lucky.",
+   "accent": [
+    "maybe that's lucky."
+   ],
+   "sub": "It came back with a fine wild horse. Then his son fell from it.",
+   "size": 72
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II · The snake's feet",
+   "title": "He finished drawing first, then gave the snake feet.",
+   "accent": [
+    "gave the snake feet."
+   ],
+   "sub": "So he lost the wine. Snakes don't have any."
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III · The fox and the tiger",
+   "title": "The fox walked in front. Every animal ran.",
+   "accent": [
+    "Every animal ran."
+   ],
+   "sub": "They were running from the tiger behind it. The tiger never noticed."
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV · The bird and the clam",
+   "title": "Neither would let go. A fisherman took them both.",
+   "accent": [
+    "took them both."
+   ],
+   "sub": "Two rivals locked in a fight make it easy for a third.",
+   "size": 72
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V · Lord Ye",
+   "title": "He adored dragons, until a real one came to his window.",
+   "accent": [
+    "a real one"
+   ],
+   "sub": "Lord Ye ran in terror. He only liked carvings of them.",
+   "size": 72
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI · The sword in the river",
+   "title": "His sword fell overboard. He marked the spot on the boat.",
+   "accent": [
+    "on the boat."
+   ],
+   "sub": "The boat kept moving. The sword stayed where it sank.",
+   "size": 72
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which story is happening to you right now?",
+   "accent": [
+    "right now?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

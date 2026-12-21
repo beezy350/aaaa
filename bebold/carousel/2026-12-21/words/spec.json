@@ -1,0 +1,79 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.jpg",
+   "title": "6 Japanese words for the days life gets heavy.",
+   "accent": [
+    "life gets heavy."
+   ],
+   "sub": "Learn them now. You'll need them later.",
+   "text_y": 1400,
+   "img_h": 1400
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I · Gaman",
+   "title": "Endure what's hard with quiet dignity.",
+   "accent": [
+    "quiet dignity."
+   ],
+   "sub": "Not silence from fear. Strength that doesn't need an audience."
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II · Ganbaru",
+   "title": "Keep pushing, even when it's tough.",
+   "accent": [
+    "Keep pushing,"
+   ],
+   "sub": "Friends say “ganbatte” the way we say good luck."
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III · Shikata ga nai",
+   "title": "It can't be helped. So stop fighting it.",
+   "accent": [
+    "stop fighting it."
+   ],
+   "sub": "Save your energy for the part you can change."
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV · Oubaitori",
+   "title": "Cherry, plum, peach, apricot. Each blooms in its own time.",
+   "accent": [
+    "its own time."
+   ],
+   "sub": "Stop measuring your season against someone else's.",
+   "size": 72
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V · Kaizen",
+   "title": "Get a little better every single day.",
+   "accent": [
+    "a little better"
+   ],
+   "sub": "Small fixes, repeated for years, wear down stone."
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI · Wabi-sabi",
+   "title": "Beauty lives in the old, the worn and the imperfect.",
+   "accent": [
+    "the imperfect."
+   ],
+   "sub": "A cracked jar still holds water.",
+   "size": 72
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which word will you carry into tomorrow?",
+   "accent": [
+    "carry into tomorrow?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

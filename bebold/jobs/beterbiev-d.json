@@ -1,0 +1,46 @@
+{
+ "images": [
+  {
+   "name": "B03",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. A young amateur boxer seen from BEHIND, in a plain red vest, plain red headguard without any markings and black shorts, raising his right gloved fist high in victory in a bright amateur sports hall lit by overhead fluorescent lights, a referee in a white shirt and black trousers, bareheaded, holding the boxer's left wrist, both seen from behind. Faces not visible. Natural anatomy: exactly one head, two arms, two hands, two legs per person; each boxer has exactly two gloves, one on each hand; no fused, stretched or extra limbs, no extra gloves. No text, letters, numbers, logos or writing anywhere, plain unmarked headguard and clothing, no watermarks."
+  },
+  {
+   "name": "B06",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. A professional boxing ring under bright white ring lights, seen from behind one boxer standing in a neutral corner with his back to the camera, a powerfully built boxer, extremely dense muscular torso, broad heavy shoulders, thick neck, short dark hair, black trunks, while far across the ring a referee in a black shirt waves his arms over his head to stop the fight and the other boxer kneels on the canvas with his head bowed down, face hidden. Faces not visible. Natural anatomy: exactly one head, two arms, two hands, two legs per person; each boxer has exactly two gloves, one on each hand; no fused, stretched or extra limbs, no extra gloves. No text, letters, numbers, logos or writing anywhere, plain unmarked headguard and clothing, no watermarks."
+  },
+  {
+   "name": "B08",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. Inside a bright boxing ring under hard white lights, seen from directly behind a muscular boxer in black trunks, a powerfully built boxer, extremely dense muscular torso, broad heavy shoulders, thick neck, short dark hair, black trunks, as he lands a heavy right hand and his opponent in blue trunks buckles and drops to one knee in front of him, sweat spray in the light; the attacker's face is not visible because we see his back, the opponent's face is hidden behind the attacker's shoulder and arm. Natural anatomy: exactly one head, two arms, two hands, two legs per person; each boxer has exactly two gloves, one on each hand; no fused, stretched or extra limbs, no extra gloves. No text, letters, numbers, logos or writing anywhere, plain unmarked headguard and clothing, no watermarks."
+  },
+  {
+   "name": "B03b",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. A young amateur boxer seen from BEHIND, in a plain red vest, plain red headguard without any markings and black shorts, raising his right gloved fist high in victory in a bright amateur sports hall lit by overhead fluorescent lights, a referee in a white shirt and black trousers, bareheaded, holding the boxer's left wrist, both seen from behind. Faces not visible. Natural anatomy: exactly one head, two arms, two hands, two legs per person; each boxer has exactly two gloves, one on each hand; no fused, stretched or extra limbs, no extra gloves. No text, letters, numbers, logos or writing anywhere, plain unmarked headguard and clothing, no watermarks."
+  },
+  {
+   "name": "B06b",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. A professional boxing ring under bright white ring lights, seen from behind one boxer standing in a neutral corner with his back to the camera, a powerfully built boxer, extremely dense muscular torso, broad heavy shoulders, thick neck, short dark hair, black trunks, while far across the ring a referee in a black shirt waves his arms over his head to stop the fight and the other boxer kneels on the canvas with his head bowed down, face hidden. Faces not visible. Natural anatomy: exactly one head, two arms, two hands, two legs per person; each boxer has exactly two gloves, one on each hand; no fused, stretched or extra limbs, no extra gloves. No text, letters, numbers, logos or writing anywhere, plain unmarked headguard and clothing, no watermarks."
+  },
+  {
+   "name": "B08b",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, dramatic motivated lighting, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. Inside a bright boxing ring under hard white lights, seen from directly behind a muscular boxer in black trunks, a powerfully built boxer, extremely dense muscular torso, broad heavy shoulders, thick neck, short dark hair, black trunks, as he lands a heavy right hand and his opponent in blue trunks buckles and drops to one knee in front of him, sweat spray in the light; the attacker's face is not visible because we see his back, the opponent's face is hidden behind the attacker's shoulder and arm. Natural anatomy: exactly one head, two arms, two hands, two legs per person; each boxer has exactly two gloves, one on each hand; no fused, stretched or extra limbs, no extra gloves. No text, letters, numbers, logos or writing anywhere, plain unmarked headguard and clothing, no watermarks."
+  }
+ ]
+}

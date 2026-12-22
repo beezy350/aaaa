@@ -1,0 +1,94 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.jpg",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "LINES ON",
+    "HUMAN NATURE:"
+   ],
+   "sizes": [
+    130,
+    112,
+    112
+   ],
+   "sub": "From the Discourses, his longest book."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Plan for the worst in others",
+   "body": [
+    "Whoever orders laws",
+    "must presuppose that",
+    "all men are bad."
+   ],
+   "kicker": "Hope for good. Build for bad.",
+   "src": "— Discourses, Book I, ch. 3"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Never pick the half-measure",
+   "body": [
+    "When they judged,",
+    "the Romans always fled",
+    "from the middle way."
+   ],
+   "kicker": "Halfway pleases nobody and fixes nothing.",
+   "src": "— Discourses, Book II, ch. 23"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Vague talk fools us",
+   "body": [
+    "Men deceive themselves",
+    "in general matters,",
+    "but not in particulars."
+   ],
+   "kicker": "Ask for specifics. Watch the story crack.",
+   "src": "— Discourses, Book I, ch. 47"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "The crowd senses it first",
+   "body": [
+    "Not without reason",
+    "is the voice of a people",
+    "likened to that of God."
+   ],
+   "kicker": "When everyone warns you, listen.",
+   "src": "— Discourses, Book I, ch. 58"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Return to your roots",
+   "body": [
+    "To renew something,",
+    "bring it back toward",
+    "its beginnings."
+   ],
+   "kicker": "Lost your way? Remember why you started.",
+   "src": "— Discourses, Book III, ch. 1"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "A forced promise binds no one",
+   "body": [
+    "Promises extorted",
+    "by force ought not",
+    "to be observed."
+   ],
+   "kicker": "A yes at sword-point is not a yes.",
+   "src": "— Discourses, Book III, ch. 42"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which line hit closest to home?",
+   "body": [
+    "Comment the number.",
+    "Send it to a friend",
+    "who trusts too easily."
+   ]
+  }
+ ]
+}

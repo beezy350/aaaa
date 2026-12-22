@@ -1,0 +1,78 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.jpg",
+   "title": "6 rules from Musashi's Book of Five Rings.",
+   "accent": [
+    "Book of Five Rings."
+   ],
+   "sub": "He wrote nine in a mountain cave. These six cut deepest.",
+   "text_y": 1400,
+   "img_h": 1400
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I · Honesty",
+   "title": "Do not think dishonestly.",
+   "accent": [
+    "dishonestly."
+   ],
+   "sub": "Lies start in the head long before they reach the mouth."
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II · Training",
+   "title": "The Way is in training.",
+   "accent": [
+    "in training."
+   ],
+   "sub": "Reading about swimming never kept anyone afloat."
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III · Every art",
+   "title": "Become acquainted with every art.",
+   "accent": [
+    "every art."
+   ],
+   "sub": "Musashi also painted and carved. Each craft sharpened the others."
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV · Gain and loss",
+   "title": "Distinguish between gain and loss in worldly matters.",
+   "accent": [
+    "gain and loss"
+   ],
+   "sub": "Know what a choice really costs before you make it.",
+   "size": 72
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V · The unseen",
+   "title": "Perceive those things which cannot be seen.",
+   "accent": [
+    "cannot be seen."
+   ],
+   "sub": "Read the mood of a room, not just what gets said."
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI · No waste",
+   "title": "Do nothing which is of no use.",
+   "accent": [
+    "of no use."
+   ],
+   "sub": "Every wasted move is time handed to your opponent."
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which rule will you practice first?",
+   "accent": [
+    "practice first?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.jpg",
+   "title": "6 stories from the Liezi, China's forgotten Taoist classic.",
+   "accent": [
+    "forgotten Taoist classic."
+   ],
+   "sub": "Each fits in a minute and stays for years.",
+   "text_y": 1400,
+   "img_h": 1400
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I · The old man and the mountains",
+   "title": "He was nearly ninety. He began digging away two mountains.",
+   "accent": [
+    "two mountains."
+   ],
+   "sub": "His sons and grandsons would keep going. The peaks could never grow.",
+   "size": 72
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II · The man of Qi",
+   "title": "He stopped eating, sure the sky would fall.",
+   "accent": [
+    "the sky would fall."
+   ],
+   "sub": "A friend explained it was only air. Relief came instantly."
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III · The missing axe",
+   "title": "His axe vanished. The neighbor's son looked like a thief.",
+   "accent": [
+    "looked like a thief."
+   ],
+   "sub": "Then he found it in his own field. The boy seemed honest again.",
+   "size": 72
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV · Bo Ya and Zhong Ziqi",
+   "title": "He played of high peaks. His friend heard every cliff.",
+   "accent": [
+    "heard every cliff."
+   ],
+   "sub": "Bo Ya sighed: you hear exactly what's in my heart.",
+   "size": 72
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V · The archer Ji Chang",
+   "title": "Before shooting, he spent two years learning not to blink.",
+   "accent": [
+    "not to blink."
+   ],
+   "sub": "Next, three years staring at a louse until it looked as big as a cartwheel.",
+   "size": 72
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI · Gold in the market",
+   "title": "He grabbed gold in a crowded market, in broad daylight.",
+   "accent": [
+    "in broad daylight."
+   ],
+   "sub": "Asked why, he said: I didn't see the people. I only saw the gold.",
+   "size": 72
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which tale do you need to hear today?",
+   "accent": [
+    "hear today?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

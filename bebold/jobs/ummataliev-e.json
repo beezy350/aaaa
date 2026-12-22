@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "S03v2",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. The boxer: a 21-year-old Uzbek light-heavyweight from Tashkent, 1.86 m tall, lean athletic build with long arms, defined shoulders, flat stomach, no belly, short dark hair, southpaw stance (right foot and right hand forward). Face turned away or in soft shadow, no clear facial detail. Exactly one person unless stated, normal anatomy: one head, two arms, two hands with five fingers each, two legs. A simple old boxing gym in Uzbekistan lit by tall windows with warm morning sunlight, worn heavy bags hanging on chains, the young boxer in a plain white t-shirt hitting a heavy bag in a LEFT-HANDED SOUTHPAW stance: his RIGHT foot and RIGHT shoulder are forward, closest to the bag, his LEFT foot is back; he is throwing a straight punch with his LEFT (rear) hand while his right hand stays up guarding his chin. Seen from a side-back angle so the stance is clear, face turned away. Dust floating in the window light, motion blur on the left fist. Both gloves black, a correct left and right pair. No text, letters, numbers, logos, flags with writing or watermarks anywhere."
+  }
+ ]
+}

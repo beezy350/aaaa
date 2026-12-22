@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "S08v2",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. The boxer: a 21-year-old Uzbek light-heavyweight from Tashkent, 1.86 m tall, lean athletic build with long arms, defined shoulders, flat stomach, no belly, short dark hair, southpaw stance (right foot and right hand forward). Face turned away or in soft shadow, no clear facial detail. Exactly one person unless stated, normal anatomy: one head, two arms, two hands with five fingers each, two legs. Inside a big arena during a final bout, the boxer in blue vest seen from behind in the corner of the ring, coach leaning in talking to him between rounds, the coach seen only from behind or as a dark silhouette against the bright lights, coach's face completely hidden, no visible faces at all, bright overhead ring lights, crowd blurred, tension, sweat glistening on his shoulders. Exactly two people in focus. No text, letters, numbers, logos, flags with writing or watermarks anywhere."
+  }
+ ]
+}

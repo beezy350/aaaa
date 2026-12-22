@@ -1,0 +1,24 @@
+{
+ "job": "ummataliev-e",
+ "results": [
+  {
+   "name": "S03v2",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 304,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 304
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1676
+   }
+  }
+ ]
+}

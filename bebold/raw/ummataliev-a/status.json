@@ -1,0 +1,119 @@
+{
+ "job": "ummataliev-a",
+ "results": [
+  {
+   "name": "S01",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 233,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 233
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1605
+   }
+  },
+  {
+   "name": "S02",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 142,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 142
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1514
+   }
+  },
+  {
+   "name": "S03",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 226,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 226
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1598
+   }
+  },
+  {
+   "name": "S04",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 135,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 135
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1507
+   }
+  },
+  {
+   "name": "S05",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 241,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 241
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1613
+   }
+  },
+  {
+   "name": "S06",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 232,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 232
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1604
+   }
+  }
+ ]
+}

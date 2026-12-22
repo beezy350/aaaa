@@ -1,0 +1,317 @@
+{
+ "job": "2026-12-22-bb-fix",
+ "results": [
+  {
+   "name": "MC",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (387dcf8a-d83e-45a4-bd93-549f998a0fa1)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (db286456-d77f-428e-8499-530dbe497c72)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f7402a75-49a1-45ca-92b4-a156a5c5203f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (5d64ec04-20d8-4957-9ffb-265999bbb935)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (01c23d7f-f2ec-46ea-8326-2174f414d13e)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c0210f78-2032-426c-b918-7c66a194acac)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "M1",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ce765dab-0366-47f8-a9df-e83854312a09)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (53c9cea4-8ea8-48c5-87ba-4bdd16d29392)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (d7db755c-83d3-4cdb-884c-076b96416963)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (709b5a7e-1e84-4338-abcd-824dc73ad228)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7f7d69c6-eb92-467d-90a0-43b59d3d30f7)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (00fd0cc2-3bb1-46d6-b63b-b90f3e907548)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "M2",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b837aa2e-c2d6-4434-81b9-2a63f95aa4fa)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c57e7fc3-2bdf-4402-8bfa-ac73d9eb3da5)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b8a30ee1-9a87-4f35-bf28-e4c4ec79647f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b56c2755-a5f9-46bd-b33e-1d9333e3bfa7)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (bda656ef-1533-4d78-9152-6b4794c3b902)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (cd94e9be-a474-4a78-8206-be06a715c9e5)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "M3",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ba2a81cf-e4be-48b3-b3b4-d3bfa5421814)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b1b9d917-79fe-443c-977a-31e62f603341)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (16df3082-c9bf-4f34-84e7-27bfdc82fc7f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (47608c47-b222-415b-ab06-ec3f74ad4e2f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (bc187dd8-8652-4f83-91d7-4e208a745023)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (3d8fd1e4-2611-4c1e-aade-5ead03e2a576)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "M4",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e0bde61b-075f-4228-a02c-ace06d00ac17)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (fc0ec139-34eb-4744-ac9f-38abbabe19e7)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (707a577c-997f-41e5-9fd2-7238e10959dd)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (3d31ce09-d5ca-4764-b1af-3449abc396f2)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9ebe54fc-0b1d-41fa-83fb-104fefbbc25e)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ffba87ab-9c9b-47d0-9118-e5ceba8c4690)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "M5",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b23dd887-63fd-4f01-bfc9-8e4d3a357018)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f25f009e-b0dd-42e1-b609-794f831da0ca)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0e88e3ae-6c10-4ae0-aaee-26efbaed1ac7)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e8173ab8-5fcc-44db-b483-3bd791724791)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (55c2fe85-a125-4279-a96a-151c78fbe88f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7fc39adb-3e01-4bf6-9b51-9b1797bd0c6f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "M6",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (600013a7-622f-4a98-a5c2-d36ff05bc3d3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (dcd368d2-dfa8-4609-8857-8065861fb450)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f3b2a256-baf7-4300-b11b-80b53bc21189)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7dd68aa4-0d6a-441a-8bb5-eb70116c3100)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0b18cdf3-66ed-4ad5-a1d6-88d92bf8c0b3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a1055362-90fb-43ce-a325-cb23a8e3ea6c)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "MX",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (bcfb0b14-3fb6-447b-9fe6-9209e7f73617)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2b3d079f-dd59-4d04-b224-f8da362fb677)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ea37025e-d343-4f59-8435-344c7b3fd3e8)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e21df790-0601-4c44-ba98-50fd3d472d92)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c6527a4c-8036-4c1c-b22a-60c4ba5a5cca)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (4d44d661-f3b7-41b2-b825-5f7806d00684)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "SC",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e7f99e0b-3d88-429e-b2c9-af9b6d29a18f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (81f76da0-4b3b-4da9-abb2-761ef56acf2e)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (d2bd33d7-762f-4671-888e-20c02e960848)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (4331e387-5aa1-4400-aadf-7ac2342b47a9)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (775ff4bf-6e62-4a44-b079-f3a728857f2a)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2f6a0b30-1f35-49a6-9573-05fd5f95159d)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "S1",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f7e598b4-9eb7-4f21-8e85-c7f7fabb8999)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (45414cff-cf2e-45c0-851d-d7b22746b767)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9cbb9fb2-bd41-481c-a3b5-80d1d02aae7d)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (bbef0f7c-dfe4-4cda-a869-56f3700294d2)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (14860f29-0a8c-4fce-a156-d9af43ccf705)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (6304649b-4e82-441a-8e53-168d407c06c1)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "S2",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c2d44bc9-f656-4f73-899a-b31a919ae2d9)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c486f64e-9183-4eae-8d9a-8a550d60d904)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9ca094c0-be1d-4117-8f0c-bd76d602cbc0)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ed2ec54d-e982-439a-9c78-0da788ebda82)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (1f96bccb-ec44-4b82-bb73-8d3f68d6c619)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0dca1b1e-4ca2-4e20-a991-a32ca56ebd71)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "S3",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e93c60d1-daff-4924-baaa-73aa9fed8256)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (38956051-0c2d-4e19-b28e-c229cafd5ef0)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (70669bd8-ffb0-4503-8bff-494d2a658d05)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (d25eee1d-ab47-4d5e-834e-99a76f7d7de4)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (5a1032f3-c90d-40bf-9553-8a3222caacf3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (5368ea3e-ba0c-45c8-bdd2-4544eb543bc1)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "S4",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (81ff51f5-1539-4e78-85b2-d4c72057b725)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ee4dd058-1b73-468b-b1f9-c3a872d9e17a)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (bfa1a77b-d3f2-4d91-af5d-f5eb3968476c)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (50733e39-621b-4304-862f-506130d0cce3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8ec3eb18-6a0e-4877-8dd7-d1a906993108)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (bbd84613-c5d8-460d-9103-2246862283c9)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "S5",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (09eecd18-c028-4b17-8162-a7b585d88829)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (29bab7f6-d3c6-4b26-b51d-bfedbca91061)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (721326bf-65e1-4572-a895-2a20c03b804f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (95165bb2-7261-4b4b-a4d6-f4e2e859d633)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (3246a52b-b8a0-445a-98c8-58a8eab3ea23)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (4b38cc51-3070-49f4-83af-9ab160bc43d5)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "S6",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (32c7854f-ad04-4320-82cb-36d0dc9ee8dc)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (83f5d83c-a275-426c-9283-d7bf68ea0727)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f5c9f972-c2d4-430a-b6f5-c438b1707aae)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (67cd8241-2917-421e-b062-3b91c034b2cc)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e50b239e-1a47-4698-ae1d-3b00066e2112)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8d311641-dea9-4c87-970e-878ec151c588)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "SX",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (96989704-93c0-4111-a258-3e5472a73b17)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (734d967f-b6dd-48b3-b112-4ebbfef7a4d5)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b528c5f9-0ba3-4a3e-937d-3656f6ca0d7f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (55ea0aec-fed6-4fd8-8c1d-3f58b336c904)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (76279ab3-a908-42f2-8e9c-3ae49bf380dd)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (858ac3b8-7020-4cd3-a51e-c9bcc10c65f3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "UC",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (87f76805-61fa-41a2-a59a-52f4c4511fff)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (6d7e31ee-8342-4bf6-ba7e-a27f253c8543)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8698daca-f622-4e6c-b390-441013650682)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (6daddd00-c96b-4f66-bf5f-5391da29f568)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8d6ad028-55c8-457c-8f6e-ac5f213777c9)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (24f2b571-c1fd-4a5a-918e-977ba95eb8c1)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "U1",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e3238e36-050c-4411-861d-27e796a5aaa9)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (d82223ec-8e74-4817-bbe2-999861375f95)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c8c444ba-509b-4706-b3a7-384953548444)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (66b4913f-0f87-4fea-8161-8e8d47d596bc)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b181e556-9595-4cc4-83d5-800b5b36f7df)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (1db12b3f-2ae8-4c54-a6e5-d2c780cf49bf)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "U2",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (004ecf04-1a36-4079-8244-cacb6c6a45ec)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (305bef86-b60a-4ff0-bb2c-425176eadb57)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (06d2bbd2-3ff2-40bd-aa10-dd8e5a1ee76f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0be5bc57-c1e2-4661-8bb2-fb9071df326d)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (cd0cf9a8-00ac-4f96-9743-cb78e8a8cb24)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ee4b38aa-173f-41f5-998d-efe345767a6f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "U3",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (d61ac1fa-b3cf-4e51-9995-b61e3ad3be67)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (18aebd71-34ff-4818-b88f-be7d37c73167)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (cf890ee5-471d-4907-9ba5-1c9cdadefe00)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (204d0e83-2e51-4912-a5ce-10960af9221b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (30bb40ba-144e-42bf-b6d5-07fc525299e8)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (58e46177-32df-4a47-897c-523028ed41a6)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "U4",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (48f3802a-fdff-4273-a28c-2e9f7ec52dc4)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f4905e80-638a-4964-8105-1468d96687f7)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2f108ae0-ecf4-4b07-b816-d9afdd6ca085)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (335a2e8e-2539-4fd7-aec0-a004c9f6d0c3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (00332896-4e0c-4cca-8690-a3c8d3ab95eb)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (d3e7f9fc-58c2-4a57-9f23-bbf09ec6b605)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "U5",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0a01502b-bd67-4cdc-8e19-259bf46e4b54)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2d335af9-e8ca-40f2-a9d5-93f5da81b9a4)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (3c41cf5f-7251-468b-8ac7-5936b7690cb1)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (baa8b48b-cad2-498f-8b65-af2237f1d4be)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (76133cb9-4813-4fe3-8eba-318bb325819e)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (5ffe4b6a-e5a6-4717-8aeb-a33ca2e9000a)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "U6",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e91c4a4a-36a9-4079-ab83-0f3479cb13e4)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (86e1d21f-5fa5-4d9c-a2fc-7316e7e4415a)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (3f718fcb-c414-4c9b-a5af-adbc3fd51299)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (109c6a46-bddd-4d39-bb6f-115db32ebc35)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (651d72ab-ce71-40f5-9287-5e1afcb1ace0)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (1254520e-d5e2-4b9f-9275-c8794ba09abc)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  },
+  {
+   "name": "UX",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (d360aafe-021e-4c85-a374-b3da6ebf202b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (44e3b4e9-0498-4522-a4d0-b3b1cf89444c)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a22c28f1-8cb8-47f4-9f16-0d98daef45e2)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (4e47af05-e737-496f-98f1-e3edf18d720b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (99f1e9e0-e5bc-425f-aeb6-e62f62b3c065)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}",
+    "flux-1-schnell: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (6d6dfe31-07ae-4791-8631-1244cbbc6eda)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+   ]
+  }
+ ]
+}

@@ -13,7 +13,7 @@ Kling prompt: Slow cinematic push-in from behind toward the boxer standing alone
 Voice line: Javohir Ummataliyev ikki ming beshinchi yil, yigirma oltinchi fevralda Toshkentda tug'ilgan.
 Kling prompt: Tracking shot following the boy from behind as he runs down the empty street toward the sunrise, breath steam in the cold air, light flares through the trees, natural running motion, steady gimbal movement. 5 seconds.
 
-## S03  (image: ummataliev-a/S03.png)
+## S03  (image: ummataliev-e/S03v2.png)
 Voice line: Chapaqay bokschi, bo'yi bir metr sakson olti santimetr.
 Kling prompt: The boxer throws a fast one-two into the heavy bag, the bag swings on its chains, dust bursts from the bag into the sunlight. Handheld camera with slight shake, slow motion on the impact. 5 seconds.
 
@@ -26,7 +26,7 @@ Voice line: Ikki ming yigirma ikkinchi yili Ispaniyada yoshlar o'rtasida jahon c
 Kling prompt: The boxer in blue lands a straight punch, the opponent in red snaps his head back, sweat spray in the arena light, the referee steps forward. Slow motion at impact, camera orbits slightly to the right. 5 seconds.
 
 ## S06  (image: ummataliev-a/S06.png)
-Voice line: Ikki yildan keyin Tailandda Osiyo chempionligini qo'lga kiritdi.
+Voice line: Ikki ming yigirma beshinchi yilning o'zida u uch davlatda, Braziliya, Polsha va Angliyada oltin medal oldi.
 Kling prompt: Low angle from behind: the boxer on the podium slowly raises both arms higher, camera flashes pop across the crowd, stage lights sweep. Slow crane movement upward. 5 seconds.
 
 ## S07  (image: ummataliev-b/S07.png)
@@ -34,7 +34,7 @@ Voice line: Ikki ming yigirma beshinchi yil sentabrida jahon chempionati Angliya
 Kling prompt: Slow aerial drone glide along the Liverpool waterfront at dusk, lights shimmer on the river, clouds drift, camera moves gently forward toward the arena in the distance. 5 seconds.
 
 ## S08  (image: ummataliev-d/S08v2.png)
-Voice line: Sakson kilogramm vaznda u hammani yengib o'tdi.
+Voice line: Finalda u fransiyalik Yojerlin Sezarni yengdi.
 Kling prompt: Between rounds: the coach leans in and talks, the boxer nods slowly and breathes hard, sweat drips from his shoulders, crowd lights blur behind. Handheld close camera, slight push-in. 5 seconds.
 
 ## S09  (image: ummataliev-c/S09.png)
@@ -46,7 +46,7 @@ Voice line: Shundan keyin Britaniyaning Queensberry kompaniyasi u bilan shartnom
 Kling prompt: Slow dolly toward the desk: rain runs down the window, city lights twinkle on the river, the lamp glows warmly, then a hand enters from the right and picks up the pen. 5 seconds.
 
 ## S11  (image: ummataliev-c/S11.png)
-Voice line: Endi Javohir professional ringda, Britaniyada jang qilmoqda.
+Voice line: Jahon chempionligidan ikki yarim oy o'tib professional ringga chiqdi va hali birorta jangda yutqazmagan.
 Kling prompt: The boxer in the hooded robe walks toward the ring away from the camera, smoke rolls across the walkway, entrance lights sweep, fans raise phone lights. Steady tracking shot behind him. 5 seconds.
 
 ## S12  (image: ummataliev-c/S12.png)

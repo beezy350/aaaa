@@ -1,0 +1,81 @@
+{
+ "job": "ummataliev-c",
+ "results": [
+  {
+   "name": "S09",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 241,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 241
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1613
+   }
+  },
+  {
+   "name": "S10",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 132,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 132
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1504
+   }
+  },
+  {
+   "name": "S11",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 221,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 221
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1593
+   }
+  },
+  {
+   "name": "S12",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 223,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 223
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1595
+   }
+  }
+ ]
+}

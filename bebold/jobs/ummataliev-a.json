@@ -1,0 +1,46 @@
+{
+ "images": [
+  {
+   "name": "S01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. The boxer: a 21-year-old Uzbek light-heavyweight from Tashkent, 1.86 m tall, lean athletic build with long arms, defined shoulders, flat stomach, no belly, short dark hair, southpaw stance (right foot and right hand forward). Face turned away or in soft shadow, no clear facial detail. Exactly one person unless stated, normal anatomy: one head, two arms, two hands with five fingers each, two legs. Night, a huge dark arena in England, a single spotlight from above lights the boxer standing alone in the centre of an empty ring, back to the camera, wearing plain blue boxing shorts and blue boxing gloves (one left, one right), haze in the light beam, empty seats fading into darkness. No text, letters, numbers, logos, flags with writing or watermarks anywhere."
+  },
+  {
+   "name": "S02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. Early morning in a Tashkent neighbourhood, golden sunrise light behind low houses and a blue-domed building far away, a skinny teenage boy about 13 in a grey hoodie running alone along an empty street, seen from behind at a distance, breath steam in cold air. Exactly one person, normal anatomy. No text, letters, numbers, logos, flags with writing or watermarks anywhere."
+  },
+  {
+   "name": "S03",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. The boxer: a 21-year-old Uzbek light-heavyweight from Tashkent, 1.86 m tall, lean athletic build with long arms, defined shoulders, flat stomach, no belly, short dark hair, southpaw stance (right foot and right hand forward). Face turned away or in soft shadow, no clear facial detail. Exactly one person unless stated, normal anatomy: one head, two arms, two hands with five fingers each, two legs. A simple old boxing gym in Uzbekistan lit by tall windows with warm morning sunlight, worn heavy bags hanging on chains, the young boxer in a plain white t-shirt hitting a heavy bag in southpaw stance, dust floating in the light, motion blur on the fist. No text, letters, numbers, logos, flags with writing or watermarks anywhere."
+  },
+  {
+   "name": "S04",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. Close-up of the boxer's hands being wrapped with white hand wraps by an older coach's hands, warm lamp light in a small locker room, wooden bench, only hands and forearms visible, exactly two hands of the boxer and two hands of the coach, realistic fingers. No text, letters, numbers, logos, flags with writing or watermarks anywhere."
+  },
+  {
+   "name": "S05",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. The boxer: a 21-year-old Uzbek light-heavyweight from Tashkent, 1.86 m tall, lean athletic build with long arms, defined shoulders, flat stomach, no belly, short dark hair, southpaw stance (right foot and right hand forward). Face turned away or in soft shadow, no clear facial detail. Exactly one person unless stated, normal anatomy: one head, two arms, two hands with five fingers each, two legs. Amateur boxing tournament in a bright sports hall, the young boxer in a blue vest and blue headguard throwing a straight left from southpaw stance at an opponent in red vest and red headguard, both with correct pairs of gloves, referee in white shirt in background, arena lights overhead, faces partly hidden by headguards. Exactly three people. No text, letters, numbers, logos, flags with writing or watermarks anywhere."
+  },
+  {
+   "name": "S06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene. The boxer: a 21-year-old Uzbek light-heavyweight from Tashkent, 1.86 m tall, lean athletic build with long arms, defined shoulders, flat stomach, no belly, short dark hair, southpaw stance (right foot and right hand forward). Face turned away or in soft shadow, no clear facial detail. Exactly one person unless stated, normal anatomy: one head, two arms, two hands with five fingers each, two legs. Bright arena with blue and white stage lights, the young boxer from behind standing on the top step of a victory podium, a gold medal ribbon around his neck with the medal hanging on his CHEST (only the ribbon visible from behind), arms raised, blurred crowd and camera flashes in the background. No text, letters, numbers, logos, flags with writing or watermarks anywhere."
+  }
+ ]
+}

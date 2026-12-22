@@ -13,7 +13,7 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 - Owner moved the Madrimov biography Reel to Wed Dec 16 7 PM (start building it in the Dec 14 run). Regular features start Mon Dec 21 (next biography: Jalolov).
 
 ## Topic queues (log every used topic in content_log.json; never repeat)
-- Biographies: Israil Madrimov (Wed Dec 16, script ready, see below), Bakhodir Jalolov, Artur Beterbiev, Shakhram Giyasov, Murodjon Akhmadaliev, Terence Crawford, Naoya Inoue, Canelo Alvarez. Already posted: Usyk (Dec 9), Bivol (Dec 11), Hasanboy Dusmatov (owner posted it himself). Pacquiao edit was made Dec 6-8; skip him. Ruslan Chagaev: owner said Dec 21 do NOT build his Reel or anything about him; skip him.
+- Biographies: Israil Madrimov (Wed Dec 16, script ready, see below), Bakhodir Jalolov, Artur Beterbiev, Shakhram Giyasov, Murodjon Akhmadaliev, Terence Crawford, Naoya Inoue, Canelo Alvarez. Already posted: Usyk (Dec 9), Bivol (Dec 11), Hasanboy Dusmatov (owner posted it himself). Pacquiao edit was made Dec 6-8; skip him. Ruslan Chagaev: owner said Dec 21 do NOT build his Reel or anything about him; skip him. Tyson Fury: owner doesn't like him (Dec 21); never pick him.
 - Legend breakdowns: Mike Tyson, Lennox Lewis, Andre Ward, Bernard Hopkins, Zab Judah, Kostya Tszyu, then Floyd Mayweather, Manny Pacquiao, Roy Jones Jr, Marvin Hagler.
 - Madrimov script: Claude Doc "Boxing Dady: Madrimov biography and Bivol vs Smith breakdown" (verified facts table inside).
 

@@ -14,3 +14,6 @@
 
 ## Rotation rule (owner, Dec 21)
 Mix regions: alternate Uzbek/Central Asia with US, Europe, Mexico, Japan/Asia; never two Central Asian biographies in a row.
+
+## Owner decision (Dec 21 evening)
+No Tyson Fury (owner doesn't like him). Wed Dec 23: Javokhir Ummataliev. Fri Dec 25: Canelo Alvarez (region mix).

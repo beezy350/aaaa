@@ -1,0 +1,84 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.png",
+   "title": "6 lessons from Wang Yangming, the general who found wisdom in exile.",
+   "accent": [
+    "found wisdom in exile."
+   ],
+   "sub": "Ming China, 500 years ago. Number 2 hits hardest.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 68
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I · Know and do",
+   "title": "Knowing without doing is not knowing yet.",
+   "accent": [
+    "not knowing yet."
+   ],
+   "sub": "If you never act on it, you only think you understand.",
+   "size": 72
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II · The bandits within",
+   "title": "Bandits in the mountains are easy. The ones in your heart are hard.",
+   "accent": [
+    "in your heart"
+   ],
+   "sub": "He wrote this while fighting actual rebels in the south.",
+   "size": 68
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III · A firm aim",
+   "title": "Without a firm aim, nothing in the world gets done.",
+   "accent": [
+    "a firm aim,"
+   ],
+   "sub": "He told his students that every craft is rooted in will.",
+   "size": 72
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV · Polished by work",
+   "title": "You must be polished by real tasks to stay steady.",
+   "accent": [
+    "by real tasks"
+   ],
+   "sub": "Calm that only lives in quiet rooms breaks at the first test.",
+   "size": 72
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V · Flowers on the cliff",
+   "title": "Before you looked, the flowers and your mind were silent.",
+   "accent": [
+    "were silent."
+   ],
+   "sub": "When you looked, their colors came alive. Meaning lives in how you see.",
+   "size": 72
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI · Inborn knowing",
+   "title": "Every person is born with a sense of right and wrong.",
+   "accent": [
+    "right and wrong."
+   ],
+   "sub": "Sage or fool, he said, that inner compass is the same.",
+   "size": 72
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which one do you need this week?",
+   "accent": [
+    "this week?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.png",
+   "title": "6 lessons from Takuan, the Zen monk who taught the shogun's fencing master.",
+   "accent": [
+    "fencing master."
+   ],
+   "sub": "From The Unfettered Mind, almost 400 years old.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 66
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I · The stopping mind",
+   "title": "Fix your mind on his sword and that sword cuts you.",
+   "accent": [
+    "cuts you."
+   ],
+   "sub": "Whatever you stare at too hard starts to control you.",
+   "size": 72
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II · Where to put it",
+   "title": "Place it nowhere, and it fills your whole body.",
+   "accent": [
+    "nowhere,"
+   ],
+   "sub": "Takuan's answer when asked where a swordsman's attention should go.",
+   "size": 72
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III · Immovable",
+   "title": "Immovable doesn't mean stiff as a rock.",
+   "accent": [
+    "stiff as a rock."
+   ],
+   "sub": "It means moving freely without getting stuck anywhere."
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV · The red leaf",
+   "title": "Stare at one red leaf and you miss the rest of the tree.",
+   "accent": [
+    "one red leaf"
+   ],
+   "sub": "Look without fixing on anything, and every leaf appears.",
+   "size": 72
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V · The gourd",
+   "title": "A gourd in water: push it, and it slips aside.",
+   "accent": [
+    "slips aside."
+   ],
+   "sub": "Push down on it, it pops up elsewhere. That's how to handle pressure.",
+   "size": 72
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI · Water and ice",
+   "title": "Clear thinking is like water. Confusion is like ice.",
+   "accent": [
+    "like ice."
+   ],
+   "sub": "You can't wash your hands with ice. Let it melt.",
+   "size": 72
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which one hit you hardest?",
+   "accent": [
+    "hardest?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

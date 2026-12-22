@@ -1,0 +1,94 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.png",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "RULES FOR BUILDING",
+    "A NAME THAT LASTS:"
+   ],
+   "sizes": [
+    130,
+    96,
+    96
+   ],
+   "sub": "From The Prince. Number 4 surprises most people."
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Prepare while it's calm",
+   "body": [
+    "Never stand idle",
+    "in peaceful times.",
+    "Grow your resources."
+   ],
+   "kicker": "Storms hit the unprepared hardest.",
+   "src": "— The Prince, ch. 14"
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Laws and arms first",
+   "body": [
+    "Every state stands",
+    "on two foundations:",
+    "good laws and good arms."
+   ],
+   "kicker": "Rules people trust, and the strength to back them.",
+   "src": "— The Prince, ch. 12"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Champion real talent",
+   "body": [
+    "Show yourself",
+    "a patron of ability.",
+    "Honour the best in every art."
+   ],
+   "kicker": "Talent stays where it's respected.",
+   "src": "— The Prince, ch. 21"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Don't buy affection",
+   "body": [
+    "Guard against being",
+    "despised and hated.",
+    "Lavish giving leads to both."
+   ],
+   "kicker": "Spend to be liked and you'll end up resented.",
+   "src": "— The Prince, ch. 16"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Decide, then hold",
+   "body": [
+    "Being fickle, frivolous",
+    "and irresolute",
+    "makes you contemptible."
+   ],
+   "kicker": "Make the call. Then stand behind it.",
+   "src": "— The Prince, ch. 19"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Attempt something huge",
+   "body": [
+    "Nothing earns esteem",
+    "like great enterprises",
+    "and a fine example."
+   ],
+   "kicker": "Small goals never built a legacy.",
+   "src": "— The Prince, ch. 21"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which one are you working on now?",
+   "body": [
+    "Comment the number.",
+    "Send this to someone",
+    "who is just starting out."
+   ]
+  }
+ ]
+}

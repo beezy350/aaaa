@@ -1,0 +1,18 @@
+{
+ "job": "2026-12-21-openai-test",
+ "results": [
+  {
+   "name": "T1",
+   "quality": "low",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_RJ68uExWk8gdyAKDex4FvK7J/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"project_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_RJ68uExWk8gdyAKDex4FvK7J/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"project_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_RJ68uExWk8gdyAKDex4FvK7J/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"project_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_RJ68uExWk8gdyAKDex4FvK7J/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"project_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_RJ68uExWk8gdyAKDex4FvK7J/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"project_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_RJ68uExWk8gdyAKDex4FvK7J/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"project_spend_limit_exceeded\"\n  }\n}"
+   ]
+  }
+ ]
+}

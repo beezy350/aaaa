@@ -1,0 +1,89 @@
+/last30days · researching: dark psychology
+⏳ [95mProcessing[0m Finding patterns...
+[AutoResolve] entity-shaped topic with no --x-handle; resolving the subject's handle so its own posts are not pruned
+[Resolve] Resolved 0 subreddits, x_handle='', github_user='', github_repos=[], trustpilot_domain='', context_len=0, category=None
+[Planner] No --plan passed. If you are the reasoning model hosting this skill (Claude Code, Codex, Hermes, Gemini, or any agent runtime), YOU ARE the planner: generate a JSON query plan yourself and pass it via --plan. You do not need an API key or credentials; you ARE the LLM. The deterministic fallback below is the headless/cron path only. See LAW 7 in SKILL.md and Step 0.75 in references/research-runbook.md for the plan schema.
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="dark psychology" sources=[reddit,tiktok,instagram,youtube,podcasts,hackernews,github,grounding]
+[TikTok] OSS discovery via none: 0 urls (depth=default)
+[RedditKeyless] site search skipped (skipped-cached)
+[Instagram] OSS discovery via none: 0 urls (depth=default)
+[HN] Searching for 'dark psychology' (raw: 'dark psychology', since 2026-11-22, count=30)
+[YouTube] Searching YouTube for 'dark psychology' (since 2026-11-22, count=8)
+[Podcasts] Searching podcasts for 'dark psychology' (sp=EgYIBBABGAI=, count=8, depth=default)
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for 'dark psychology' (raw: 'dark psychology', since 2026-11-22, count=10)
+[HN] Filtered 20/60 low-engagement stories
+[HN] Found 30 stories
+[HN] Enriching top 5 stories with comments
+[GitHub] Found 4 issues/PRs
+[RedditWeb] 0 threads from 2 web queries (brave throttled, ddg skipped, startpage skipped; 0 non-thread links skipped)
+[ArcticShift] listing search failed r/psychology: HTTP 500: Internal Server Error
+[Podcasts] No in-window podcast episodes for 'dark psychology'; running evergreen Long fallback
+[YouTube] Found 8 videos (0 within date range, keeping all)
+[YouTube] Searching YouTube for 'dark psychology review reaction breakdown' (since 2026-11-22, count=8)
+[ArcticShift] listing search failed r/socialskills: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/DecidingToBeBetter: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/psychology: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/socialskills: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/DecidingToBeBetter: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/psychology: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/socialskills: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/DecidingToBeBetter: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/psychology: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/socialskills: HTTP 500: Internal Server Error
+[YouTube] Found 8 videos (0 within date range, keeping all)
+[YouTube] Fetching transcripts for up to 6 videos (target: 2): ['-q1cO6HRWlQ', '57txLqQLbGY', 'N-onq110bSc', 'iSQqj6fgnHE', 'sX5LFOPE1w0', 'u6WeNKr-p00']
+[YouTube] Fetching transcripts for 6 videos
+[Podcasts] 0 long-form videos checked; 0 matched topic/window
+[ArcticShift] listing search failed r/DecidingToBeBetter: HTTP 500: Internal Server Error
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; listing discovery 0
+[YouTube] yt-dlp found no captions for -q1cO6HRWlQ, trying direct HTTP fallback
+[YouTube] yt-dlp found no captions for 57txLqQLbGY, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for -q1cO6HRWlQ
+[YouTube] No transcript available for -q1cO6HRWlQ
+[YouTube] yt-dlp found no captions for N-onq110bSc, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for 57txLqQLbGY
+[YouTube] No transcript available for 57txLqQLbGY
+[YouTube] yt-dlp found no captions for iSQqj6fgnHE, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for N-onq110bSc
+[YouTube] No transcript available for N-onq110bSc
+[YouTube] Direct transcript: no caption tracks for iSQqj6fgnHE
+[YouTube] No transcript available for iSQqj6fgnHE
+[YouTube] yt-dlp found no captions for sX5LFOPE1w0, trying direct HTTP fallback
+[YouTube] yt-dlp found no captions for u6WeNKr-p00, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for sX5LFOPE1w0
+[YouTube] No transcript available for sX5LFOPE1w0
+[YouTube] Direct transcript: no caption tracks for u6WeNKr-p00
+[YouTube] No transcript available for u6WeNKr-p00
+[YouTube] Got transcripts for 0/6 videos (6 failed)
+[YouTube] Enriching comments for 3 YouTube videos
+[YouTube] Enriched 3/3 videos with comments
+[YouTube] relevance prune dropped 1 of 16 items below the relevance/engagement floor
+[YouTube] Backfilling transcripts for 6 finalized videos (target: 2)
+[YouTube] Fetching transcripts for 6 videos
+[YouTube] yt-dlp found no captions for AksWprPGNaA, trying direct HTTP fallback
+[YouTube] yt-dlp found no captions for vs2f6-lacP0, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for AksWprPGNaA
+[YouTube] No transcript available for AksWprPGNaA
+[YouTube] Direct transcript: no caption tracks for vs2f6-lacP0
+[YouTube] No transcript available for vs2f6-lacP0
+[YouTube] yt-dlp found no captions for p6j2Y3RTJ8s, trying direct HTTP fallback
+[YouTube] yt-dlp found no captions for b9kDIdIwE50, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for p6j2Y3RTJ8s
+[YouTube] No transcript available for p6j2Y3RTJ8s
+[YouTube] yt-dlp found no captions for x1nmkG3GcYE, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for b9kDIdIwE50
+[YouTube] No transcript available for b9kDIdIwE50
+[YouTube] yt-dlp found no captions for LLDp5zcphWg, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for x1nmkG3GcYE
+[YouTube] No transcript available for x1nmkG3GcYE
+[YouTube] Direct transcript: no caption tracks for LLDp5zcphWg
+[YouTube] No transcript available for LLDp5zcphWg
+[YouTube] Got transcripts for 0/6 videos (6 failed)
+✓ Research complete (30.0s) - Reddit: 0 threads, YouTube: 12 videos, Podcasts: 0 episodes, TikTok: 0 videos, Instagram: 0 posts, HN: 12 stories, Web: 0 results, Github: 4 results
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+[last30days] Follow-up cache ID: df86c753030144ac964e16c4d97746ed
+
+Optional source omitted: X/Twitter was not enabled; research continued with the available sources.

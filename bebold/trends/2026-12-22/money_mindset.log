@@ -1,0 +1,86 @@
+/last30days · researching: money mindset
+⏳ [95mProcessing[0m Scoring and ranking...
+[AutoResolve] entity-shaped topic with no --x-handle; resolving the subject's handle so its own posts are not pruned
+[Resolve] Resolved 0 subreddits, x_handle='', github_user='', github_repos=[], trustpilot_domain='', context_len=0, category=None
+[Planner] No --plan passed. If you are the reasoning model hosting this skill (Claude Code, Codex, Hermes, Gemini, or any agent runtime), YOU ARE the planner: generate a JSON query plan yourself and pass it via --plan. You do not need an API key or credentials; you ARE the LLM. The deterministic fallback below is the headless/cron path only. See LAW 7 in SKILL.md and Step 0.75 in references/research-runbook.md for the plan schema.
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="money mindset" sources=[reddit,tiktok,instagram,youtube,podcasts,hackernews,github,grounding]
+[RedditKeyless] site search skipped (skipped-cached)
+[Instagram] OSS discovery via none: 0 urls (depth=default)
+[TikTok] OSS discovery via none: 0 urls (depth=default)
+[YouTube] Searching YouTube for 'money mindset' (since 2026-11-22, count=8)
+[HN] Searching for 'money mindset' (raw: 'money mindset', since 2026-11-22, count=30)
+[Podcasts] Searching podcasts for 'money mindset' (sp=EgYIBBABGAI=, count=8, depth=default)
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for 'money mindset' (raw: 'money mindset', since 2026-11-22, count=10)
+[HN] Filtered 26/60 low-engagement stories
+[HN] Found 30 stories
+[HN] Enriching top 5 stories with comments
+[GitHub] Found 5 issues/PRs
+[RedditWeb] 0 threads from 2 web queries (brave throttled, ddg skipped, startpage skipped; 0 non-thread links skipped)
+[ArcticShift] listing search failed r/financialindependence: HTTP 500: Internal Server Error
+[YouTube] Found 8 videos (0 within date range, keeping all)
+[YouTube] Searching YouTube for 'money mindset review reaction breakdown' (since 2026-11-22, count=8)
+[ArcticShift] listing search failed r/personalfinance: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/Entrepreneur: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/financialindependence: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/personalfinance: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/Entrepreneur: HTTP 500: Internal Server Error
+[Podcasts] Kept 5 podcast episodes (3/5 with transcripts)
+[ArcticShift] listing search failed r/financialindependence: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/personalfinance: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/Entrepreneur: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/financialindependence: HTTP 500: Internal Server Error
+[ArcticShift] listing search failed r/personalfinance: HTTP 500: Internal Server Error
+[YouTube] Found 8 videos (0 within date range, keeping all)
+[YouTube] Fetching transcripts for up to 6 videos (target: 2): ['_5ecgEXLoCA', 'cgsWQd5EM1k', 'jPPzvuDIr1w', 'ZF8YiXKYUBg', 'TGd_ni2R_90', 'zFUdj9ae5lY']
+[YouTube] Fetching transcripts for 6 videos
+[ArcticShift] listing search failed r/Entrepreneur: HTTP 500: Internal Server Error
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; listing discovery 0
+[YouTube] yt-dlp found no captions for cgsWQd5EM1k, trying direct HTTP fallback
+[YouTube] yt-dlp found no captions for _5ecgEXLoCA, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for cgsWQd5EM1k
+[YouTube] No transcript available for cgsWQd5EM1k
+[YouTube] yt-dlp found no captions for jPPzvuDIr1w, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for _5ecgEXLoCA
+[YouTube] No transcript available for _5ecgEXLoCA
+[YouTube] yt-dlp found no captions for ZF8YiXKYUBg, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for jPPzvuDIr1w
+[YouTube] No transcript available for jPPzvuDIr1w
+[YouTube] yt-dlp found no captions for TGd_ni2R_90, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for ZF8YiXKYUBg
+[YouTube] No transcript available for ZF8YiXKYUBg
+[YouTube] yt-dlp found no captions for zFUdj9ae5lY, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for zFUdj9ae5lY
+[YouTube] No transcript available for zFUdj9ae5lY
+[YouTube] Direct transcript: no caption tracks for TGd_ni2R_90
+[YouTube] No transcript available for TGd_ni2R_90
+[YouTube] Got transcripts for 0/6 videos (6 failed)
+[YouTube] Enriching comments for 3 YouTube videos
+[YouTube] Enriched 3/3 videos with comments
+[YouTube] Backfilling transcripts for 6 finalized videos (target: 2)
+[YouTube] Fetching transcripts for 6 videos
+[YouTube] yt-dlp found no captions for KvULDviZ5Lk, trying direct HTTP fallback
+[YouTube] yt-dlp found no captions for HucO6cp--CU, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for KvULDviZ5Lk
+[YouTube] No transcript available for KvULDviZ5Lk
+[YouTube] yt-dlp found no captions for WMtDhiYurdM, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for HucO6cp--CU
+[YouTube] No transcript available for HucO6cp--CU
+[YouTube] yt-dlp found no captions for e-vMe3PRaPE, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for WMtDhiYurdM
+[YouTube] No transcript available for WMtDhiYurdM
+[YouTube] yt-dlp found no captions for i9gA3d-bcfs, trying direct HTTP fallback
+[YouTube] yt-dlp found no captions for 5e8fNeaVs1k, trying direct HTTP fallback
+[YouTube] Direct transcript: no caption tracks for e-vMe3PRaPE
+[YouTube] No transcript available for e-vMe3PRaPE
+[YouTube] Direct transcript: no caption tracks for i9gA3d-bcfs
+[YouTube] No transcript available for i9gA3d-bcfs
+[YouTube] No transcript available for 5e8fNeaVs1k
+[YouTube] Got transcripts for 0/6 videos (6 failed)
+✓ Research complete (30.0s) - Reddit: 0 threads, YouTube: 12 videos, Podcasts: 5 episodes, TikTok: 0 videos, Instagram: 0 posts, HN: 12 stories, Web: 0 results, Github: 5 results
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+[last30days] Follow-up cache ID: 7761f8222d2943d28963e975674db186
+
+Optional source omitted: X/Twitter was not enabled; research continued with the available sources.

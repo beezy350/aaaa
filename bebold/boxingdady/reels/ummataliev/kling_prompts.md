@@ -6,7 +6,7 @@ Negative prompt (use for all): text, letters, logos, watermark, extra fingers, e
 Images are in bebold/raw/ummataliev-<a|b|c|d>/ in the repo (also sent in chat).
 
 ## S01  (image: ummataliev-a/S01.png)
-Voice line: Britaniyada uni "keyingi Bivol" deb atashmoqda. U endigina yigirma bir yoshda.
+Voice line: Boks olamida uni "keyingi Bivol" deb atashmoqda. U endigina yigirma bir yoshda.
 Kling prompt: Slow cinematic push-in from behind toward the boxer standing alone in the ring. Dust drifts slowly through the spotlight beam, the light flickers once softly, he rolls his shoulders and lifts his gloves slightly. Camera steady, slow, dramatic. 5 seconds.
 
 ## S02  (image: ummataliev-a/S02.png)

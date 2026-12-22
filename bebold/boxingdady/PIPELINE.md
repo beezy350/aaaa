@@ -17,6 +17,15 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
 - Legend breakdowns: Mike Tyson, Lennox Lewis, Andre Ward, Bernard Hopkins, Zab Judah, Kostya Tszyu, then Floyd Mayweather, Manny Pacquiao, Roy Jones Jr, Marvin Hagler.
 - Madrimov script: Claude Doc "Boxing Dady: Madrimov biography and Bivol vs Smith breakdown" (verified facts table inside).
 
+## Research first (owner, Dec 21 2026): replaces "take the next name in the queue"
+Before every biography Reel, pick the topic from research and save it as research/<date>_reel_topics.md:
+1. Trending: vidIQ instagram_tiktok_outlier_search (claim vidiq_daily_credits_claim first) for Uzbek/CIS boxing Reels and for global boxing Reels, last 30 days.
+2. Our stats: views/shares/avg watch of our recent Reels (vidIQ once Instagram is connected; otherwise the stats in content_log notes).
+3. News: fighters in the news this week (fight results, upcoming fights, callouts).
+4. Comments: what fans say under the top Uzbek boxing Reels and under ours.
+Rank 3 ideas with the evidence; build #1 unless the owner picked another. The biography list above is now a pool of candidates, not a fixed order.
+Mix regions (owner, Dec 21): alternate Uzbek/Central Asia with US, Europe, Mexico, Japan/Asia; never two Central Asian biographies in a row.
+
 ## Rules
 - Editing (owner, Dec 17): use tools/boxingdady/viralbio4.py with HOOK_STYLE=cards and vary MOVE/TRANS per scene (roll, vertigo, crane, drone, handheld; iris, push, spin, glitch, flash, fade). Don't reuse the same opening every time.
 - Fighter look (owner, Dec 17): match each fighter's real body type in every image prompt (e.g. Jalolov: 2.01 m, lanky, long arms, lean, no belly).

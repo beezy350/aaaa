@@ -36,6 +36,7 @@
   "2026-12-18": "Sat Dec 19 7 PM already held batch day 11 (Marciano); no feature built this run",
   "2026-12-19": "Sun Dec 20 7 PM already held batch day 12 (father and son); no feature built this run. Next: Mon Dec 21 biography Reel (Ruslan Chagaev is first unused in queue)",
   "2026-12-20": "Both daily builds failed (usage limit): no Dec 20 10 PM news card; Be Bold TikTok Dec 21 posts were built manually that night. Owner chose Beterbiev over Chagaev for the next biography; Chagaev postponed.",
-  "2026-12-21": "No Mon Dec 21 biography in Buffer: owner posted Beterbiev himself today. Built Dec 21 news + Tue Dec 22 Tyson carousel; created tools/carousel.py. Owner (Dec 21 evening): no Chagaev Reel, skip him. Next biography Wed Dec 23: Shakhram Giyasov (next unused in queue)."
+  "2026-12-21": "No Mon Dec 21 biography in Buffer: owner posted Beterbiev himself today. Built Dec 21 news + Tue Dec 22 Tyson carousel; created tools/carousel.py. Owner (Dec 21 evening): no Chagaev Reel, skip him. Next biography Wed Dec 23: Shakhram Giyasov (next unused in queue).",
+  "2026-12-21 research": "Owner: research first, then Reels; mix continents. Research for Wed Dec 23 in research/2026-12-21_reel_topics.md. Ranked: 1 Tyson Fury, 2 Javokhir Ummataliev, 3 Canelo. Build #1 unless owner picks another. (Replaces Giyasov-next plan.)"
  }
 }

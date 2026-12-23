@@ -6,9 +6,12 @@ A job file is bebold/jobs/<job_id>.json:
 Output goes to bebold/raw/<job_id>/<name>.png plus status.json.
 Jobs that already have a status.json are skipped.
 """
-import base64, glob, json, os, sys, time, urllib.request, urllib.error
+import base64, glob, json, os, re, sys, time, urllib.request, urllib.error
 
 KEY = os.environ.get("OPENAI_API_KEY", "")
+BEBOLD_KEY = KEY
+# Boxing and other non-Be-Bold jobs use their own key (own OpenAI project and cap) when it is set.
+OTHER_KEY = os.environ.get("OPENAI_API_KEY_BOXING", "") or KEY
 CF_ACC = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "")
 CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "")
 CF_MODELS = os.environ.get("CF_MODELS", "flux-2-klein-4b,flux-1-schnell").split(",")
@@ -114,6 +117,7 @@ def gen(img):
 
 
 def main():
+    global KEY
     if not KEY and not CF_TOKEN:
         sys.exit("No image API secrets found")
     for job in sorted(glob.glob("bebold/jobs/*.json")):
@@ -121,6 +125,9 @@ def main():
         out = f"bebold/raw/{jid}"
         if os.path.exists(f"{out}/status.json"):
             continue
+        is_bebold = bool(re.match(r"^\d{4}-\d{2}-\d{2}", jid))   # Be Bold jobs are named by date
+        is_fix = is_bebold and "fix" in jid
+        KEY = BEBOLD_KEY if is_bebold else OTHER_KEY
         os.makedirs(out, exist_ok=True)
         spec = json.load(open(job))
         prev = f"{out}/partial.json"
@@ -133,12 +140,18 @@ def main():
             if time.time() - T0 > BUDGET_S:   # save progress before the workflow timeout; next run continues
                 json.dump(status, open(prev, "w"), indent=1); print("time budget reached, partial saved", flush=True); return
             engine = img.get("engine", "openai")
+            # BUDGET RULE (Dec 23): in Be Bold jobs only the covers (names ending in "C") may use OpenAI,
+            # and fix jobs never do. Everything else goes to Cloudflare (free).
+            if is_bebold and (is_fix or not img["name"].endswith("C")):
+                engine = "cloudflare"; img = {k: v for k, v in img.items() if k != "allow_openai_fallback"}
             if engine == "cloudflare" and CF_TOKEN:
                 model, data, usage, err = gen_cf(img)
                 # BUDGET GUARD (Nov 21): no silent paid fallback. Only if the job explicitly allows it.
                 if not data and KEY and img.get("allow_openai_fallback") and budget_ok():
                     model, data, usage, err2 = gen({**img, "quality": "medium"}); spent[0] += 1
                     err = (err or []) + (err2 or [])
+            elif is_bebold and engine == "cloudflare":   # no Cloudflare token: fail rather than pay
+                model, data, usage, err = None, None, None, ["Cloudflare not configured; Be Bold rule forbids OpenAI here"]
             elif budget_ok():
                 model, data, usage, err = gen(img); spent[0] += 1
             else:

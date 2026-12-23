@@ -12,6 +12,7 @@ KEY = os.environ.get("OPENAI_API_KEY", "")
 BEBOLD_KEY = KEY
 # Boxing and other non-Be-Bold jobs use their own key (own OpenAI project and cap) when it is set.
 OTHER_KEY = os.environ.get("OPENAI_API_KEY_BOXING", "") or KEY
+OTHER_KEY_LABEL = "boxing" if os.environ.get("OPENAI_API_KEY_BOXING", "") else "main (boxing secret missing)"
 CF_ACC = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "")
 CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "")
 CF_MODELS = os.environ.get("CF_MODELS", "flux-2-klein-4b,flux-1-schnell").split(",")
@@ -128,6 +129,7 @@ def main():
         is_bebold = bool(re.match(r"^\d{4}-\d{2}-\d{2}", jid))   # Be Bold jobs are named by date
         is_fix = is_bebold and "fix" in jid
         KEY = BEBOLD_KEY if is_bebold else OTHER_KEY
+        key_label = "main" if is_bebold else OTHER_KEY_LABEL
         os.makedirs(out, exist_ok=True)
         spec = json.load(open(job))
         prev = f"{out}/partial.json"
@@ -161,6 +163,7 @@ def main():
                 ext = "jpg" if data[:3] == b"\xff\xd8\xff" else "png"
                 open(f"{out}/{img['name']}.{ext}", "wb").write(data)
                 entry.update(ok=True, model=model, usage=usage)
+                if not (model or "").startswith("cf/"): entry["openai_key"] = key_label
                 if err: entry["cf_errors"] = err[:3]
             else:
                 entry.update(ok=False, errors=err)

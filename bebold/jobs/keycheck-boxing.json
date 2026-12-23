@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "T1",
+   "engine": "openai",
+   "quality": "low",
+   "size": "1024x1024",
+   "prompt": "A plain red apple on a white table, simple pencil sketch, no text."
+  }
+ ]
+}

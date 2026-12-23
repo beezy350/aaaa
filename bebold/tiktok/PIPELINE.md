@@ -16,6 +16,13 @@ Caption: hook line / "Number N is the one ..." / "Which one ...? Comment the num
 metadata {"tiktok": {"title": <cover idea, <= 90 chars>, "isAiGenerated": true}}.
 Accuracy: every quote or rule must be a real, correctly attributed line (chapter for Machiavelli). No invented quotes.
 
+## OpenAI budget rule (owner, Dec 23)
+- OpenAI is used ONLY for the 3 covers a day (MC, SC, UC; quality "medium"). Every other image uses engine "cloudflare".
+- Fix and redo jobs (any job name containing "fix") use "cloudflare" for every image, covers too. Never re-run an image on OpenAI.
+- Never set "allow_openai_fallback" in Be Bold jobs. Expected cost: about 3 images a day, roughly $5 a month.
+- If an image fails because a quota ran out, wait for the reset (Cloudflare resets daily at 00:00 UTC) and re-run it
+  on Cloudflare; don't move it to OpenAI.
+
 ## Build steps
 1. Images: write bebold/jobs/YYYY-MM-DD-bb.json (24 images: cover of each post on engine "openai" quality medium,
    the rest "cloudflare"; size 1024x1536). Prompt prefixes: see bebold/jobs/2026-12-16-bb.json (ENG / CN / JP).

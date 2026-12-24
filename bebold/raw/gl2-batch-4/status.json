@@ -1,0 +1,109 @@
+{
+ "job": "gl2-batch-4",
+ "results": [
+  {
+   "name": "G14",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
+   ]
+  },
+  {
+   "name": "G15",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
+   ]
+  },
+  {
+   "name": "G16",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
+   ]
+  },
+  {
+   "name": "L02",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
+   ]
+  },
+  {
+   "name": "L03",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
+   ]
+  },
+  {
+   "name": "L04",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
+   ]
+  },
+  {
+   "name": "L05",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
+   ]
+  },
+  {
+   "name": "L06",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-2: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1.5: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}",
+    "gpt-image-1: HTTP 429 {\n  \"error\": {\n    \"message\": \"Your organization has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/organization/limits.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"organization_spend_limit_exceeded\"\n  }\n}"
+   ]
+  }
+ ]
+}

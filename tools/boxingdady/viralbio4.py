@@ -111,10 +111,24 @@ vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * 
 vig = cv2.GaussianBlur(vig, (0, 0), 160)[..., None] * 0.45 + 0.55
 rng = np.random.default_rng(7)
 LOOK = os.environ.get('LOOK', 'dark'); SOUND = os.environ.get('SOUND', 'scene')  # scene (default, owner Dec 19: voice + copyright-free ElevenLabs scene effects, no music) | voice | fx
-if LOOK == 'bright':
+if LOOK in ('bright', 'film'):
     vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * .85), int(H * .7)), 0, 0, 360, 1, -1)
     vig = cv2.GaussianBlur(vig, (0, 0), 200)[..., None] * 0.18 + 0.82
 def grade(fr):
+    if LOOK in ('cold', 'film', 'mono'):                       # Dec 24: extra free looks so Reels don't all look the same
+        a = fr.astype(np.float32) / 255; lum = a.mean(2, keepdims=True)
+        if LOOK == 'cold':                                      # steel blue shadows, punchy contrast, cool highlights
+            a = a ** 0.9; a = np.clip((a - .5) * 1.18 + .5, 0, 1)
+            a = a + (0.5 - lum) * np.array([-.05, .01, .07]) + (lum - .5) * np.array([.02, .03, .05])
+            a = lum + (a - lum) * 0.85
+        elif LOOK == 'film':                                    # faded warm film, lifted blacks, soft teal shadows
+            a = 0.06 + a * 0.9; a = a ** 0.95
+            a = a + (0.5 - lum) * np.array([-.03, .02, .04]) + (lum - .5) * np.array([.07, .03, -.05])
+            a = lum + (a - lum) * 0.8
+        else:                                                   # mono: high-contrast black and white
+            m = np.clip((lum - .5) * 1.35 + .52, 0, 1); a = np.repeat(m, 3, 2) * np.array([1.0, .98, .94])
+        a = a * vig + rng.normal(0, 0.016, (H // 2, W // 2, 1)).repeat(2, 0).repeat(2, 1)
+        return np.clip(a, 0, 1)
     if LOOK == 'bright':
         a = fr.astype(np.float32) / 255
         a = a ** 0.82                                            # lift shadows and mids

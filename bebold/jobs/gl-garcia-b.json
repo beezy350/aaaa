@@ -1,0 +1,46 @@
+{
+ "images": [
+  {
+   "name": "S07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer A: a Mexican-American welterweight in his late twenties, 1.74 m, very lean and slim athletic build, long arms, defined abs, no belly, light tan skin, long straight black hair tied back in a low ponytail, clean-shaven, plain white trunks with gold trim and white gloves. Boxer A lands a hard left hook to the body of an opponent in red trunks, the opponent folding over, seen from a low angle behind Boxer A, sweat spray in the arena light. Exactly two people in focus. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces turned away, in profile, or in soft shadow, no clear facial detail. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "S08",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer A: a Mexican-American welterweight in his late twenties, 1.74 m, very lean and slim athletic build, long arms, defined abs, no belly, light tan skin, long straight black hair tied back in a low ponytail, clean-shaven, plain white trunks with gold trim and white gloves. Boxer A in a grey hoodie sits alone on a beach at dawn, seen from behind, looking out at the ocean, soft pink sunrise light, ponytail visible. Exactly one person. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces turned away, in profile, or in soft shadow, no clear facial detail. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "S09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer A: a Mexican-American welterweight in his late twenties, 1.74 m, very lean and slim athletic build, long arms, defined abs, no belly, light tan skin, long straight black hair tied back in a low ponytail, clean-shaven, plain white trunks with gold trim and white gloves. Boxer A takes a knee in a bright arena ring after a body shot, clutching his side, seen from behind and to the side, an opponent in black trunks walks away in blur, referee counting. Exactly three people. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces turned away, in profile, or in soft shadow, no clear facial detail. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "S10",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer A: a Mexican-American welterweight in his late twenties, 1.74 m, very lean and slim athletic build, long arms, defined abs, no belly, light tan skin, long straight black hair tied back in a low ponytail, clean-shaven, plain white trunks with gold trim and white gloves. Boxer A stands over an opponent in black and gold trunks who is down on the canvas, seen from behind Boxer A, arena lights flaring, crowd on its feet. Exactly three people including referee. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces turned away, in profile, or in soft shadow, no clear facial detail. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "S11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Close-up of a sterile laboratory bench under cold white light: a rack of sealed sample vials and a pair of gloved hands holding one vial, blurred lab equipment behind. No readable labels or text. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces turned away, in profile, or in soft shadow, no clear facial detail. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "S12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer A: a Mexican-American welterweight in his late twenties, 1.74 m, very lean and slim athletic build, long arms, defined abs, no belly, light tan skin, long straight black hair tied back in a low ponytail, clean-shaven, plain white trunks with gold trim and white gloves. Boxer A sits alone on the ring apron of an empty arena after the crowd has left, head down, seen from behind, a few lights still on, litter on the floor. Exactly one person. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces turned away, in profile, or in soft shadow, no clear facial detail. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  }
+ ]
+}

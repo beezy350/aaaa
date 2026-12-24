@@ -1,0 +1,18 @@
+{
+ "images": [
+  {
+   "name": "M3",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A pile of heavy oversized plate armour pieces lying on a stone floor, a large plain breastplate and a round plain shield heaped together, and in front of the pile a simple coiled shepherd's leather sling and five smooth round river stones. No helmet, no gloves, no gauntlets, no hands, no engravings or inscriptions on the metal. Scene fills the whole picture, main subject centred with space around it. No people."
+  },
+  {
+   "name": "M3b",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A pile of heavy oversized plate armour pieces lying on a stone floor, a large plain breastplate and a round plain shield heaped together, and in front of the pile a simple coiled shepherd's leather sling and five smooth round river stones. No helmet, no gloves, no gauntlets, no hands, no engravings or inscriptions on the metal. Scene fills the whole picture, main subject centred with space around it. No people."
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "job": "gl-batch-7",
+ "results": [
+  {
+   "name": "LS12",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 287,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 287
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1659
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "LS07",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 271,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 271
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1643
+   },
+   "openai_key": "boxing"
+  }
+ ]
+}

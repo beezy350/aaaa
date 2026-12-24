@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "L02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic architecture photograph, photorealistic, ARRI Alexa, golden hour. An EMPTY Brooklyn street with brownstone houses, stoops, fire escapes and the Manhattan Bridge in the distance, warm low sun, long shadows, cobblestones. Absolutely no people, no figures, no silhouettes, no boxers, no cars in focus. No text, letters, signs, logos or watermarks."
+  }
+ ]
+}

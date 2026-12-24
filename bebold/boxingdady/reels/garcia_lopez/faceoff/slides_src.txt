@@ -5,7 +5,7 @@ s04 <- gl3-batch-3a/F04
 s05 <- gl2-batch-1/F05
 s06 <- gl2-batch-2/F06
 s07 <- gl2-batch-2/F07
-s08 <- gl2-batch-2/F08
+s08 <- gl3-f08/F08
 s09 <- gl3-batch-3a/F09
 s10 <- gl2-batch-2/F10
 s11 <- gl3-batch-3a/F11

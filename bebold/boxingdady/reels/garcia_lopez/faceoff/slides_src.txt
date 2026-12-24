@@ -1,0 +1,15 @@
+s01.jpg <- bebold/raw/gl-faceoff-a/S01.png
+s02.jpg <- bebold/raw/gl-faceoff-r1/S02.png
+s03.jpg <- bebold/raw/gl-faceoff-a/S03.png
+s04.jpg <- bebold/raw/gl-batch-2/S04.png
+s05.jpg <- bebold/raw/gl-faceoff-a/S05.png
+s06.jpg <- bebold/raw/gl-faceoff-a/S06.png
+s07.jpg <- bebold/raw/gl-batch-2/S07.png
+s08.jpg <- bebold/raw/gl-faceoff-b/S08.png
+s09.jpg <- bebold/raw/gl-faceoff-r1/S09.png
+s10.jpg <- bebold/raw/gl-batch-4/S10.png
+s11.jpg <- bebold/raw/gl-faceoff-r1/S11.png
+s12.jpg <- bebold/raw/gl-faceoff-r1/S12.png
+s13.jpg <- bebold/raw/gl-faceoff-r1/S13.png
+s14.jpg <- bebold/raw/gl-faceoff-r1/S14.png
+s15.jpg <- bebold/raw/gl-faceoff-r1/S15.png

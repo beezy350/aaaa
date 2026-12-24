@@ -1,0 +1,84 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.png",
+   "title": "6 lessons from a monk who gave up everything and lived in a ten-foot hut.",
+   "accent": [
+    "a ten-foot hut."
+   ],
+   "sub": "Kamo no Chomei, Hojoki, written in 1212.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 66
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I · The river",
+   "title": "The river never stops, yet the water is never the same.",
+   "accent": [
+    "never the same."
+   ],
+   "sub": "Hojoki opens with this line. People and homes, he said, are just like it.",
+   "size": 72
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II · Morning glory",
+   "title": "A house and its owner are like dew on a morning glory.",
+   "accent": [
+    "a morning glory."
+   ],
+   "sub": "Which fades first? Chomei said it hardly matters.",
+   "size": 72
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III · The hermit crab",
+   "title": "The hermit crab picks a small shell because it knows itself.",
+   "accent": [
+    "knows itself."
+   ],
+   "sub": "Want only what fits, and there's little left to lose.",
+   "size": 72
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV · Your own hands",
+   "title": "My hands are my servants. My feet are my carriage.",
+   "accent": [
+    "my carriage."
+   ],
+   "sub": "Rely on your own body, and nobody can take that help away.",
+   "size": 72
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V · The great fire",
+   "title": "Fire took a third of the capital in a single night.",
+   "accent": [
+    "a single night."
+   ],
+   "sub": "His lesson: don't sink your peace of mind into things that burn.",
+   "size": 72
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI · The cocoon",
+   "title": "As I age, my dwelling shrinks like a silkworm's cocoon.",
+   "accent": [
+    "a silkworm's cocoon."
+   ],
+   "sub": "He saw less space as more freedom.",
+   "size": 72
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which one would simplify your year?",
+   "accent": [
+    "your year?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

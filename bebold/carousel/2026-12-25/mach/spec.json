@@ -1,0 +1,94 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.png",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "RULES FOR STARTING",
+    "SOMETHING NEW:"
+   ],
+   "sizes": [
+    130,
+    96,
+    96
+   ],
+   "sub": "From The Prince. Number 2 explains your critics."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Expect the uphill climb",
+   "body": [
+    "Nothing is harder,",
+    "riskier or less certain",
+    "than leading a new order."
+   ],
+   "kicker": "Knowing that early keeps you from quitting.",
+   "src": "— The Prince, ch. 6"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Know who resists",
+   "body": [
+    "All who prospered",
+    "under the old system",
+    "become your enemies."
+   ],
+   "kicker": "Those who might gain defend you only half-heartedly.",
+   "src": "— The Prince, ch. 6"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Use your own tools",
+   "body": [
+    "Borrowed armour",
+    "falls off, weighs you down",
+    "or binds you fast."
+   ],
+   "kicker": "David refused Saul's gear and won with a sling.",
+   "src": "— The Prince, ch. 13"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Delay helps your rival",
+   "body": [
+    "A war cannot be avoided.",
+    "It can only be put off",
+    "to the advantage of others."
+   ],
+   "kicker": "Problems you postpone grow on someone else's schedule.",
+   "src": "— The Prince, ch. 3"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Look costly to attack",
+   "body": [
+    "Men always shy away",
+    "from enterprises",
+    "where difficulties can be seen."
+   ],
+   "kicker": "Visible strength ends most fights before the first blow.",
+   "src": "— The Prince, ch. 10"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Momentum builds itself",
+   "body": [
+    "One change always",
+    "leaves the toothing",
+    "for another."
+   ],
+   "kicker": "Like bricks left jutting out, each step invites the next.",
+   "src": "— The Prince, ch. 2"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which one are you facing right now?",
+   "body": [
+    "Comment the number.",
+    "Send this to someone",
+    "building something from zero."
+   ]
+  }
+ ]
+}

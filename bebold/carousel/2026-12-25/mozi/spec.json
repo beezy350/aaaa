@@ -1,0 +1,84 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.png",
+   "title": "6 lessons from Mozi, the philosopher who walked ten days to stop a war.",
+   "accent": [
+    "to stop a war."
+   ],
+   "sub": "China, around 400 BC. Number 2 is still true.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 68
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I · The belt fortress",
+   "title": "He made his belt a city wall and beat nine assaults.",
+   "accent": [
+    "nine assaults."
+   ],
+   "sub": "A tabletop duel with China's greatest engineer. The real invasion was called off.",
+   "size": 72
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II · Names for killing",
+   "title": "Kill one man, it's a crime. Conquer a state, they call it righteous.",
+   "accent": [
+    "call it righteous."
+   ],
+   "sub": "He asked why people praise on a large scale what they punish in small.",
+   "size": 68
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III · Use a standard",
+   "title": "Even the skilled carpenter still uses a square.",
+   "accent": [
+    "still uses a square."
+   ],
+   "sub": "Follow a standard and even beginners do better than guesswork.",
+   "size": 72
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV · Rank is not forever",
+   "title": "Officials are not noble forever. Commoners are not low forever.",
+   "accent": [
+    "not low forever."
+   ],
+   "sub": "Mozi wanted rulers to promote ability, not birth.",
+   "size": 68
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V · Words worth repeating",
+   "title": "If words can be carried into action, repeat them. If not, drop them.",
+   "accent": [
+    "drop them."
+   ],
+   "sub": "Talk that never turns into practice is only noise.",
+   "size": 68
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI · Care without borders",
+   "title": "See your neighbor's family as your own, and who would attack it?",
+   "accent": [
+    "as your own,"
+   ],
+   "sub": "Mozi's cure for conflict was concern for everyone, not just your own circle.",
+   "size": 68
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which one would you teach your kids?",
+   "accent": [
+    "your kids?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

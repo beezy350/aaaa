@@ -25,11 +25,13 @@
   "Artur Beterbiev": "2026-12-21 posted by owner himself (Reel v2: father story, beast edit, scene sounds); no Buffer post",
   "Ruslan Chagaev": "SKIP: owner said Dec 21 don't build anything for Chagaev",
   "Tyson Fury": "SKIP: owner doesn't like him (Dec 21)",
-  "Javokhir Ummataliev": "posted by owner 2026-12-23 (Reel v2, approved ending 'izohda yozing'); Buffer reminder removed"
+  "Javokhir Ummataliev": "posted by owner 2026-12-23 (Reel v2, approved ending 'izohda yozing'); Buffer reminder removed",
+  "Ryan Garcia": "2026-12-25 7 PM (Reel, Buffer reminder; owner asked Dec 23 for Garcia/Lopez back to back)",
+  "Teofimo Lopez": "2026-12-26 7 PM (Reel, Buffer reminder)"
  },
  "legends": {
   "Mike Tyson": "2026-12-22 7 PM carousel (Tyson vs Berbick 1986, 8 slides), Buffer reminder",
-  "Lennox Lewis": "2026-12-24 7 PM carousel (Lewis vs Rahman II 2001, KO4, 8 slides), Buffer reminder"
+  "Lennox Lewis": "2026-12-29 7 PM carousel (Lewis vs Rahman II 2001, KO4, 8 slides), Buffer reminder (moved twice for the Garcia/Lopez Reels)"
  },
  "batch_next_day": 13,
  "batch_sundays": {
@@ -44,6 +46,10 @@
   "2026-12-21": "No Mon Dec 21 biography in Buffer: owner posted Beterbiev himself today. Built Dec 21 news + Tue Dec 22 Tyson carousel; created tools/carousel.py. Owner (Dec 21 evening): no Chagaev Reel, skip him. Next biography Wed Dec 23: Shakhram Giyasov (next unused in queue).",
   "2026-12-21 research": "Owner: research first, then Reels; mix continents. Research in research/2026-12-21_reel_topics.md. Owner rejected Tyson Fury. Plan: Wed Dec 23 Javokhir Ummataliev (Uzbek, trending), Fri Dec 25 Canelo Alvarez (Mexico).",
   "2026-12-22": "Wed Dec 23 7 PM already holds the Ummataliev Reel; no feature built this run. Next biography Fri Dec 25 (Canelo Alvarez per Dec 21 research plan).",
-  "2026-12-23": "Built Dec 23 news (Eubank-Brook) + Thu Dec 24 Lewis vs Rahman II carousel. Next legend: Andre Ward. Fri Dec 25 biography (Canelo per plan) not started this run."
+  "2026-12-23": "Built Dec 23 news (Eubank-Brook) + Thu Dec 24 Lewis vs Rahman II carousel. Next legend: Andre Ward. Fri Dec 25 biography (Canelo per plan) not started this run.",
+  "2026-12-23 evening": "Owner (live, Dec 23): Garcia vs Lopez face-off Reel Thu 24, then Garcia bio Fri 25 and Lopez bio Sat 26 (back to back). Lewis carousel moved to Tue Dec 29 7 PM. Canelo biography postponed. Kling prompts for 2 face-off scenes in reels/garcia_lopez/kling_prompts.md (vidIQ Kling costs 200 credits per clip; account had 167). Image generator caps OpenAI at 8 images per run: split big jobs into batches of 8."
+ },
+ "features": {
+  "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook, Buffer reminder)"
  }
 }

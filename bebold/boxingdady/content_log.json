@@ -9,7 +9,8 @@
   "2026-12-19": "Jalolov (18-0) calls out Tony Yoka (16-3) if Yoka beats Miller in Accra Dec 20; no fight agreed - Buffer reminder Sat Dec 19 10 PM",
   "2026-12-21": "Jarrell Miller KO4 (2:13) Tony Yoka, Accra Dec 20; Miller got up from R1 knockdown; Jalolov's conditional callout of Yoka now void - Buffer reminder Mon Dec 21 10 PM",
   "2026-12-22": "Garcia (WBC) vs Lopez (WBA) welterweight unification set Feb 6, MGM Grand Las Vegas; Garcia 'I want to destroy you'; Haney (34-0) def. Paro Dec 19 awaits winner - Buffer reminder Tue Dec 22 10 PM",
-  "2026-12-23": "Eubank Jr vs Kell Brook officially announced (Dec 22): March 6, AO Arena Manchester; Brook 40, out since Feb 2022 - Buffer reminder Wed Dec 23 10 PM"
+  "2026-12-23": "Eubank Jr vs Kell Brook officially announced (Dec 22): March 6, AO Arena Manchester; Brook 40, out since Feb 2022 - Buffer reminder Wed Dec 23 10 PM",
+  "2026-12-24": "Lomachenko comeback confirmed by Arum: Feb, Las Vegas, 130 lb; opponent TBA (Charly Suarez expected) - Buffer reminder Thu Dec 24 10 PM"
  },
  "biographies": {
   "Oleksandr Usyk": "2026-12-09 (Reel)",
@@ -47,7 +48,8 @@
   "2026-12-21 research": "Owner: research first, then Reels; mix continents. Research in research/2026-12-21_reel_topics.md. Owner rejected Tyson Fury. Plan: Wed Dec 23 Javokhir Ummataliev (Uzbek, trending), Fri Dec 25 Canelo Alvarez (Mexico).",
   "2026-12-22": "Wed Dec 23 7 PM already holds the Ummataliev Reel; no feature built this run. Next biography Fri Dec 25 (Canelo Alvarez per Dec 21 research plan).",
   "2026-12-23": "Built Dec 23 news (Eubank-Brook) + Thu Dec 24 Lewis vs Rahman II carousel. Next legend: Andre Ward. Fri Dec 25 biography (Canelo per plan) not started this run.",
-  "2026-12-23 evening": "Owner (live, Dec 23): Garcia vs Lopez face-off Reel Thu 24, then Garcia bio Fri 25 and Lopez bio Sat 26 (back to back). Lewis carousel moved to Tue Dec 29 7 PM. Canelo biography postponed. Kling prompts for 2 face-off scenes in reels/garcia_lopez/kling_prompts.md (vidIQ Kling costs 200 credits per clip; account had 167). Image generator caps OpenAI at 8 images per run: split big jobs into batches of 8."
+  "2026-12-23 evening": "Owner (live, Dec 23): Garcia vs Lopez face-off Reel Thu 24, then Garcia bio Fri 25 and Lopez bio Sat 26 (back to back). Lewis carousel moved to Tue Dec 29 7 PM. Canelo biography postponed. Kling prompts for 2 face-off scenes in reels/garcia_lopez/kling_prompts.md (vidIQ Kling costs 200 credits per clip; account had 167). Image generator caps OpenAI at 8 images per run: split big jobs into batches of 8.",
+  "2026-12-24": "Built Dec 24 news (Lomachenko comeback; Paul vs Doumbe result not out at build time). Fri Dec 25 7 PM already holds the Garcia biography Reel; no feature built this run."
  },
  "features": {
   "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook, Buffer reminder)"

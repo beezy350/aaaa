@@ -1,0 +1,17 @@
+s01 <- gl-batch-2/GS01
+s02 <- gl-batch-6/GS02
+s03 <- gl-batch-2/GS03
+s04 <- gl-batch-6/GS04
+s05 <- gl-batch-2/GS05
+s06 <- gl-batch-2/GS06
+s07 <- gl-batch-8/GS07
+s08 <- gl-batch-3/GS08
+s09 <- gl-batch-3/GS09
+s10 <- gl-batch-3/GS10
+s11 <- gl-batch-3/GS11
+s12 <- gl-batch-3/GS12
+s13 <- gl-batch-3/GS13
+s14 <- gl-batch-6/GS14
+s15 <- gl-batch-3/GS15
+s16 <- gl-batch-4/GS16
+s17 <- gl-batch-4/GS17

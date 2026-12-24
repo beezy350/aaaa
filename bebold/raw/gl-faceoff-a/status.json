@@ -1,0 +1,125 @@
+{
+ "job": "gl-faceoff-a",
+ "results": [
+  {
+   "name": "S01",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 292,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 292
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1664
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S02",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 264,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 264
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1636
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S03",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 188,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 188
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1560
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S04",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 260,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 260
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1632
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S05",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 249,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 249
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1621
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S06",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 205,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 205
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1577
+   },
+   "openai_key": "boxing"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "job": "gl-faceoff-b",
+ "results": [
+  {
+   "name": "S07",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 203,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 203
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1575
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S08",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 259,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 259
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1631
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S09",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "S10",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "S11",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "S12",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  }
+ ]
+}

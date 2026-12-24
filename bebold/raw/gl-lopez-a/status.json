@@ -1,0 +1,53 @@
+{
+ "job": "gl-lopez-a",
+ "results": [
+  {
+   "name": "S01",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "S02",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "S03",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "S04",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "S05",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  },
+  {
+   "name": "S06",
+   "quality": "medium",
+   "ok": false,
+   "errors": [
+    "OpenAI per-run cap reached (8)"
+   ]
+  }
+ ]
+}

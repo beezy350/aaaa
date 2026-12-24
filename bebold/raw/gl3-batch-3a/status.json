@@ -1,0 +1,125 @@
+{
+ "job": "gl3-batch-3a",
+ "results": [
+  {
+   "name": "L15",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 264,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 264
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1636
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "L16",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 267,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 267
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1639
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "F04",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 325,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 325
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1697
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "G01",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 314,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 314
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1686
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "F11",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 248,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 248
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1620
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "F09",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 337,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 337
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1709
+   },
+   "openai_key": "boxing"
+  }
+ ]
+}

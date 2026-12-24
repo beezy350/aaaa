@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "G14",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer A: a Mexican-American Hispanic Latino welterweight in his late twenties, 1.74 m, lean slim athletic build, long arms, narrow waist, defined abs, no belly, light olive-tan Latino skin, a SHORT FADE haircut: dark-brown hair skin-faded tight on the sides and back, short on top (no ponytail, no bun, no long hair), clean-shaven, plain white trunks with gold trim and white gloves. Shot from directly behind Boxer A, over his shoulder: he throws a straight right hand that snaps back the head of an opponent in blue trunks, the opponent's face hidden by the glove and spray, Boxer A's face not visible at all, only the back of his short fade haircut, back and extended arm, sweat spray in bright arena light. Exactly two people in focus. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Every face is turned fully away from the camera or lost in deep shadow: no face shown from the front or from behind. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "G15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer A: a Mexican-American Hispanic Latino welterweight in his late twenties, 1.74 m, lean slim athletic build, long arms, narrow waist, defined abs, no belly, light olive-tan Latino skin, a SHORT FADE haircut: dark-brown hair skin-faded tight on the sides and back, short on top (no ponytail, no bun, no long hair), clean-shaven, plain white trunks with gold trim and white gloves. Boxer A stares into a locker-room mirror lit by a warm bulb, seen from behind, only his back and the blurred dark reflection visible, hand wraps on, intense mood. Exactly one person. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Every face is turned fully away from the camera or lost in deep shadow: no face shown from the front or from behind. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "G16",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer A: a Mexican-American Hispanic Latino welterweight in his late twenties, 1.74 m, lean slim athletic build, long arms, narrow waist, defined abs, no belly, light olive-tan Latino skin, a SHORT FADE haircut: dark-brown hair skin-faded tight on the sides and back, short on top (no ponytail, no bun, no long hair), clean-shaven, plain white trunks with gold trim and white gloves. Low angle: Boxer A in the ring under bright lights bouncing on his toes in his guard, throwing a fast jab, camera flashes in the crowd. Exactly one person in focus. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Every face is turned fully away from the camera or lost in deep shadow: no face shown from the front or from behind. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "L02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. A Brooklyn street at golden hour, brownstone houses with stoops, fire escapes, a bridge visible in the distance, warm light, no readable signs, The street is completely empty: no people at all. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Every face is turned fully away from the camera or lost in deep shadow: no face shown from the front or from behind. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "L03",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. A small Florida boxing gym at sunset with an open door and palm trees outside: a Honduran-American Latino father in his forties with light-brown olive skin and short dark hair, in a plain grey t-shirt and shorts, wearing no belt and no jewellery, holds focus mitts for a six-year-old Latino boy with light-brown skin and dark curly hair in small black gloves, seen from behind the boy. Exactly two people. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Every face is turned fully away from the camera or lost in deep shadow: no face shown from the front or from behind. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "L04",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. A big Olympic-style boxing arena with a blue ring, a young Honduran-American Latino boxer with light-brown olive skin in a blue vest and blue headguard seen from behind raising his gloves before a bout, huge lit hall, blurred spectators. Exactly one boxer in focus. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Every face is turned fully away from the camera or lost in deep shadow: no face shown from the front or from behind. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "L05",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. A young Honduran-American Latino boxer with light-brown olive skin and short dark hair in a blue vest sits alone on the edge of a ring after a lost bout, head down, seen from behind, headguard in his hand, big empty hall lights. Exactly one person. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Every face is turned fully away from the camera or lost in deep shadow: no face shown from the front or from behind. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  },
+  {
+   "name": "L06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lens, shallow depth of field, volumetric haze, rich teal-and-amber color grade, fine 35mm film grain, documentary realism. Bright, well-lit scene with a clear real light source. Boxer B: a Honduran-American Hispanic Latino welterweight in his late twenties, 1.73 m, compact muscular build, broad shoulders, defined abs, no belly, light-brown olive Latino skin (a light-skinned Latino, not dark-skinned), short dark hair with tight curls on top and faded sides, short trimmed dark beard, plain black trunks with red trim and black gloves. Boxer B lands a crushing right hand on an opponent in white trunks who is falling sideways, seen from a low angle behind Boxer B, sweat spray, bright arena lights. Exactly two people in focus. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Every face is turned fully away from the camera or lost in deep shadow: no face shown from the front or from behind. No text, letters, numbers, logos, brand names, flags with writing or watermarks anywhere; belts are plain gold with blank plates."
+  }
+ ]
+}

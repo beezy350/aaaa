@@ -1,0 +1,10 @@
+export SUBS=/home/claude/l5c/subs_en.txt SUBFS=66 SUBA=140 TEMPO=1.05 SOUND=scene SFXD=/home/claude/jv/voice/sfx/gl_scenes FLAT=1
+export LOOK='cold' HOOK_STYLE='montage' HOOK='2.2'
+export HOOK_TXT='["U O'"'"'LISHI","MUMKIN EDI"]'
+export CTA='["GARSIYANI YENGADIMI?","IZOHDA YOZING"]'
+export MONTAGE='[7,6,0,4]'
+export MOVE='{"0":"pushin","1":"drone","2":"pushin","3":"crane","4":"pushin","5":"handheld","6":"roll","7":"pullback","8":"orbit","9":"crane","10":"rise","11":"pushin"}'
+export TRANS='{"1":"fade","2":"iris","3":"flash","4":"fade","5":"push","6":"flash","7":"glitch","8":"whip","9":"fade","10":"zoom","11":"fade"}'
+export IMPACT='[0,6]' KD='[6]' LEAK='[1,3]'
+export SFX='{"0":[["heartbeat_tension",0.45]],"1":[["rain_city_night",0.25]],"2":[["kid_mitts",0.45]],"3":[["victory_roar",0.45]],"4":[["heartbeat_tension",0.4]],"5":[["locker_silence",0.4]],"6":[["knockdown",0.5]],"7":[["heartbeat_tension",0.35]],"8":[["bell_fight",0.45],["victory_roar",0.3]],"9":[["arena_hush",0.3]],"10":[["staredown",0.45]],"11":[["arena_hush",0.25]]}'
+export CALL='[[1,"6 YOSH","birinchi qo'"'"'lqop"],[2,"20","chok",1],[3,"23 YOSH","Lomachenkoni yengdi"],[8,"3","vazn toifasi",1],[10,"6-FEVRAL","Garsiyaga qarshi"]]'

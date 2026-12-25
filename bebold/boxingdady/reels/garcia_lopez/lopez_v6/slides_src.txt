@@ -1,0 +1,13 @@
+s01 <- gl3-batch-2a/L12
+s02 <- gl3-batch-1b/L03
+s03 <- gl5-new/LN03
+s04 <- gl3-batch-2a/L08
+s05 <- gl5-new/LN06
+s06 <- gl3-batch-2a/L11
+s07 <- gl3-batch-2a/L09
+s08 <- gl5-new/LN09
+s09 <- gl3-batch-2a/L13
+s10 <- gl3-batch-2a/L14
+s11 <- gl3-batch-3a/L16
+s12 <- gl-batch-6/LS17
+Voice: eleven_out/2026-12-24_gl_l5_janob_uz with line 2 <- gl_l5_fix s1, line 4 <- gl_l5_fix s2 (owner Dec 24: no Honduras/immigrant lines)

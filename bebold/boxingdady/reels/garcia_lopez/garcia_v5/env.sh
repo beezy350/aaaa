@@ -1,0 +1,10 @@
+export SUBS=/home/claude/gl/g5/subs_en.txt SUBFS=66 SUBA=140 TEMPO=1.05 SOUND=scene SFXD=/home/claude/janob-voice-/voice/sfx/gl_scenes FLAT=1
+export LOOK='bright' HOOK_STYLE='cards' HOOK='2.6'
+export HOOK_TXT='["ENG QATTIQ RAQIBI","BOSHIDA EDI"]'
+export CTA='["LOPESNI YIQITADIMI?","IZOHDA YOZING"]'
+export MONTAGE='[7,1,8,3,0]'
+export MOVE='{"0":"pullback","1":"handheld","2":"pushin","3":"drone","4":"pushin","5":"rise","6":"orbit","7":"handheld","8":"tiltdown","9":"crane","10":"pushin","11":"rise","12":"pushin"}'
+export TRANS='{"1":"flash","2":"fade","3":"iris","4":"fade","5":"push","6":"whip","7":"flash","8":"glitch","9":"zoom","10":"fade","11":"whip","12":"fade"}'
+export IMPACT='[1,7]' KD='[7]' LEAK='[3,5]'
+export SFX='{"0":[["arena_hush",0.35]],"1":[["body_shot",0.5],["ko_crowd",0.35]],"2":[["locker_silence",0.4]],"3":[["rain_city_night",0.3]],"4":[["heartbeat_tension",0.4]],"5":[["tunnel_walk",0.4]],"6":[["olympic_hall",0.45]],"7":[["knockdown",0.5],["ko_crowd",0.35]],"8":[["heartbeat_tension",0.35]],"9":[["victory_roar",0.5]],"10":[["staredown",0.45]],"11":[["bell_fight",0.4]],"12":[["arena_hush",0.25]]}'
+export CALL='[[1,"22 YOSH","birinchi kamar"],[6,"3 : 3","havaskorlikda"],[7,"3","nokdaun",1],[8,"1 YIL","taqiq"],[9,"WBC","jahon chempioni"],[10,"6-FEVRAL","Lopesga qarshi"]]'

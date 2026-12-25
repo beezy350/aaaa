@@ -49,7 +49,8 @@
   "2026-12-22": "Wed Dec 23 7 PM already holds the Ummataliev Reel; no feature built this run. Next biography Fri Dec 25 (Canelo Alvarez per Dec 21 research plan).",
   "2026-12-23": "Built Dec 23 news (Eubank-Brook) + Thu Dec 24 Lewis vs Rahman II carousel. Next legend: Andre Ward. Fri Dec 25 biography (Canelo per plan) not started this run.",
   "2026-12-23 evening": "Owner (live, Dec 23): Garcia vs Lopez face-off Reel Thu 24, then Garcia bio Fri 25 and Lopez bio Sat 26 (back to back). Lewis carousel moved to Tue Dec 29 7 PM. Canelo biography postponed. Kling prompts for 2 face-off scenes in reels/garcia_lopez/kling_prompts.md (vidIQ Kling costs 200 credits per clip; account had 167). Image generator caps OpenAI at 8 images per run: split big jobs into batches of 8.",
-  "2026-12-24": "Built Dec 24 news (Lomachenko comeback; Paul vs Doumbe result not out at build time). Fri Dec 25 7 PM already holds the Garcia biography Reel; no feature built this run."
+  "2026-12-24": "Built Dec 24 news (Lomachenko comeback; Paul vs Doumbe result not out at build time). Fri Dec 25 7 PM already holds the Garcia biography Reel; no feature built this run.",
+  "2026-12-24 evening": "Owner asked for viral emotional facts + shorter Reels. Rebuilt Garcia (v5, 85s, hook 'Eng qattiq raqibi boshida edi', mental-health comeback + 3-3 Haney) and Lopez (v5, 87s, hook 'U o'lishi mumkin edi', 20 stitches + fought Kambosos with air in chest). Captions open with 'Bilasizmi?' fact. Covers in reels/garcia_lopez/cover_*.jpg (owner uploads via Edit cover). Lesson: hook = most emotional true moment, not birth date; aim 75-85s."
  },
  "features": {
   "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook, Buffer reminder)"

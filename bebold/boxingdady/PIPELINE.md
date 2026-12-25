@@ -27,6 +27,7 @@ Rank 3 ideas with the evidence; build #1 unless the owner picked another. The bi
 Mix regions (owner, Dec 21): alternate Uzbek/Central Asia with US, Europe, Mexico, Japan/Asia; never two Central Asian biographies in a row.
 
 ## Rules
+- SPORTS ONLY, NO POLITICS (owner, Dec 24): the channel is about champions and the sport. Never mention immigration, parents' or family's home country, "immigrant", which country someone moved from, nationality politics, or anything political, in voice lines, on-screen text, callouts or captions. Keep birthplace to a city at most, and only if needed. Teofimo Lopez: drop "Ota-onasi Gondurasdan kelgan" and "Gonduras nomidan" (Olympics: just "Rio Olimpiadasida ringga chiqdi").
 - Editing (owner, Dec 17): use tools/boxingdady/viralbio4.py with HOOK_STYLE=cards and vary MOVE/TRANS per scene (roll, vertigo, crane, drone, handheld; iris, push, spin, glitch, flash, fade). Don't reuse the same opening every time.
 - Fighter look (owner, Dec 17): match each fighter's real body type in every image prompt (e.g. Jalolov: 2.01 m, lanky, long arms, lean, no belly).
 - Dates in voice (owner, Dec 18): write ordinal day words, e.g. "beshinchi dekabr", never "besh dekabr" (= 5-dekabr).

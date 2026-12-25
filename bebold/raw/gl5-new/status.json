@@ -1,0 +1,85 @@
+{
+ "job": "gl5-new",
+ "results": [
+  {
+   "name": "GN05",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 327,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 327
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1699
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "LN03",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 218,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 218
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1590
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "LN06",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 305,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 305
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1677
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "LN09",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 308,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 308
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1680
+   },
+   "openai_key": "boxing"
+  }
+ ]
+}

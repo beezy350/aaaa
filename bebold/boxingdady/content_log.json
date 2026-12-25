@@ -10,7 +10,8 @@
   "2026-12-21": "Jarrell Miller KO4 (2:13) Tony Yoka, Accra Dec 20; Miller got up from R1 knockdown; Jalolov's conditional callout of Yoka now void - Buffer reminder Mon Dec 21 10 PM",
   "2026-12-22": "Garcia (WBC) vs Lopez (WBA) welterweight unification set Feb 6, MGM Grand Las Vegas; Garcia 'I want to destroy you'; Haney (34-0) def. Paro Dec 19 awaits winner - Buffer reminder Tue Dec 22 10 PM",
   "2026-12-23": "Eubank Jr vs Kell Brook officially announced (Dec 22): March 6, AO Arena Manchester; Brook 40, out since Feb 2022 - Buffer reminder Wed Dec 23 10 PM",
-  "2026-12-24": "Lomachenko comeback confirmed by Arum: Feb, Las Vegas, 130 lb; opponent TBA (Charly Suarez expected) - Buffer reminder Thu Dec 24 10 PM"
+  "2026-12-24": "Lomachenko comeback confirmed by Arum: Feb, Las Vegas, 130 lb; opponent TBA (Charly Suarez expected) - Buffer reminder Thu Dec 24 10 PM",
+  "2026-12-25": "Cedric Doumbe TKO6 (2:59) Jake Paul, Coca-Cola Arena Dubai Dec 24; Paul 12-3, second straight stoppage loss - Buffer reminder Fri Dec 25 10 PM"
  },
  "biographies": {
   "Oleksandr Usyk": "2026-12-09 (Reel)",
@@ -51,7 +52,8 @@
   "2026-12-23 evening": "Owner (live, Dec 23): Garcia vs Lopez face-off Reel Thu 24, then Garcia bio Fri 25 and Lopez bio Sat 26 (back to back). Lewis carousel moved to Tue Dec 29 7 PM. Canelo biography postponed. Kling prompts for 2 face-off scenes in reels/garcia_lopez/kling_prompts.md (vidIQ Kling costs 200 credits per clip; account had 167). Image generator caps OpenAI at 8 images per run: split big jobs into batches of 8.",
   "2026-12-24": "Built Dec 24 news (Lomachenko comeback; Paul vs Doumbe result not out at build time). Fri Dec 25 7 PM already holds the Garcia biography Reel; no feature built this run.",
   "2026-12-24 evening": "Owner asked for viral emotional facts + shorter Reels. Rebuilt Garcia (v5, 85s, hook 'Eng qattiq raqibi boshida edi', mental-health comeback + 3-3 Haney) and Lopez (v5, 87s, hook 'U o'lishi mumkin edi', 20 stitches + fought Kambosos with air in chest). Captions open with 'Bilasizmi?' fact. Covers in reels/garcia_lopez/cover_*.jpg (owner uploads via Edit cover). Lesson: hook = most emotional true moment, not birth date; aim 75-85s.",
-  "2026-12-24 night": "Owner: no politics/immigration lines. Lopez v6 = v5 with scene 2 and 4 re-voiced (no 'Ota-onasi Gondurasdan kelgan', no 'Gonduraslik muhojirlar'); 83s; replaces the video in the Sat Dec 26 7 PM Buffer reminder. Caption already had no Honduras line."
+  "2026-12-24 night": "Owner: no politics/immigration lines. Lopez v6 = v5 with scene 2 and 4 re-voiced (no 'Ota-onasi Gondurasdan kelgan', no 'Gonduraslik muhojirlar'); 83s; replaces the video in the Sat Dec 26 7 PM Buffer reminder. Caption already had no Honduras line.",
+  "2026-12-25": "Built Dec 25 news (Doumbe KO Paul). Sat Dec 26 7 PM already holds the Lopez biography Reel; no feature built this run."
  },
  "features": {
   "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook, Buffer reminder)"

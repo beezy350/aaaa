@@ -1,0 +1,84 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.png",
+   "title": "Zhuge Liang wrote his son a letter under 100 characters. 6 lines from it.",
+   "accent": [
+    "under 100 characters."
+   ],
+   "sub": "China's most famous strategist, around 234 AD. Number 5 stings.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 66
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I · Stillness",
+   "title": "Grow through stillness. Build character by living simply.",
+   "accent": [
+    "living simply."
+   ],
+   "sub": "The opening line on how a wise person shapes himself.",
+   "size": 72
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II · Want less",
+   "title": "Without wanting little, your purpose never comes clear.",
+   "accent": [
+    "comes clear."
+   ],
+   "sub": "Wanting everything blurs what you're actually aiming at.",
+   "size": 72
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III · Peace of mind",
+   "title": "Only inner peace takes you far.",
+   "accent": [
+    "takes you far."
+   ],
+   "sub": "A restless head burns its energy before the road ends.",
+   "size": 72
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV · Quiet study",
+   "title": "Study needs quiet. Talent needs study.",
+   "accent": [
+    "Talent needs study."
+   ],
+   "sub": "Gifts left untrained stay small.",
+   "size": 76
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V · Galloping years",
+   "title": "Years gallop off with the hours. Resolve fades with the days.",
+   "accent": [
+    "fades with the days."
+   ],
+   "sub": "He warned of ending up old in a poor hut, sorry when it's too late.",
+   "size": 68
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI · Two enemies",
+   "title": "Laziness can't lift your spirit. Rashness can't steady your nature.",
+   "accent": [
+    "steady your nature."
+   ],
+   "sub": "Drifting and rushing ruin you from opposite sides.",
+   "size": 68
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which one would you send to your own kid?",
+   "accent": [
+    "your own kid?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.png",
+   "title": "6 lessons from Dogen, the monk who sailed to China at 23 to find a real teacher.",
+   "accent": [
+    "a real teacher."
+   ],
+   "sub": "Founder of Soto Zen in Japan, 1200 to 1253.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 64
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I · The old cook",
+   "title": "Others are not me. If not now, when?",
+   "accent": [
+    "If not now, when?"
+   ],
+   "sub": "An elderly cook drying mushrooms in the noon heat told the young visitor this.",
+   "size": 76
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II · The moving shore",
+   "title": "From a boat, the shore seems to move. Watch closely: it's the boat.",
+   "accent": [
+    "it's the boat."
+   ],
+   "sub": "Check your own position before blaming the world.",
+   "size": 68
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III · Firewood and ash",
+   "title": "Firewood turns to ash and never becomes firewood again.",
+   "accent": [
+    "firewood again."
+   ],
+   "sub": "Every stage of life is complete in itself.",
+   "size": 70
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV · Forgetting yourself",
+   "title": "To study the self is to forget the self.",
+   "accent": [
+    "forget the self."
+   ],
+   "sub": "Look inward long enough and the ego loosens its grip.",
+   "size": 76
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V · Moon in a dewdrop",
+   "title": "The whole moon fits in a single drop of dew.",
+   "accent": [
+    "a single drop of dew."
+   ],
+   "sub": "Even a small moment can hold something vast.",
+   "size": 72
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI · Endless water",
+   "title": "However far a fish swims, the water has no end.",
+   "accent": [
+    "has no end."
+   ],
+   "sub": "Mastery always has more room to grow.",
+   "size": 72
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which one changes how you see today?",
+   "accent": [
+    "see today?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

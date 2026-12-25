@@ -1,0 +1,94 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.png",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "RULES FOR ANYONE",
+    "IN CHARGE:"
+   ],
+   "sizes": [
+    130,
+    96,
+    96
+   ],
+   "sub": "From The Prince. Number 1 still starts arguments."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Fear outlasts love",
+   "body": [
+    "It is much safer",
+    "to be feared than loved,",
+    "if you cannot be both."
+   ],
+   "kicker": "Love snaps when it's convenient. Dread of punishment holds.",
+   "src": "— The Prince, ch. 17"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Keep the public friendly",
+   "body": [
+    "A ruler must have",
+    "the people on his side,",
+    "or he has no remedy in adversity."
+   ],
+   "kicker": "Nobles can desert you. A hostile crowd can't be outlasted.",
+   "src": "— The Prince, ch. 9"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Delegate the blame",
+   "body": [
+    "Let others carry out",
+    "what makes you unpopular.",
+    "Hand out the favours yourself."
+   ],
+   "kicker": "France let its parliament punish the great, so the king stayed clean.",
+   "src": "— The Prince, ch. 19"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Lost freedom haunts",
+   "body": [
+    "In republics,",
+    "the memory of ancient liberty",
+    "gives them no rest."
+   ],
+   "kicker": "Crush a city's rights and it waits years to win them back.",
+   "src": "— The Prince, ch. 5"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Power is not glory",
+   "body": [
+    "Killing citizens",
+    "and betraying friends",
+    "can gain empire, but not glory."
+   ],
+   "kicker": "Agathocles ruled Syracuse yet earned no place among great men.",
+   "src": "— The Prince, ch. 8"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Do your share",
+   "body": [
+    "God will not do everything,",
+    "so as not to take away",
+    "our free will."
+   ],
+   "kicker": "Waiting for a miracle gives away the part that belongs to you.",
+   "src": "— The Prince, ch. 26"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which one does your boss need to read?",
+   "body": [
+    "Comment the number.",
+    "Send this to someone",
+    "running a team this week."
+   ]
+  }
+ ]
+}

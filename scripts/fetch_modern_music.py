@@ -3,10 +3,11 @@
 import json, os, re, subprocess, urllib.parse, urllib.request
 UA = {"User-Agent": "BeBoldPipeline/1.0 (https://github.com/beezy350/aaaa)"}
 # SET picks the search list and folder. "ambient" is the original Nov 18 library; "energy" is hard/fast music for fight Reels; "story" is emotional piano/strings for biographies.
-SET = os.environ.get("MUSIC_SET", "story")
+SET = os.environ.get("MUSIC_SET", "pianodrums")
 SETS = {
  "story": ("bebold/music/modern/story", ["Ross Bugden", "Scott Buckley", "Scott Buckley piano", "WinnieTheMoog", "Alexander Nakarada", "Sascha Ende", "Keys of Moon", "Alex-Productions", "Infraction cinematic", "Infraction piano", "Oleg Mazur piano", "cinematic piano", "sad piano", "emotional", "inspiring", "inspirational", "uplifting", "MacLeod Heartbreaking", "MacLeod Despair and Triumph", "MacLeod Touching Moments", "MacLeod Bittersweet", "MacLeod At Rest", "MacLeod Reawakening", "MacLeod Anguish", "MacLeod Almost in F", "MacLeod Sad Trio", "MacLeod Dreams Become Real", "MacLeod Prelude and Action", "MacLeod Immersed", "MacLeod Long Note", "MacLeod Crusade", "MacLeod Memoriam", "MacLeod piano", "Rafael Krux", "MusicLFiles piano", "Frank Schroeter piano"], 5, 90),
  "ambient": ("bebold/music/modern", ["ambient music", "cinematic music", "ambient electronic", "dark ambient", "piano ambient", "lofi", "atmospheric music", "film score", "chill electronic", "drone ambient", "soundtrack instrumental", "meditation music"], 999, 24),
+ "pianodrums": ("bebold/music/modern/pianodrums", ["dramatic piano drums", "cinematic piano percussion", "piano hip hop instrumental", "hip hop piano beat", "piano trap beat", "piano beat instrumental", "emotional piano beat", "dark piano beat", "epic piano drums", "piano rock instrumental", "Kevin MacLeod Lightless Dawn", "Kevin MacLeod Night Vigil", "Kevin MacLeod Hitman", "Kevin MacLeod Rising", "Alexander Nakarada piano", "Keys of Moon", "Scott Buckley cinematic percussion", "piano breakbeat", "lofi hip hop piano", "orchestral piano drums"], 4, 40),
  "energy": ("bebold/music/modern/energy", ["trap beat instrumental", "hip hop beat", "hip hop instrumental", "phonk", "epic trailer music", "epic orchestral battle", "action music", "rock instrumental", "hard rock guitar", "dubstep", "drum and bass", "taiko drums", "percussion epic", "Kevin MacLeod action", "Kevin MacLeod rock", "filmmusic epic cc-by", "sport workout music", "aggressive electronic", "No Copyright Music trap", "industrial metal"], 5, 60),
 }
 OUT, QUERIES, PER_QUERY, MAX = SETS[SET]; os.makedirs(OUT + "/previews", exist_ok=True)

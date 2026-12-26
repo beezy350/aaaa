@@ -1,0 +1,84 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.png",
+   "title": "Sima Qian accepted a brutal punishment rather than abandon his book. 6 lessons from it.",
+   "accent": [
+    "abandon his book."
+   ],
+   "sub": "Records of the Grand Historian, China, around 94 BC.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 62
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I \u00b7 Mount Tai",
+   "title": "Everyone dies once. It can weigh more than Mount Tai, or less than a goose feather.",
+   "accent": [
+    "a goose feather."
+   ],
+   "sub": "From his letter to Ren An, explaining why he chose to live on.",
+   "size": 62
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II \u00b7 Silent trees",
+   "title": "Peach and plum trees never speak, yet a path forms beneath them.",
+   "accent": [
+    "a path forms beneath them."
+   ],
+   "sub": "Said of Li Guang, a commander clumsy with words yet loved by his men.",
+   "size": 68
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III \u00b7 The awl",
+   "title": "Talent is like an awl in a sack. Its tip soon pokes through.",
+   "accent": [
+    "pokes through."
+   ],
+   "sub": "Mao Sui answered: then put me in it today. He won Chu's alliance.",
+   "size": 70
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV \u00b7 The insult",
+   "title": "Han Xin crawled between a bully's legs, and later led the armies that founded an empire.",
+   "accent": [
+    "founded an empire."
+   ],
+   "sub": "Fighting that day would have ended his future, so he swallowed it.",
+   "size": 56
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V \u00b7 Sink the boats",
+   "title": "Xiang Yu sank his boats and smashed the cooking pots. Retreat was gone.",
+   "accent": [
+    "Retreat was gone."
+   ],
+   "sub": "His troops carried three days of food and beat a far bigger army at Julu.",
+   "size": 66
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI \u00b7 The hound",
+   "title": "When the cunning hares are dead, the hunting dog gets cooked.",
+   "accent": [
+    "gets cooked."
+   ],
+   "sub": "Fan Li sent this warning and left. His friend stayed, and the king turned on him.",
+   "size": 68
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which one is your story right now?",
+   "accent": [
+    "right now?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

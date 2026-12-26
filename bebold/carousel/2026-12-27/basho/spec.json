@@ -1,0 +1,84 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.png",
+   "title": "Basho gave away his home and walked 2,400 kilometres. 6 lessons from Japan's greatest poet.",
+   "accent": [
+    "walked 2,400 kilometres."
+   ],
+   "sub": "Matsuo Basho, haiku master, 1644 to 1694.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 62
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I \u00b7 Living on the move",
+   "title": "Every day is travel, and travel itself is home.",
+   "accent": [
+    "itself is home."
+   ],
+   "sub": "The opening of Narrow Road to the Deep North, 1689.",
+   "size": 74
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II \u00b7 The masters",
+   "title": "Don't follow in the footsteps of the old masters. Seek what they sought.",
+   "accent": [
+    "Seek what they sought."
+   ],
+   "sub": "His parting words to a student, borrowed from the monk Kukai.",
+   "size": 66
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III \u00b7 The pine",
+   "title": "Learn about the pine from the pine, and about bamboo from bamboo.",
+   "accent": [
+    "from bamboo."
+   ],
+   "sub": "Recorded by his pupil Doho: drop your ideas and look at the real thing.",
+   "size": 66
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV \u00b7 The old pond",
+   "title": "An old pond. A frog leaps in, and then the sound of water.",
+   "accent": [
+    "the sound of water."
+   ],
+   "sub": "His most famous poem: one splash makes the silence louder.",
+   "size": 68
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V \u00b7 Summer grass",
+   "title": "Summer grasses: all that is left of warriors' dreams.",
+   "accent": [
+    "warriors' dreams."
+   ],
+   "sub": "Written at Hiraizumi, where a great clan was wiped out 500 years earlier.",
+   "size": 70
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI \u00b7 The last poem",
+   "title": "Ill on the road, my dreams go wandering over withered fields.",
+   "accent": [
+    "withered fields."
+   ],
+   "sub": "Composed days before he died in 1694, still dreaming of the next trip.",
+   "size": 68
+  },
+  {
+   "img": "UX.jpg",
+   "title": "Which one would you pack for life?",
+   "accent": [
+    "pack for life?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

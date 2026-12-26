@@ -1,0 +1,94 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.png",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "LINES THAT EXPLAIN",
+    "OFFICE POLITICS:"
+   ],
+   "sizes": [
+    130,
+    92,
+    96
+   ],
+   "sub": "From The Prince. Number 4 feels unfair, and it's true."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "No half measures",
+   "body": [
+    "Treat people well",
+    "or crush them.",
+    "Light injuries get avenged."
+   ],
+   "kicker": "A rival you only bruise heals, remembers, and returns.",
+   "src": "\u2014 The Prince, ch. 3"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Copy a hero",
+   "body": [
+    "Read histories.",
+    "Choose one great figure",
+    "and imitate him."
+   ],
+   "kicker": "Alexander modelled himself on Achilles. Caesar on Alexander.",
+   "src": "\u2014 The Prince, ch. 14"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Marks never run out",
+   "body": [
+    "Whoever seeks to deceive",
+    "will always find someone",
+    "willing to be deceived."
+   ],
+   "kicker": "People are that simple, and that ruled by present needs.",
+   "src": "\u2014 The Prince, ch. 18"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Kindness earns enemies",
+   "body": [
+    "Hatred is acquired",
+    "as much by good works",
+    "as by bad ones."
+   ],
+   "kicker": "Help one side and another feels robbed.",
+   "src": "\u2014 The Prince, ch. 19"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Watch the early doubters",
+   "body": [
+    "New rulers found more loyalty",
+    "in men they once distrusted",
+    "than in those trusted at once."
+   ],
+   "kicker": "Pandolfo Petrucci governed Siena through his former suspects.",
+   "src": "\u2014 The Prince, ch. 20"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Three kinds of minds",
+   "body": [
+    "The first works it out alone.",
+    "The second follows another's lead.",
+    "The third is useless."
+   ],
+   "kicker": "Hire the first. Value the second. Avoid the third.",
+   "src": "\u2014 The Prince, ch. 22"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which one have you seen at work?",
+   "body": [
+    "Comment the number.",
+    "Share it with a colleague",
+    "who can read a room."
+   ]
+  }
+ ]
+}

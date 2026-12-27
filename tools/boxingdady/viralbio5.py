@@ -135,10 +135,23 @@ vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * 
 vig = cv2.GaussianBlur(vig, (0, 0), 160)[..., None] * 0.45 + 0.55
 rng = np.random.default_rng(7)
 LOOK = os.environ.get('LOOK', 'dark'); SOUND = os.environ.get('SOUND', 'scene')  # scene (default, owner Dec 19: voice + copyright-free ElevenLabs scene effects, no music) | voice | fx
-if LOOK in ('bright', 'film'):
+if LOOK in ('bright', 'film', 'vivid'):
     vig = np.zeros((H, W), np.float32); cv2.ellipse(vig, (W // 2, H // 2), (int(W * .85), int(H * .7)), 0, 0, 360, 1, -1)
     vig = cv2.GaussianBlur(vig, (0, 0), 200)[..., None] * 0.18 + 0.82
+LIGHTS = set(E('LIGHTS', []))
 def grade(fr):
+    if LOOK == 'vivid':                                         # v5 (owner Dec 27: brighter, modern live colour light)
+        a = fr.astype(np.float32) / 255
+        a = a ** 0.78                                           # lift shadows and mids
+        lum = a.mean(2, keepdims=True)
+        a = lum + (a - lum) * 1.2                               # richer colour
+        a = np.clip((a - .5) * 1.08 + .5, 0, 1)
+        lum = a.mean(2, keepdims=True)
+        a = a + (0.5 - lum) * np.array([-.03, .015, .055]) + (lum - .5) * np.array([.07, .035, -.03])   # teal shadows, warm highlights
+        small = cv2.resize(np.clip(a - 0.62, 0, 1), (W // 4, H // 4)); glow = cv2.resize(cv2.GaussianBlur(small, (0, 0), 9), (W, H))
+        a = a + glow * np.array([1.0, 0.82, 0.6]) * 0.9        # soft bloom around lights
+        a = a * vig + rng.normal(0, 0.01, (H // 2, W // 2, 1)).repeat(2, 0).repeat(2, 1)
+        return np.clip(a, 0, 1)
     if LOOK in ('cold', 'film', 'mono'):                       # Dec 24: extra free looks so Reels don't all look the same
         a = fr.astype(np.float32) / 255; lum = a.mean(2, keepdims=True)
         if LOOK == 'cold':                                      # steel blue shadows, punchy contrast, cool highlights
@@ -386,6 +399,12 @@ for fi in range(int(D * FPS)):
     if mu is not None and mu < 0.12 and HOOK_STYLE == 'montage': g = np.clip(g + 0.45 * (1 - mu / 0.12), 0, 1)
     if any(h <= tt < h + 0.12 for h in HITS): g = np.clip(g + 0.4 * (1 - min(tt - h for h in HITS if h <= tt) / 0.12), 0, 1)
     if k in LEAK and tt - a < 1.2: g = leak(g, (tt - a) / 1.2)
+    if k in LIGHTS:                                             # slow coloured stage beams from the top corners
+        ph = tt * 0.35
+        xs_ = (np.arange(W) / W)[None, :]; ys_ = (np.arange(H) / H)[:, None]
+        b1 = np.exp(-((xs_ - (0.15 + 0.25 * np.sin(ph)) - ys_ * 0.45) ** 2) / 0.012) * np.clip(1.1 - ys_ * 1.3, 0, 1)
+        b2 = np.exp(-((xs_ - (0.85 - 0.25 * np.sin(ph + 1.3)) + ys_ * 0.45) ** 2) / 0.012) * np.clip(1.1 - ys_ * 1.3, 0, 1)
+        g = np.clip(g + b1[..., None] * np.array([0.55, 0.12, 0.45]) * 0.22 + b2[..., None] * np.array([0.1, 0.45, 0.6]) * 0.22, 0, 1)
     if k > 0 and TRANS.get(k) == 'burn' and tt - a < 0.55:
         u = (tt - a) / 0.55; yy_ = (np.arange(H) / H)[:, None, None]; xx_ = (np.arange(W) / W)[None, :, None]
         blob = np.exp(-(((xx_ - (1.1 - 1.3 * u)) ** 2) / 0.05 + ((yy_ - 0.35) ** 2) / 0.25)) * (1 - u) * 1.4

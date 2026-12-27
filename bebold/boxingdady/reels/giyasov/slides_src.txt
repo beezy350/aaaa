@@ -1,0 +1,16 @@
+s01 <- giyasov-a/S01
+s02 <- giyasov-a/S02
+s03 <- giyasov-a/S03
+s04 <- giyasov-c/S04
+s05 <- giyasov-c/S05
+s06 <- giyasov-d/S06 (cropped top 1040 px, 9:16 centre, hides podium step heights)
+s07 <- giyasov-b/S09
+s08 <- giyasov-b/S10
+s09 <- giyasov-c/S11
+s10 <- giyasov-b/S12
+s11 <- giyasov-c/S13
+s12 <- giyasov-b/S14
+s13 <- giyasov-b/S15
+s14 <- giyasov-a/S07
+s15 <- giyasov-b/S16
+Voice: janob-voice- eleven_out/2026-12-27_giyasov_janob_uz, trimmed (see final_lines_uz.txt); s15 = assets/obuna_cta_boxing_daddy.wav

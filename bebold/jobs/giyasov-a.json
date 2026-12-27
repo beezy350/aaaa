@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "S01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: an Uzbek man in his early thirties from Bukhara, Central Asian features, light olive skin, short dark-brown hair in a neat short fade, welterweight build, 1.77 m, lean and muscular with defined shoulders and abs, no belly, plain black trunks with a thin white stripe, plain black gloves. Seen from directly behind, the boxer walks alone down a long dark concrete arena tunnel toward the bright white ring lights at the far end, haze in the air, his gloved hands by his sides, head slightly raised toward the light. Light source: the arena lights ahead, rim-lighting his shoulders. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: an Uzbek man in his early thirties from Bukhara, Central Asian features, light olive skin, short dark-brown hair in a neat short fade, welterweight build, 1.77 m, lean and muscular with defined shoulders and abs, no belly, plain black trunks with a thin white stripe, plain black gloves. Seen from behind, the boxer stands on an old flat clay rooftop at sunrise looking over the old city of Bukhara, tall ancient brick minaret and turquoise domes in the soft distance, a towel over his shoulders. Light source: the low golden sunrise. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S03",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. A thin boy about ten years old in a worn t-shirt and old sneakers stands alone in the open doorway of a small old boxing gym, seen from behind, backlit by bright afternoon sun from the street; inside, a middle-aged coach in a tracksuit stands by the ring pointing back toward the door. Faded green walls, old heavy bags. Light source: afternoon sun through the doorway. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S04",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The same thin boy about ten, seen from behind, stands in the middle of an old empty boxing gym raising two small boxing gloves into a fighting stance toward a big cracked wall mirror; in the mirror his reflection is soft and out of focus with the face in shadow. Light source: a single tall window, dusty sunbeams. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S05",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. A father in his forties with short dark hair and a plain grey sweater kneels and laces small red boxing gloves onto a boy's hands in a simple home courtyard, seen from behind the father's shoulder, both faces turned down and away in shadow, the boy's small hands in focus. Light source: warm evening sun. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: an Uzbek man in his early thirties from Bukhara, Central Asian features, light olive skin, short dark-brown hair in a neat short fade, welterweight build, 1.77 m, lean and muscular with defined shoulders and abs, no belly, plain black trunks with a thin white stripe, plain black gloves. Olympic medal ceremony in a big arena: seen from behind and slightly to the side, the boxer stands on the second step of a plain podium wearing a team tracksuit jacket, a plain silver medal hanging on his chest on a ribbon, head bowed. Blurred crowd and camera flashes. Light source: bright arena spotlights from above. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: an Uzbek man in his early thirties from Bukhara, Central Asian features, light olive skin, short dark-brown hair in a neat short fade, welterweight build, 1.77 m, lean and muscular with defined shoulders and abs, no belly, plain black trunks with a thin white stripe, plain black gloves. Amateur world championship final: inside a bright ring the referee in a white shirt raises the boxer's right arm in victory; the boxer wears a blue amateur vest and blue gloves, seen from behind, the beaten opponent in red walking away in soft focus. Light source: the bright ring lights, confetti of light in the haze. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S08",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: an Uzbek man in his early thirties from Bukhara, Central Asian features, light olive skin, short dark-brown hair in a neat short fade, welterweight build, 1.77 m, lean and muscular with defined shoulders and abs, no belly, plain black trunks with a thin white stripe, plain black gloves. Professional fight in a packed bright arena, seen from behind the boxer's back, he lands a hard straight right hand on an opponent in white trunks whose head snaps back, sweat spray frozen in the ring lights. Light source: strong overhead ring lights. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  }
+ ]
+}

@@ -15,6 +15,11 @@ All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingTy
   - Tue / Thu / Sat: legend fight breakdown carousel (6-8 slides)
   - Sun: next unused post from the approved 30-day batch (caps2.json + 30days/DayNN.jpg, day 13 onward)
 - 10:00 PM — daily boxing news card (single image, newscard.py)
+  - NEWS LAYOUTS (owner approved Dec 27 2026): set "layout" in news.json by story type (keys documented at the top of tools/newscard.py):
+    - "scoreboard": fight RESULTS (two names, VS, G'OLIB/MAG'LUB, records; judges' cards in "scores" for a decision, or "result" like "NOKAUT · 4-RAUND · 2:13" for a stoppage; "draw": true for a draw).
+    - "breaking": shock news (upsets, knockouts of big names, records, sudden retirements): red SHOSHILINCH tape + one huge number in "big" (e.g. "12-3", "3 / 3", "2:59") + one headline line.
+    - "classic" (default, no key): announcements, fight dates, callouts, everything else.
+    - Never the same layout three nights in a row: if the last two news cards used one layout, pick the next best fit. Log the layout in content_log news entry.
 - Batch days 6, 7, 9, 10, 11, 12 hold the 7 PM slot Dec 14, 15, 17, 18, 19, 20. Batch day 8 moved to Sun Dec 27 7 PM (that Sunday's batch post).
 - Owner moved the Madrimov biography Reel to Wed Dec 16 7 PM (start building it in the Dec 14 run). Regular features start Mon Dec 21 (next biography: Jalolov).
 

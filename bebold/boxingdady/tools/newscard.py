@@ -26,6 +26,10 @@ layout "scoreboard" (fight RESULTS; owner approved Dec 27 2026):
   result_label default "HAKAMLAR HISOBI" (with scores) / "QANDAY TUGADI" (with result)
   facts        up to 2 short lines (2nd one is yellow)
   draw         true for a draw: both tags read "DURRANG"
+  winner_cut / loser_cut   optional cutout PNGs from tools/cutout.py (free Commons photos ONLY);
+               with one or both, the fighters stand in their halves; give photo_credit too
+layout "breaking" also takes cut (one cutout PNG behind the big number) + photo_credit
+photo_credit  REQUIRED with any cutout: text of the .credit.txt first line (printed small on the card)
 layout "breaking" (shock news: upsets, KOs, records; owner approved Dec 27 2026):
   tape         default "SHOSHILINCH"
   big          one huge number/short stat, e.g. "3 / 3", "12-3", "2:59"
@@ -75,6 +79,36 @@ def load_bg(s, dark=1.0, blur=0):
     return im.convert("RGBA")
 
 
+def place_cut(im, path, box, fade=0.35):
+    """Paste a transparent cutout bottom-centred in box=(x0,y0,x1,y1), fading out at the bottom."""
+    c = Image.open(path).convert("RGBA")
+    x0, y0, x1, y1 = box; bw, bh = x1 - x0, y1 - y0
+    r = min(bw / c.width, bh / c.height)
+    c = c.resize((max(1, int(c.width * r)), max(1, int(c.height * r))), Image.LANCZOS)
+    c = ImageEnhance.Contrast(ImageEnhance.Color(c).enhance(0.9)).enhance(1.05)
+    a = c.split()[3]; m = Image.new("L", c.size, 255); md = ImageDraw.Draw(m)
+    fh = int(c.height * fade)
+    for y in range(fh):
+        md.line((0, c.height - fh + y, c.width, c.height - fh + y), fill=int(255 * (1 - y / fh)))
+    from PIL import ImageChops
+    c.putalpha(ImageChops.multiply(a, m))
+    lay = Image.new("RGBA", im.size, (0, 0, 0, 0)); lay.paste(c, (x0 + (bw - c.width) // 2, y1 - c.height), c)
+    im.alpha_composite(lay)
+
+
+def credit_row(d, s):
+    if s.get("photo_credit"):
+        t = s["photo_credit"]; sz = 20
+        while sz > 13 and d.textlength(t, font=font(MONT, sz, 600)) > W - 120: sz -= 1
+        f = font(MONT, sz, 600)
+        if d.textlength(t, font=f) > W - 120:   # still too long: two lines
+            cut = t.rfind(", ", 0, len(t) // 2 + 20) + 1 or len(t) // 2
+            d.text((60, H - 128), t[:cut].strip(), font=f, fill=(150, 150, 150, 255))
+            d.text((60, H - 106), t[cut:].strip(), font=f, fill=(150, 150, 150, 255))
+        else:
+            d.text((60, H - 106), t, font=f, fill=(150, 150, 150, 255))
+
+
 def ctext(d, y, t, f, fill):
     d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=fill)
 
@@ -92,23 +126,39 @@ def scoreboard(s, out):
     d.rectangle((0, 0, W, 120), fill=YEL)
     d.rectangle((0, 170, W // 2 - 4, 760), fill=(255, 196, 0, 40))
     d.rectangle((W // 2 + 4, 170, W, 760), fill=(255, 255, 255, 18))
-    im.alpha_composite(ov); d = ImageDraw.Draw(im)
+    im.alpha_composite(ov)
+    cuts = s.get("winner_cut") or s.get("loser_cut")
+    if cuts and not s.get("photo_credit"): raise SystemExit("photo_credit is required with a cutout")
+    if s.get("winner_cut"): place_cut(im, s["winner_cut"], (10, 262, W // 2 - 14, 640))
+    if s.get("loser_cut"): place_cut(im, s["loser_cut"], (W // 2 + 14, 262, W - 10, 640))
+    d = ImageDraw.Draw(im)
     hd = s.get("header", "JANG NATIJASI")
     ctext(d, 22, hd, fit(d, hd, ANTON, 70, W - 120), BLK)
     draw = s.get("draw")
     for x, name, rec, win in [(W // 4, s["winner_short"], s.get("winner_record"), True),
                               (3 * W // 4, s["loser_short"], s.get("loser_record"), False)]:
-        f = fit(d, name, ANTON, 120, 380)
-        d.text((x - d.textlength(name, font=f) / 2, 450 - f.size), name, font=f, fill=YEL if (win or draw) else WHT)
-        if rec:
-            f2 = font(MONT, 44, 800); d.text((x - d.textlength(rec, font=f2) / 2, 490), rec, font=f2, fill=GREY)
         tag = "DURRANG" if draw else ("G'OLIB" if win else "MAG'LUB")
         hi = win or draw
         f3 = font(MONT, 36, 900); tw = d.textlength(tag, font=f3)
-        d.rounded_rectangle((x - tw / 2 - 24, 590, x + tw / 2 + 24, 650), 10, fill=YEL if hi else (70, 70, 70, 255))
-        d.text((x - tw / 2, 597), tag, font=f3, fill=BLK if hi else WHT)
-    d.ellipse((W // 2 - 70, 395, W // 2 + 70, 535), fill=RED)
-    ctext(d, 418, "VS", font(ANTON, 76), WHT)
+        if cuts:   # photo layout: tag on top of the half, name + record under the photo
+            ty = 186
+            f = fit(d, name, ANTON, 90, 400)
+            ny = 688 - f.size
+            d.text((x - d.textlength(name, font=f) / 2 + 3, ny + 3), name, font=f, fill=(0, 0, 0, 200))
+            d.text((x - d.textlength(name, font=f) / 2, ny), name, font=f, fill=YEL if hi else WHT)
+            if rec:
+                f2 = font(MONT, 36, 800); d.text((x - d.textlength(rec, font=f2) / 2, 706), rec, font=f2, fill=GREY)
+        else:
+            ty = 590
+            f = fit(d, name, ANTON, 120, 380)
+            d.text((x - d.textlength(name, font=f) / 2, 450 - f.size), name, font=f, fill=YEL if hi else WHT)
+            if rec:
+                f2 = font(MONT, 44, 800); d.text((x - d.textlength(rec, font=f2) / 2, 490), rec, font=f2, fill=GREY)
+        d.rounded_rectangle((x - tw / 2 - 24, ty, x + tw / 2 + 24, ty + 60), 10, fill=YEL if hi else (70, 70, 70, 255))
+        d.text((x - tw / 2, ty + 7), tag, font=f3, fill=BLK if hi else WHT)
+    vy = 330 if cuts else 395
+    d.ellipse((W // 2 - 70, vy, W // 2 + 70, vy + 140), fill=RED)
+    ctext(d, vy + 23, "VS", font(ANTON, 76), WHT)
     sc = s.get("scores") or []
     if sc:
         ctext(d, 800, s.get("result_label", "HAKAMLAR HISOBI"), font(MONT, 34, 800), GREY)
@@ -125,7 +175,7 @@ def scoreboard(s, out):
         ctext(d, 935 - f.size * 0.62, s["result"], f, WHT)
     for i, line in enumerate(s.get("facts", [])[:2]):
         ctext(d, 1060 + i * 60, line, fit(d, line, MONT, 40, W - 120, 700), YEL if i else WHT)
-    footer_row(d, s)
+    credit_row(d, s); footer_row(d, s)
     im.convert("RGB").save(out, quality=92)
 
 
@@ -139,19 +189,26 @@ def breaking(s, out):
     for y in range(H): g.putpixel((0, y), int(240 * min(1, max(0, (y - 380) / 450))))
     shade = Image.new("RGBA", (W, H), BLK); shade.putalpha(g.resize((W, H)))
     im.alpha_composite(shade)
+    if s.get("cut"):
+        if not s.get("photo_credit"): raise SystemExit("photo_credit is required with a cutout")
+        place_cut(im, s["cut"], (140, 300, W - 140, 880), fade=0.45)
     im.paste(tape, (-200, 90), tape)
     d = ImageDraw.Draw(im)
-    bf = fit(d, s["big"], ANTON, 330, W - 140)
-    ctext(d, 720 - bf.size * 1.18, s["big"], bf, YEL)
+    base = 870 if s.get("cut") else 730          # with a photo: face on top, number on the chest
+    bf = fit(d, s["big"], ANTON, 220 if s.get("cut") else 330, W - 140)
+    by = base - 10 - bf.size * 1.18
+    if s.get("cut"):
+        ctext(d, by + 5, s["big"], bf, (0, 0, 0, 230))
+    ctext(d, by, s["big"], bf, YEL)
     hf = fit(d, s["headline"], ANTON, 100, W - 120)
-    ctext(d, 730, s["headline"], hf, WHT)
-    y = 730 + int(hf.size * 1.3) + 10
+    ctext(d, base, s["headline"], hf, WHT)
+    y = base + int(hf.size * 1.3) + 10
     if s.get("sub"):
         sf = fit(d, s["sub"], MONT, 40, W - 120, 600); ctext(d, y, s["sub"], sf, GREY); y += 60
     d.rectangle((W // 2 - 60, y + 20, W // 2 + 60, y + 28), fill=YEL); y += 70
     for line in s.get("facts", [])[:2]:
         ctext(d, y, line, fit(d, line, MONT, 46, W - 120, 800), WHT); y += 70
-    footer_row(d, s)
+    credit_row(d, s); footer_row(d, s)
     im.convert("RGB").save(out, quality=92)
 
 

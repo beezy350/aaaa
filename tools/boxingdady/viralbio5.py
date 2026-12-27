@@ -4,6 +4,7 @@
 #   TRANS 'burn': warm film-burn light sweep into the scene
 #   TYPE='{"slide":"text"}': typewriter text (a quote) typed letter by letter, gold quote marks
 #   FOLLOW='[slide,"line1","line2"]': follow card slides in from the top at that scene for 3 s (owner Dec 27: subscribers)
+#   PILL_DUR=7.8 (default, owner Dec 27): seconds the glove CTA stays on screen
 #   PILL='[4.3,"s13"]': follow pill (bell + @boxing_dady + OBUNA BO'LING) slides in at these seconds / slide starts, 2.8 s each
 #   SERIES='CHEMPION HIKOYASI #14': series tag shown after the hook (replaces the English CHAMPION STORIES title)
 #   CALL items may carry a 5th value: the y position of the callout (default 300)
@@ -29,7 +30,7 @@ TEMPO = float(os.environ.get('TEMPO', '1.0')); GAPS = E('GAPS', [0.3, 0.45, 0.6]
 HOOK_TXT = E('HOOK_TXT', []); CTA = E('CTA', []); SFX = {int(k): v for k, v in E('SFX', {}).items()}
 CALL = E('CALL', []); LEAK = set(E('LEAK', [])); VID = {int(k): v for k, v in E('VIDEO', {}).items()}
 MOVE = {int(k): v for k, v in E('MOVE', {}).items()}; TRANS = {int(k): v for k, v in E('TRANS', {}).items()}
-PHOTO = set(E('PHOTO', [])); TYPE = {int(k): v for k, v in E('TYPE', {}).items()}; FOLLOW = E('FOLLOW', []); PILL = E('PILL', []); COUNT = E('COUNT', []); SERIES = os.environ.get('SERIES', '')
+PHOTO = set(E('PHOTO', [])); TYPE = {int(k): v for k, v in E('TYPE', {}).items()}; FOLLOW = E('FOLLOW', []); PILL = E('PILL', []); PILL_DUR = float(os.environ.get('PILL_DUR', '7.8')); COUNT = E('COUNT', []); SERIES = os.environ.get('SERIES', '')
 IMPACT = set(E('IMPACT', [])); KD = set(E('KD', [])); MONTAGE = E('MONTAGE', []); HOOK_STYLE = os.environ.get('HOOK_STYLE', 'montage')
 MUSIC = os.environ.get('MUSIC', ''); MUSIC_OFF = float(os.environ.get('MUSIC_OFF', '0')); MUSIC_GAIN = float(os.environ.get('MUSIC_GAIN', '0.3'))
 SFXD = os.environ.get('SFXD', ''); SUBS = os.environ.get('SUBS', '')
@@ -379,13 +380,16 @@ def glove_sprite():
     d.text((cx0 + 18 * S, ccy - 42 * S), t1, font=f1, fill=(255, 196, 0, 255)); d.text((cx0 + 18 * S, ccy + 6 * S), t2, font=f2, fill=(255, 255, 255, 255))
     g = g.resize((g.width // S, g.height // S), Image.LANCZOS); GLOVE['g'] = g; return g
 def glove_cta(u):
-    """u = seconds since start: punch in from the right (overshoot), small shake, hold, slide out."""
+    """u = seconds since start: punch in from the right (overshoot), small shake, hold for PILL_DUR (owner Dec 27:
+    default ~8 s on screen, 5 s longer than before), a light re-punch every 2.5 s to keep attention, then slide out."""
     g = glove_sprite(); lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    rest = W - 30 - g.width; y = 210
+    rest = W - 30 - g.width; y = 210; out_at = PILL_DUR - 0.35
     if u < 0.22: e = u / 0.22; x = W + (rest - 40 - W) * (e * e)                       # fast punch, overshoots 40 px
     elif u < 0.4: e = (u - 0.22) / 0.18; x = rest - 40 + 40 * (e * (2 - e))
-    elif u < 2.45: x = rest
-    else: e = min(1, (u - 2.45) / 0.35); x = rest + (W - rest) * e * e
+    elif u < out_at:
+        x = rest; ph = (u - 0.4) % 2.5
+        if u > 2.0 and ph < 0.25: x = rest - 28 * np.sin(np.pi * ph / 0.25)            # small re-punch jab
+    else: e = min(1, (u - out_at) / 0.35); x = rest + (W - rest) * e * e
     if 0.22 <= u < 0.5: y += int(6 * np.sin((u - 0.22) * 60) * (1 - (u - 0.22) / 0.28))  # impact shake
     lay.paste(g, (int(x), y), g); return lay
 # ---------- render ----------
@@ -489,7 +493,7 @@ for fi in range(int(D * FPS)):
             ctext(d, y + 18, FOLLOW[1], ff, (255, 255, 255), 0); ctext(d, y + 112, FOLLOW[2], FB(54), GOLD, 0)
     for pv in PILL:
         pa = (slides[int(pv[1:].split('+')[0])][0] + (float(pv.split('+')[1]) if '+' in pv else 0.6)) if isinstance(pv, str) else float(pv)
-        if pa <= tt < pa + 2.8:
+        if pa <= tt < pa + PILL_DUR:
             im.paste(glove_cta(tt - pa), (0, 0), glove_cta(tt - pa)); d = ImageDraw.Draw(im)
     im = callout(im, tt); im = subtitle(im, tt)
     out = np.asarray(im)

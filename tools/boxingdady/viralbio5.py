@@ -224,6 +224,7 @@ def callout(im, tt):
             if m: txt = str(int(round(int(m.group(1)) * u))) + m.group(2)
         sc = 1 + 0.25 * max(0, 1 - (tt - a) / 0.18)
         f = FA(int(150 * sc)); fs = FB(46)
+        while ImageDraw.Draw(im).textlength(txt, font=f) > W - 80: f = FA(f.size - 6)   # v5: long callouts never clip
         shadow(im, lambda d: (ctext(d, cy, txt, f, 210), small and ctext(d, cy + int(175 * sc), small.upper(), fs, 210)))
         d = ImageDraw.Draw(im); ctext(d, cy, txt, f, GOLD, 6)
         if small: ctext(d, cy + int(175 * sc), small.upper(), fs, (255, 255, 255), 3)

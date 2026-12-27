@@ -17,4 +17,4 @@ s16 <- giyasov-b/S16
 Voice: janob-voice- eleven_out/2026-12-27_giyasov_janob_uz, trimmed (see final_lines_uz.txt); s15 = assets/obuna_cta_boxing_daddy.wav
 Voice fixes (red team Dec 27): s7_1, s8_1, s11_1, s13_2 <- eleven_out/2026-12-27_giyasov_fix_janob_uz s2, s1, s3, s4
 
-v3: Tashkent line s11_1 <- eleven_out/2026-12-27_giyasov_tashkent_janob_uz s1
+v3: Tashkent line s11_1 <- eleven_out/2026-12-27_giyasov_tashkent_janob_uz s1v4: s6_1 <- eleven_out/2026-12-27_giyasov_riohamburg_janob_uz s1 (Rio silver + Hamburg 2017 world gold)

@@ -6,6 +6,7 @@
 #   FOLLOW='[slide,"line1","line2"]': follow card slides in from the top at that scene for 3 s (owner Dec 27: subscribers)
 #   PILL='[4.3,"s13"]': follow pill (bell + @boxing_dady + OBUNA BO'LING) slides in at these seconds / slide starts, 2.8 s each
 #   SERIES='CHEMPION HIKOYASI #14': series tag shown after the hook (replaces the English CHAMPION STORIES title)
+#   CALL items may carry a 5th value: the y position of the callout (default 300)
 # viralbio4 = viralbio3 + HOOK_STYLE=cards (photo cards fly in from top/left/bottom/right/far, then push into the hero shot,
 #   word-by-word title slam), new moves roll/vertigo/crane/drone, new transitions spin/push/iris.
 # viralbio3 = viralbio2 + per-scene camera moves (MOVE) and per-scene transitions (TRANS), handheld drift on fight shots.
@@ -213,9 +214,9 @@ def subtitle(im, tt):
     return im
 CALLS = []
 for c in CALL:
-    k = c[0]; a = slides[k][0] + (0.35 if k else HOOK + 0.35); CALLS.append((a, a + 2.4, c[1], c[2], len(c) > 3 and c[3]))
+    k = c[0]; a = slides[k][0] + (0.35 if k else HOOK + 0.35); CALLS.append((a, a + 2.4, c[1], c[2], len(c) > 3 and c[3], c[4] if len(c) > 4 else 300))
 def callout(im, tt):
-    for a, b, big, small, cnt in CALLS:
+    for a, b, big, small, cnt, cy in CALLS:
         if not (a <= tt < b): continue
         u = min(1, (tt - a) / 0.6); txt = big
         if cnt:
@@ -223,9 +224,9 @@ def callout(im, tt):
             if m: txt = str(int(round(int(m.group(1)) * u))) + m.group(2)
         sc = 1 + 0.25 * max(0, 1 - (tt - a) / 0.18)
         f = FA(int(150 * sc)); fs = FB(46)
-        shadow(im, lambda d: (ctext(d, 300, txt, f, 210), small and ctext(d, 300 + int(175 * sc), small.upper(), fs, 210)))
-        d = ImageDraw.Draw(im); ctext(d, 300, txt, f, GOLD, 6)
-        if small: ctext(d, 300 + int(175 * sc), small.upper(), fs, (255, 255, 255), 3)
+        shadow(im, lambda d: (ctext(d, cy, txt, f, 210), small and ctext(d, cy + int(175 * sc), small.upper(), fs, 210)))
+        d = ImageDraw.Draw(im); ctext(d, cy, txt, f, GOLD, 6)
+        if small: ctext(d, cy + int(175 * sc), small.upper(), fs, (255, 255, 255), 3)
     return im
 # ---------- beast-mode fx ----------
 def zoom(fr, s, cx=W / 2, cy=H / 2):
@@ -486,7 +487,7 @@ for fi in range(int(D * FPS)):
             while d.textlength(FOLLOW[1], font=ff) > W - 160: ff = FA(ff.size - 4)
             ctext(d, y + 18, FOLLOW[1], ff, (255, 255, 255), 0); ctext(d, y + 112, FOLLOW[2], FB(54), GOLD, 0)
     for pv in PILL:
-        pa = slides[int(pv[1:])][0] + 0.6 if isinstance(pv, str) else float(pv)
+        pa = (slides[int(pv[1:].split('+')[0])][0] + (float(pv.split('+')[1]) if '+' in pv else 0.6)) if isinstance(pv, str) else float(pv)
         if pa <= tt < pa + 2.8:
             im.paste(glove_cta(tt - pa), (0, 0), glove_cta(tt - pa)); d = ImageDraw.Draw(im)
     im = callout(im, tt); im = subtitle(im, tt)

@@ -14,3 +14,4 @@ s13 <- giyasov-b/S15
 s14 <- giyasov-a/S07
 s15 <- giyasov-b/S16
 Voice: janob-voice- eleven_out/2026-12-27_giyasov_janob_uz, trimmed (see final_lines_uz.txt); s15 = assets/obuna_cta_boxing_daddy.wav
+Voice fixes (red team Dec 27): s7_1, s8_1, s11_1, s13_2 <- eleven_out/2026-12-27_giyasov_fix_janob_uz s2, s1, s3, s4

@@ -8,10 +8,13 @@ s07 <- giyasov-b/S09
 s08 <- giyasov-b/S10
 s09 <- giyasov-c/S11
 s10 <- giyasov-b/S12
-s11 <- giyasov-c/S13
-s12 <- giyasov-b/S14
-s13 <- giyasov-b/S15
-s14 <- giyasov-a/S07
-s15 <- giyasov-b/S16
+s11 <- giyasov-a/S08 (Tashkent TKO4, Nov 2025)
+s12 <- giyasov-c/S13
+s13 <- giyasov-b/S14
+s14 <- giyasov-b/S15
+s15 <- giyasov-a/S07
+s16 <- giyasov-b/S16
 Voice: janob-voice- eleven_out/2026-12-27_giyasov_janob_uz, trimmed (see final_lines_uz.txt); s15 = assets/obuna_cta_boxing_daddy.wav
 Voice fixes (red team Dec 27): s7_1, s8_1, s11_1, s13_2 <- eleven_out/2026-12-27_giyasov_fix_janob_uz s2, s1, s3, s4
+
+v3: Tashkent line s11_1 <- eleven_out/2026-12-27_giyasov_tashkent_janob_uz s1

@@ -3,7 +3,7 @@
 import json, os, re, subprocess, urllib.parse, urllib.request
 UA = {"User-Agent": "BeBoldPipeline/1.0 (https://github.com/beezy350/aaaa)"}
 # SET picks the search list and folder. "ambient" is the original Nov 18 library; "energy" is hard/fast music for fight Reels; "story" is emotional piano/strings for biographies.
-SET = os.environ.get("MUSIC_SET", "modernbeat")
+SET = os.environ.get("MUSIC_SET", "ccmixter")
 SETS = {
  "story": ("bebold/music/modern/story", ["Ross Bugden", "Scott Buckley", "Scott Buckley piano", "WinnieTheMoog", "Alexander Nakarada", "Sascha Ende", "Keys of Moon", "Alex-Productions", "Infraction cinematic", "Infraction piano", "Oleg Mazur piano", "cinematic piano", "sad piano", "emotional", "inspiring", "inspirational", "uplifting", "MacLeod Heartbreaking", "MacLeod Despair and Triumph", "MacLeod Touching Moments", "MacLeod Bittersweet", "MacLeod At Rest", "MacLeod Reawakening", "MacLeod Anguish", "MacLeod Almost in F", "MacLeod Sad Trio", "MacLeod Dreams Become Real", "MacLeod Prelude and Action", "MacLeod Immersed", "MacLeod Long Note", "MacLeod Crusade", "MacLeod Memoriam", "MacLeod piano", "Rafael Krux", "MusicLFiles piano", "Frank Schroeter piano"], 5, 90),
  "ambient": ("bebold/music/modern", ["ambient music", "cinematic music", "ambient electronic", "dark ambient", "piano ambient", "lofi", "atmospheric music", "film score", "chill electronic", "drone ambient", "soundtrack instrumental", "meditation music"], 999, 24),
@@ -13,6 +13,45 @@ SETS = {
  "modernbeat": ("bebold/music/modern/modernbeat", ["violin trap", "violin hip hop", "violin beat", "epic violin", "piano trap", "sad trap beat", "emotional hip hop beat", "piano hip hop", "cinematic hip hop", "drill beat", "phonk", "Alexi Action", "Alexi Action phonk", "Alexi Action trap", "Alexi Action hip hop", "lofi hip hop", "boom bap instrumental", "orchestral trap", "dark trap beat", "motivational beat", "workout music", "Mesostic", "cinematic trailer hybrid", "sport rock instrumental"], 4, 60),
  "energy": ("bebold/music/modern/energy", ["trap beat instrumental", "hip hop beat", "hip hop instrumental", "phonk", "epic trailer music", "epic orchestral battle", "action music", "rock instrumental", "hard rock guitar", "dubstep", "drum and bass", "taiko drums", "percussion epic", "Kevin MacLeod action", "Kevin MacLeod rock", "filmmusic epic cc-by", "sport workout music", "aggressive electronic", "No Copyright Music trap", "industrial metal"], 5, 60),
 }
+if SET == "ccmixter":   # owner Dec 27: modern, non-classical, human-made, commercial use allowed (CC BY only)
+    OUT = "bebold/music/modern/ccmixter"; os.makedirs(OUT + "/previews", exist_ok=True)
+    TAGS = ["violin+instrumental", "violin+hip_hop", "strings+hip_hop", "piano+hip_hop", "piano+trip_hop", "cinematic+instrumental",
+            "epic+instrumental", "trap", "hip_hop+instrumental+dark", "drums+cinematic", "orchestral+beat", "dubstep+instrumental", "piano+beat"]
+    seen, picks = set(), []
+    for tg in TAGS:
+        url = "https://ccmixter.org/api/query?f=json&sort=rank&limit=40&tags=" + tg
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: res = json.load(r)
+        except Exception as e:
+            print("query fail", tg, e); continue
+        n = 0
+        for u in res:
+            lu = (u.get("license_url") or "").lower(); name = u.get("upload_name", ""); tags = u.get("upload_tags", "")
+            if "/by/" not in lu or name in seen: continue                       # CC BY only: no -nc, -nd, sampling
+            if re.search(r"vocal|singing|lyrics|acapella|spoken|rap\b", tags, re.I) and not re.search(r"instrumental", tags, re.I): continue
+            if re.search(r"\bai\b|suno|udio|generated", tags + " " + name, re.I): continue
+            f = next((x for x in u.get("files", []) if (x.get("download_url") or "").lower().endswith(".mp3")), None)
+            if not f: continue
+            seen.add(name); n += 1
+            picks.append({"title": name, "artist": u.get("user_real_name") or u.get("user_name"), "license": u.get("license_name"), "license_url": lu,
+                          "page": u.get("file_page_url"), "url": f["download_url"], "tags": tags[:200], "query": tg})
+            if n >= 4: break
+    print(len(picks), "candidates")
+    done = []
+    for p in picks[:45]:
+        slug = re.sub(r"[^a-z0-9]+", "_", (p["artist"] + " " + p["title"]).lower())[:44].strip("_")
+        try:
+            src = f"/tmp/{slug}.mp3"
+            with urllib.request.urlopen(urllib.request.Request(p["url"], headers=UA), timeout=300) as r, open(src, "wb") as fo: fo.write(r.read())
+            d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout or 0)
+            if not (60 <= d <= 600): print("skip len", slug, d); continue
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "2", "-ar", "44100", "-b:a", "160k", f"{OUT}/{slug}.mp3"], check=True)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(min(30, d / 4)), "-t", "25", "-i", src, "-af", "afade=t=in:d=1.5,afade=t=out:st=23:d=2", "-b:a", "128k", f"{OUT}/previews/{slug}.mp3"], check=True)
+            p["slug"] = slug; p["dur"] = d; done.append(p); print("OK", slug, p["license"], int(d), p["query"])
+        except Exception as e:
+            print("FAIL", slug, e)
+    json.dump(done, open(f"{OUT}/licenses.json", "w"), indent=1)
+    raise SystemExit(0)
 OUT, QUERIES, PER_QUERY, MAX = SETS[SET]; os.makedirs(OUT + "/previews", exist_ok=True)
 BAD_CAT = re.compile(r"deletion|copyright violation|copyvio|no permission|no source|unknown source|possibly unfree|speedy|license review needed|unreviewed|dubious", re.I)
 STRINGS = re.compile(r"violin|viola|cello|string|fiddle|quartet|trio|orchestra", re.I)

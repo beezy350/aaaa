@@ -3,14 +3,17 @@
 import json, os, re, subprocess, urllib.parse, urllib.request
 UA = {"User-Agent": "BeBoldPipeline/1.0 (https://github.com/beezy350/aaaa)"}
 # SET picks the search list and folder. "ambient" is the original Nov 18 library; "energy" is hard/fast music for fight Reels; "story" is emotional piano/strings for biographies.
-SET = os.environ.get("MUSIC_SET", "pianodrums")
+SET = os.environ.get("MUSIC_SET", "pianoviolin")
 SETS = {
  "story": ("bebold/music/modern/story", ["Ross Bugden", "Scott Buckley", "Scott Buckley piano", "WinnieTheMoog", "Alexander Nakarada", "Sascha Ende", "Keys of Moon", "Alex-Productions", "Infraction cinematic", "Infraction piano", "Oleg Mazur piano", "cinematic piano", "sad piano", "emotional", "inspiring", "inspirational", "uplifting", "MacLeod Heartbreaking", "MacLeod Despair and Triumph", "MacLeod Touching Moments", "MacLeod Bittersweet", "MacLeod At Rest", "MacLeod Reawakening", "MacLeod Anguish", "MacLeod Almost in F", "MacLeod Sad Trio", "MacLeod Dreams Become Real", "MacLeod Prelude and Action", "MacLeod Immersed", "MacLeod Long Note", "MacLeod Crusade", "MacLeod Memoriam", "MacLeod piano", "Rafael Krux", "MusicLFiles piano", "Frank Schroeter piano"], 5, 90),
  "ambient": ("bebold/music/modern", ["ambient music", "cinematic music", "ambient electronic", "dark ambient", "piano ambient", "lofi", "atmospheric music", "film score", "chill electronic", "drone ambient", "soundtrack instrumental", "meditation music"], 999, 24),
  "pianodrums": ("bebold/music/modern/pianodrums", ["dramatic piano drums", "cinematic piano percussion", "piano hip hop instrumental", "hip hop piano beat", "piano trap beat", "piano beat instrumental", "emotional piano beat", "dark piano beat", "epic piano drums", "piano rock instrumental", "Kevin MacLeod Lightless Dawn", "Kevin MacLeod Night Vigil", "Kevin MacLeod Hitman", "Kevin MacLeod Rising", "Alexander Nakarada piano", "Keys of Moon", "Scott Buckley cinematic percussion", "piano breakbeat", "lofi hip hop piano", "orchestral piano drums"], 4, 40),
+ "pianoviolin": ("bebold/music/modern/pianoviolin", ["piano violin", "violin and piano", "violin piano emotional", "sad violin piano", "piano and strings", "piano strings cinematic", "cello piano", "piano trio", "emotional strings", "string quartet cinematic", "violin solo cinematic", "Kevin MacLeod violin", "Kevin MacLeod Sad Trio", "Kevin MacLeod strings", "Kevin MacLeod piano strings", "Scott Buckley strings", "Scott Buckley piano strings", "Alexander Nakarada violin", "Keys of Moon violin", "Rafael Krux strings", "Komiku violin", "filmmusic violin", "orchestral piano emotional", "violin cinematic cc-by"], 4, 45),
  "energy": ("bebold/music/modern/energy", ["trap beat instrumental", "hip hop beat", "hip hop instrumental", "phonk", "epic trailer music", "epic orchestral battle", "action music", "rock instrumental", "hard rock guitar", "dubstep", "drum and bass", "taiko drums", "percussion epic", "Kevin MacLeod action", "Kevin MacLeod rock", "filmmusic epic cc-by", "sport workout music", "aggressive electronic", "No Copyright Music trap", "industrial metal"], 5, 60),
 }
 OUT, QUERIES, PER_QUERY, MAX = SETS[SET]; os.makedirs(OUT + "/previews", exist_ok=True)
+BAD_CAT = re.compile(r"deletion|copyright violation|copyvio|no permission|no source|unknown source|possibly unfree|speedy|license review needed|unreviewed|dubious", re.I)
+STRINGS = re.compile(r"violin|viola|cello|string|fiddle|quartet|trio|orchestra", re.I)
 OK = re.compile(r"^(CC0|Public domain|CC BY [0-9.]+)$", re.I)
 OLD = re.compile(r"beethoven|chopin|mozart|bach|satie|debussy|schubert|liszt|vivaldi|brahms|tchaikovsky|handel|haydn|wagner|anthem|speech|interview|bird|recording of|suno|udio|\bAI\b|christmas", re.I)
 def api(**p):
@@ -22,7 +25,7 @@ for q in QUERIES:
     n = 0
     try:
         res = api(action="query", generator="search", gsrsearch=q + " filetype:audio", gsrnamespace=6, gsrlimit=40,
-                  prop="imageinfo", iiprop="url|extmetadata|mediatype|size")
+                  prop="imageinfo|categories", iiprop="url|extmetadata|mediatype|size", cllimit="max")
     except Exception as e:
         print("search fail", q, e); continue
     for pg in sorted((res.get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 999)):
@@ -33,7 +36,11 @@ for q in QUERIES:
         g = lambda k: re.sub("<[^>]+>", "", (md.get(k) or {}).get("value", "")).strip()
         lic = g("LicenseShortName"); dur = float(ii.get("duration") or 0)
         if not OK.match(lic) or not (50 <= dur <= 900): continue
-        picks.append({"title": t, "url": ii["url"], "license": lic, "artist": g("Artist")[:120], "dur": dur, "query": q}); n += 1
+        cats = " ".join(c["title"] for c in pg.get("categories", []))
+        if BAD_CAT.search(cats): print("skip (problem tag)", t); continue   # owner Dec 27: never a flagged file
+        desc = g("ImageDescription")[:300]
+        if SET == "pianoviolin" and not STRINGS.search(t + " " + desc + " " + cats): continue
+        picks.append({"title": t, "url": ii["url"], "license": lic, "artist": g("Artist")[:120], "dur": dur, "query": q, "desc": desc, "cats": cats[:300]}); n += 1
 print(len(picks), "candidates")
 done = []
 for p in picks[:MAX]:

@@ -3,12 +3,13 @@
 import json, os, re, subprocess, urllib.parse, urllib.request
 UA = {"User-Agent": "BeBoldPipeline/1.0 (https://github.com/beezy350/aaaa)"}
 # SET picks the search list and folder. "ambient" is the original Nov 18 library; "energy" is hard/fast music for fight Reels; "story" is emotional piano/strings for biographies.
-SET = os.environ.get("MUSIC_SET", "pianoviolin")
+SET = os.environ.get("MUSIC_SET", "pdviolin")
 SETS = {
  "story": ("bebold/music/modern/story", ["Ross Bugden", "Scott Buckley", "Scott Buckley piano", "WinnieTheMoog", "Alexander Nakarada", "Sascha Ende", "Keys of Moon", "Alex-Productions", "Infraction cinematic", "Infraction piano", "Oleg Mazur piano", "cinematic piano", "sad piano", "emotional", "inspiring", "inspirational", "uplifting", "MacLeod Heartbreaking", "MacLeod Despair and Triumph", "MacLeod Touching Moments", "MacLeod Bittersweet", "MacLeod At Rest", "MacLeod Reawakening", "MacLeod Anguish", "MacLeod Almost in F", "MacLeod Sad Trio", "MacLeod Dreams Become Real", "MacLeod Prelude and Action", "MacLeod Immersed", "MacLeod Long Note", "MacLeod Crusade", "MacLeod Memoriam", "MacLeod piano", "Rafael Krux", "MusicLFiles piano", "Frank Schroeter piano"], 5, 90),
  "ambient": ("bebold/music/modern", ["ambient music", "cinematic music", "ambient electronic", "dark ambient", "piano ambient", "lofi", "atmospheric music", "film score", "chill electronic", "drone ambient", "soundtrack instrumental", "meditation music"], 999, 24),
  "pianodrums": ("bebold/music/modern/pianodrums", ["dramatic piano drums", "cinematic piano percussion", "piano hip hop instrumental", "hip hop piano beat", "piano trap beat", "piano beat instrumental", "emotional piano beat", "dark piano beat", "epic piano drums", "piano rock instrumental", "Kevin MacLeod Lightless Dawn", "Kevin MacLeod Night Vigil", "Kevin MacLeod Hitman", "Kevin MacLeod Rising", "Alexander Nakarada piano", "Keys of Moon", "Scott Buckley cinematic percussion", "piano breakbeat", "lofi hip hop piano", "orchestral piano drums"], 4, 40),
  "pianoviolin": ("bebold/music/modern/pianoviolin", ["piano violin", "violin and piano", "violin piano emotional", "sad violin piano", "piano and strings", "piano strings cinematic", "cello piano", "piano trio", "emotional strings", "string quartet cinematic", "violin solo cinematic", "Kevin MacLeod violin", "Kevin MacLeod Sad Trio", "Kevin MacLeod strings", "Kevin MacLeod piano strings", "Scott Buckley strings", "Scott Buckley piano strings", "Alexander Nakarada violin", "Keys of Moon violin", "Rafael Krux strings", "Komiku violin", "filmmusic violin", "orchestral piano emotional", "violin cinematic cc-by"], 4, 45),
+ "pdviolin": ("bebold/music/modern/pdviolin", ["Csardas Monti violin", "Monti Czardas violin piano", "Meditation Thais violin", "Massenet Meditation violin piano", "Salut d'Amour violin", "Elgar Salut d'Amour", "Hungarian Dance 5 violin", "Brahms Hungarian Dance violin piano", "Franck violin sonata", "Beethoven Spring Sonata violin", "Introduction and Rondo Capriccioso", "Ave Maria violin piano", "Air on the G String violin piano", "Schubert Serenade violin", "Musopen violin", "violin sonata", "violin and piano public domain", "Kreutzer sonata", "Grieg violin sonata", "Tchaikovsky Melodie violin"], 3, 40),
  "energy": ("bebold/music/modern/energy", ["trap beat instrumental", "hip hop beat", "hip hop instrumental", "phonk", "epic trailer music", "epic orchestral battle", "action music", "rock instrumental", "hard rock guitar", "dubstep", "drum and bass", "taiko drums", "percussion epic", "Kevin MacLeod action", "Kevin MacLeod rock", "filmmusic epic cc-by", "sport workout music", "aggressive electronic", "No Copyright Music trap", "industrial metal"], 5, 60),
 }
 OUT, QUERIES, PER_QUERY, MAX = SETS[SET]; os.makedirs(OUT + "/previews", exist_ok=True)
@@ -31,7 +32,7 @@ for q in QUERIES:
     for pg in sorted((res.get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 999)):
         if n >= PER_QUERY: break
         t = pg["title"]
-        if t in seen or OLD.search(t): continue
+        if t in seen or (OLD.search(t) and SET != "pdviolin") or re.search(r"suno|udio|\bAI\b|speech|interview", t, re.I): continue
         seen.add(t); ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
         g = lambda k: re.sub("<[^>]+>", "", (md.get(k) or {}).get("value", "")).strip()
         lic = g("LicenseShortName"); dur = float(ii.get("duration") or 0)
@@ -40,6 +41,7 @@ for q in QUERIES:
         if BAD_CAT.search(cats): print("skip (problem tag)", t); continue   # owner Dec 27: never a flagged file
         desc = g("ImageDescription")[:300]
         if SET == "pianoviolin" and not STRINGS.search(t + " " + desc + " " + cats): continue
+        if SET == "pdviolin" and (not re.search(r"violin|violon|geige", t + " " + desc + " " + cats, re.I) or not re.match(r"^(CC0|Public domain|PD)", lic, re.I)): continue
         picks.append({"title": t, "url": ii["url"], "license": lic, "artist": g("Artist")[:120], "dur": dur, "query": q, "desc": desc, "cats": cats[:300]}); n += 1
 print(len(picks), "candidates")
 done = []

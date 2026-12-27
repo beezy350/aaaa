@@ -3,6 +3,12 @@
 Instagram @boxing_dady only (Buffer channel 6b19ee0c5ead0a865d77e8de, org 6ae0b218d80ec8b0dcbab2ef).
 All times America/Chicago. Every post goes to Buffer as a REMINDER (schedulingType "notification"), never automatic.
 
+## ASK FIRST before any Reel (owner, Dec 26 2026)
+- Never build a Reel without the owner's answer. A scheduled run prepares the topic + script, then sends a push notification asking which image style to use, and stops. Build only after he answers.
+- Two image styles to offer:
+  1. Default: cinematic photoreal stills (current viralbio format).
+  2. Graphic novel: append to every image prompt "gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light". Add a burned-in chapter title per era scene, e.g. "2004 · SIMFEROPOL · 17 YOSH". Fight scenes are drawn from a description only, never redrawn from press photos.
+
 ## Slots
 - 7:00 PM — feature
   - Mon / Wed / Fri: champion biography REEL in the Usyk/Bivol "viralbio" format (owner, Dec 13: no biography carousels)

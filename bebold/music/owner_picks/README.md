@@ -9,3 +9,14 @@ Files are in bebold/music/modern/... (Wikimedia Commons copies). Licence checked
 
 Notes: both artists register their music to stop false claims; a claim usually means the credit is missing. Keep the credit in the caption.
 Source files: story/touching_moments_three_deeper_isrc_usuan.mp3, story/scott_buckley_the_distant_sun_monomyth_1.mp3, pianodrums/lightless_dawn_isrc_usuan1100655.mp3
+
+## Violin picks (Dec 27, 2026): public-domain / CC0 recordings of public-domain music (no credit legally needed; a courtesy credit is still good)
+Files: bebold/music/modern/pdviolin/ (Wikimedia Commons; Franck and Faure sonatas were skipped because Commons flags them)
+| mood | piece | instruments | licence (Commons) | courtesy credit |
+|---|---|---|---|---|
+| motivational | Monti - Csardas, US Air Force Band (usafb_czardas) | violin lead + band | Public domain (US government work) | Musiqa: Monti "Csardas", US Air Force Band (public domain) |
+| sad | Beethoven - Violin Sonata No.5 "Spring", 2nd mov. Adagio (violin_sonata_no_5_op_24_beethoven_2) | violin + piano | Public domain | Musiqa: Beethoven, "Spring" sonatasi (public domain) |
+| documentary | Beethoven - Violin Sonata No.1, I. Allegro con brio, Menuhin & Baller (beethoven_violin_sonata_no_1_in_d_major) | violin + piano | Public domain (Concert Films Corp.) | Musiqa: Beethoven, Skripka sonatasi No.1 (public domain) |
+| sad | Bach - Violin Sonata No.1, I. Adagio (j_s_bach_violin_sonata_no_1_in_g_minor_b) | solo violin | CC0 | Musiqa: J.S. Bax, Skripka sonatasi No.1 (CC0) |
+| documentary | Mozart - Violin Concerto No.1 K.207, II. Adagio, European Archive (violin_concerto_no_1_in_b_flat_major_k_2) | violin + orchestra | Public domain | Musiqa: Motsart, Skripka konserti No.1 (public domain) |
+Owner said Dec 27: do not use the earlier 3 picks (Touching Moments, The Distant Sun, Lightless Dawn).

@@ -1,0 +1,84 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "SC.png",
+   "title": "Ancient Chinese advisers changed a ruler's mind with one short story. Here are 6.",
+   "accent": [
+    "one short story."
+   ],
+   "sub": "From Strategies of the Warring States, edited by Liu Xiang.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 62
+  },
+  {
+   "img": "S1.jpg",
+   "label": "I \u00b7 Three voices",
+   "title": "One person says a tiger is loose in the market. Then three people say it, and you believe.",
+   "accent": [
+    "you believe."
+   ],
+   "sub": "Pang Cong warned Wei's ruler about slander, then lost his favour anyway.",
+   "size": 58
+  },
+  {
+   "img": "S2.jpg",
+   "label": "II \u00b7 The bowstring",
+   "title": "Geng Ying brought down a wild goose with an empty bowstring.",
+   "accent": [
+    "an empty bowstring."
+   ],
+   "sub": "The bird was already wounded. The sound alone made it panic and fall.",
+   "size": 68
+  },
+  {
+   "img": "S3.jpg",
+   "label": "III \u00b7 The sheep pen",
+   "title": "Mending the pen after losing sheep is not too late.",
+   "accent": [
+    "not too late."
+   ],
+   "sub": "Zhuang Xin said it once Qin had taken Chu's capital. This time he was heard.",
+   "size": 70
+  },
+  {
+   "img": "S4.jpg",
+   "label": "IV \u00b7 Heading north",
+   "title": "Fine horses, money and a skilled driver only take you farther the wrong way.",
+   "accent": [
+    "farther the wrong way."
+   ],
+   "sub": "Ji Liang met a traveller driving north to reach Chu, which lay south.",
+   "size": 60
+  },
+  {
+   "img": "S5.jpg",
+   "label": "V \u00b7 The bones",
+   "title": "A palace servant paid 500 gold for a dead horse's bones. Soon three living ones arrived.",
+   "accent": [
+    "three living ones arrived."
+   ],
+   "sub": "Guo Wei to Yan's king: honour the first talent you hire, and better ones follow.",
+   "size": 58
+  },
+  {
+   "img": "S6.jpg",
+   "label": "VI \u00b7 Far plans",
+   "title": "Parents who truly love a child plan for the child's distant future.",
+   "accent": [
+    "distant future."
+   ],
+   "sub": "Chu Long persuaded Queen Dowager Zhao to let her son serve as a hostage and earn his place.",
+   "size": 64
+  },
+  {
+   "img": "SX.jpg",
+   "title": "Which one would work on you?",
+   "accent": [
+    "on you?"
+   ],
+   "sub": "Comment the number."
+  }
+ ]
+}

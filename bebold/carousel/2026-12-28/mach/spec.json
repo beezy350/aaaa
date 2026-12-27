@@ -1,0 +1,94 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "MC.png",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "LESSONS FOR PLAYING",
+    "THE LONG GAME:"
+   ],
+   "sizes": [
+    130,
+    88,
+    96
+   ],
+   "sub": "Number 2 sounds crazy. It worked."
+  },
+  {
+   "img": "M1.jpg",
+   "title": "Suspect the easy win",
+   "body": [
+    "When an enemy makes",
+    "a great mistake, believe",
+    "a trick lies beneath it."
+   ],
+   "kicker": "An open gate can be bait. Look twice before walking in.",
+   "src": "\u2014 Discourses, III.48"
+  },
+  {
+   "img": "M2.jpg",
+   "title": "Play the fool",
+   "body": [
+    "It is very wise",
+    "to pretend madness",
+    "at the right moment."
+   ],
+   "kicker": "Brutus acted dull under the Tarquins, then drove the kings out of Rome.",
+   "src": "\u2014 Discourses, III.2"
+  },
+  {
+   "img": "M3.jpg",
+   "title": "Nobody is all villain",
+   "body": [
+    "Men rarely know how",
+    "to be wholly good",
+    "or wholly bad."
+   ],
+   "kicker": "Baglioni had Pope Julius II at his mercy in Perugia, and lost his nerve.",
+   "src": "\u2014 Discourses, I.27"
+  },
+  {
+   "img": "M4.jpg",
+   "title": "Buy time",
+   "body": [
+    "Once a threat has grown,",
+    "delay is safer",
+    "than striking at it."
+   ],
+   "kicker": "Hit a full-grown problem and it usually gets worse.",
+   "src": "\u2014 Discourses, I.33"
+  },
+  {
+   "img": "M5.jpg",
+   "title": "Two roads, same result",
+   "body": [
+    "Hannibal ruled by cruelty,",
+    "Scipio by kindness.",
+    "Both got what they wanted."
+   ],
+   "kicker": "The deciding factor was the man's ability, not his style.",
+   "src": "\u2014 Discourses, III.21"
+  },
+  {
+   "img": "M6.jpg",
+   "title": "Belief needs backing",
+   "body": [
+    "All armed prophets",
+    "have conquered, and",
+    "the unarmed were destroyed."
+   ],
+   "kicker": "Savonarola had believers, but no force. Florence turned on him.",
+   "src": "\u2014 The Prince, ch. 6"
+  },
+  {
+   "img": "MX.jpg",
+   "title": "Which one is your next move?",
+   "body": [
+    "Comment the number.",
+    "Send it to a friend",
+    "who plans years ahead."
+   ]
+  }
+ ]
+}

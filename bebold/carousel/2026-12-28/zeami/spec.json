@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "UC.png",
+   "title": "Zeami's Noh teachings were kept secret for 500 years. 6 lessons from them.",
+   "accent": [
+    "secret for 500 years."
+   ],
+   "sub": "Zeami Motokiyo, Noh actor and playwright, around 1363 to 1443.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 62
+  },
+  {
+   "img": "U1.jpg",
+   "label": "I \u00b7 The hidden flower",
+   "title": "What is hidden is the flower. Revealed, it is no flower at all.",
+   "accent": [
+    "no flower at all."
+   ],
+   "sub": "Surprise only works while nobody sees it coming.",
+   "size": 66
+  },
+  {
+   "img": "U2.jpg",
+   "label": "II \u00b7 Early bloom",
+   "title": "The charm of your twenties is borrowed from youth. Never mistake it for mastery.",
+   "accent": [
+    "mastery."
+   ],
+   "sub": "Zeami warned young actors that early praise fades.",
+   "size": 60
+  },
+  {
+   "img": "U3.jpg",
+   "label": "III \u00b7 Seeing from outside",
+   "title": "Watch yourself as if from a seat in the audience.",
+   "accent": [
+    "in the audience."
+   ],
+   "sub": "Riken no ken: his term for seeing your own back.",
+   "size": 70
+  },
+  {
+   "img": "U4.jpg",
+   "label": "IV \u00b7 Seventy percent",
+   "title": "Move your heart all the way, but your body only seven tenths.",
+   "accent": [
+    "seven tenths."
+   ],
+   "sub": "Holding a little back makes feeling read stronger on stage.",
+   "size": 64
+  },
+  {
+   "img": "U5.jpg",
+   "label": "V \u00b7 Rising and falling",
+   "title": "Some periods favour you and some don't. In a lean one, save your best for the contest that counts.",
+   "accent": [
+    "the contest that counts."
+   ],
+   "sub": "Otoko-doki and me-doki: his names for the good and bad turns of fortune.",
+   "size": 56
+  },
+  {
+   "img": "U6.jpg",
+   "label": "VI \u00b7 Age seven",
+   "title": "Start a child at seven. Let them play what comes naturally, and go easy on scolding.",
+   "accent": [
+    "go easy on scolding."
+   ],
+   "sub": "Correct a beginner too hard and the love of it dies.",
+   "size": 58
+  },
+  {
+   "img": "UXc.jpg",
+   "title": "Which one fits your craft?",
+   "accent": [
+    "your craft?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

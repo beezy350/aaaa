@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "S06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on 35mm Kodak Portra 400 film, warm faded film colours like an old family photograph, soft halation around lights, gentle film grain, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: an Uzbek man in his early thirties from Bukhara, Central Asian features, light olive skin, short dark-brown hair in a neat short fade, welterweight build, 1.77 m, lean and muscular with defined shoulders and abs, no belly, Medal ceremony in a big arena, only ONE athlete in frame: the boxer stands alone on the second step of a plain podium wearing a full white team tracksuit (jacket and long white track pants) and white sneakers, NO boxing gloves, his bare hands hanging at his sides, seen from directly behind; only the blue medal ribbon is visible around the back of his neck, the medal itself hangs on the FRONT of his chest and cannot be seen from behind. Head slightly bowed. Blurred crowd and camera flashes. Light source: bright arena spotlights from above. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  }
+ ]
+}

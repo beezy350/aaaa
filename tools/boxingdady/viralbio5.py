@@ -8,6 +8,7 @@
 #   PILL='[4.3,"s13"]': follow pill (bell + @boxing_dady + OBUNA BO'LING) slides in at these seconds / slide starts, 2.8 s each
 #   SERIES='CHEMPION HIKOYASI #14': series tag shown after the hook (replaces the English CHAMPION STORIES title)
 #   CALL items may carry a 5th value: the y position of the callout (default 300)
+#   MUSICSEG='[["hitman.mp3",0,7],["cool_hard_facts.mp3",7,-1]]' MUSIC_ON=1: several music tracks by section (owner defaults Dec 27)
 # viralbio4 = viralbio3 + HOOK_STYLE=cards (photo cards fly in from top/left/bottom/right/far, then push into the hero shot,
 #   word-by-word title slam), new moves roll/vertigo/crane/drone, new transitions spin/push/iris.
 # viralbio3 = viralbio2 + per-scene camera moves (MOVE) and per-scene transitions (TRANS), handheld drift on fight shots.
@@ -529,6 +530,17 @@ if MONTAGE and SOUND != 'scene':
 if CTA and SOUND != 'scene': add('impact_boom', D - 3.2, 0.7)
 if SOUND == 'voice': ev = []  # voiceover only
 if os.environ.get('MUSIC_ON') != '1': MUSIC = ''  # owner adds music in Instagram; no music in the file unless MUSIC_ON=1
+MUSICSEG = E('MUSICSEG', [])   # v5 (owner Dec 27): '[["track.mp3", from_slide, to_slide_or_-1, start_offset_s], ...]' -> one bed, 1.5 s crossfades
+if MUSICSEG and os.environ.get('MUSIC_ON') == '1':
+    parts, fls = [], []
+    for i, sg in enumerate(MUSICSEG):
+        path, a0, b0 = sg[0], int(sg[1]), int(sg[2]); off = float(sg[3]) if len(sg) > 3 else 0.0
+        st = 0.0 if a0 == 0 else max(0.0, slides[a0][0] - 0.75); en = D if b0 < 0 else slides[b0][0] + 0.75
+        ln = max(1.0, en - st); parts += ['-ss', str(off), '-t', f'{ln:.2f}', '-i', path]
+        fls.append(f'[{i}]aresample={SR},aformat=channel_layouts=mono,afade=t=in:d={0.6 if a0 == 0 else 1.5},afade=t=out:st={max(0, ln - 1.5):.2f}:d=1.5,adelay={int(st*1000)}|{int(st*1000)},apad=whole_dur={D:.2f}[g{i}]')
+    fls.append(''.join(f'[g{i}]' for i in range(len(MUSICSEG))) + f'amix=inputs={len(MUSICSEG)}:duration=longest:normalize=0[out]')
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *parts, '-filter_complex', ';'.join(fls), '-map', '[out]', '-t', f'{D:.2f}', f'{tmp}/musicbed.wav'], check=True)
+    MUSIC, MUSIC_OFF = f'{tmp}/musicbed.wav', 0.0
 # voice + effects bus (ducked under the voice) + optional music (ducked harder)
 inputs = ['-i', f'{tmp}/voice.wav']; fl = ['[0]highpass=f=70,acompressor=threshold=0.1:ratio=2.5:attack=8:release=120:makeup=1.5[v0]']
 nk = int(bool(ev)) + int(bool(MUSIC)); fl[0] += f';[v0]asplit={nk + 1}[v]' + ''.join(f'[key{j}]' for j in range(nk)) if nk else ''

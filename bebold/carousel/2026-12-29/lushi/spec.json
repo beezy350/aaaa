@@ -1,0 +1,86 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2026-12-29-bb/SC.png",
+   "title": "Lü Buwei offered 1,000 gold to anyone who could change one word of his book. 6 stories from it.",
+   "accent": [
+    "one word"
+   ],
+   "sub": "The Lüshi Chunqiu, compiled in the state of Qin around 239 BC.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb-fixed/S1.jpg",
+   "label": "I · The stolen bell",
+   "title": "He smashed a bell to steal it, then covered his own ears so nobody would hear.",
+   "accent": [
+    "his own ears"
+   ],
+   "sub": "Hiding a problem from yourself never hides it from others.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/S2.jpg",
+   "label": "II · The drained pond",
+   "title": "Drain the pond and you catch every fish. Next year, there are none.",
+   "accent": [
+    "there are none."
+   ],
+   "sub": "Yong Ji's warning to Duke Wen of Jin about winning by tricks.",
+   "size": 64
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/S3.jpg",
+   "label": "III · One slice",
+   "title": "Taste one slice of meat and you know the flavour of the whole pot.",
+   "accent": [
+    "the whole pot."
+   ],
+   "sub": "A small sample shows how everything else is run.",
+   "size": 64
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/S4.jpg",
+   "label": "IV · The swimmer's child",
+   "title": "Someone threw a child into a river because its father was a good swimmer.",
+   "accent": [
+    "a good swimmer."
+   ],
+   "sub": "Talent doesn't come with a family name.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/S5.jpg",
+   "label": "V · Two appointments",
+   "title": "Qi Huangyang named his enemy for one post and his own son for another.",
+   "accent": [
+    "his enemy",
+    "his own son"
+   ],
+   "sub": "Confucius called him truly fair: no grudge, no favouritism.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/S6.jpg",
+   "label": "VI · The lost bow",
+   "title": "He lost his bow and didn't look for it: “A man of Jing lost it, a man of Jing will find it.”",
+   "accent": [
+    "didn't look for it:"
+   ],
+   "sub": "Confucius said drop “of Jing”. Laozi said drop “man” too.",
+   "size": 54
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/SX.jpg",
+   "title": "Which story is about someone you know?",
+   "accent": [
+    "someone you know?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

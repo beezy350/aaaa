@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2026-12-29-bb/UC.png",
+   "title": "The Book of Tea was written in English in 1906 to explain Japan to the West. 6 lessons from it.",
+   "accent": [
+    "in English in 1906"
+   ],
+   "sub": "Okakura Kakuzo, art scholar, 1863 to 1913.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb-fix/U1.jpg",
+   "label": "I · Little things",
+   "title": "Those who cannot feel the littleness of great things in themselves are apt to overlook the greatness of little things in others.",
+   "accent": [
+    "the greatness of little things"
+   ],
+   "sub": "Big egos miss quiet talent.",
+   "size": 52
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/U2.jpg",
+   "label": "II · Flowing around",
+   "title": "The art of life lies in a constant readjustment to our surroundings.",
+   "accent": [
+    "constant readjustment"
+   ],
+   "sub": "Rigid plans crack. People who adapt keep going.",
+   "size": 64
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb-fixed/U3.jpg",
+   "label": "III · Scattered leaves",
+   "title": "His son swept the path spotless. Sen no Rikyu then shook a maple over it.",
+   "accent": [
+    "shook a maple"
+   ],
+   "sub": "He wanted more than clean. He wanted it natural.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/U4.jpg",
+   "label": "IV · A single bloom",
+   "title": "Hideyoshi came to see a famous bed of morning glories. Only one was left, in the alcove.",
+   "accent": [
+    "Only one was left,"
+   ],
+   "sub": "One thing shown well beats a field of many.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb-fixed/U5.jpg",
+   "label": "V · Before a masterpiece",
+   "title": "Approach a great painting as thou wouldst approach a great prince.",
+   "accent": [
+    "a great prince."
+   ],
+   "sub": "Kobori Enshu's advice: be quiet and let it speak first.",
+   "size": 62
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb/U6.jpg",
+   "label": "VI · Your own taste",
+   "title": "The great Rikyu dared to love only those objects which personally appealed to him.",
+   "accent": [
+    "personally appealed to him."
+   ],
+   "sub": "Enshu admitted that he himself pleased the majority.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-29-bb-fixed/UX.jpg",
+   "title": "Which lesson will you keep?",
+   "accent": [
+    "you keep?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

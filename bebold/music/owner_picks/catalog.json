@@ -178,5 +178,50 @@
   "use": "offered Dec 27 (soft piano/ambient/hip-hop for documentary); not saved as default",
   "file_in_repo": "bebold/music/modern/macleodsoft/faceoff_isrc_usuan1100403.mp3",
   "content_id_note": "Artist pre-registers music to block false claims; keep credit in caption."
+ },
+ {
+  "title": "Immersed",
+  "artist": "Kevin MacLeod",
+  "label_publisher": "Incompetech (Kevin MacLeod, self-published)",
+  "isrc": "USUAN1600010",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "licence_checked": "incompetech.com FAQ, Dec 27 2026; Commons file lists CC BY 3.0",
+  "credit_line": "Musiqa: \"Immersed\" Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+  "bpm_estimate": 65,
+  "duration": "4:08",
+  "style": "Usyk-reel style: slow emotional piano/ambient, almost no drums (0.10)",
+  "use": "offered Dec 28 as close match to the owner's Usyk reel music (owner added that music in Instagram; exact track unknown)",
+  "file_in_repo": "bebold/music/modern/story/immersed_isrc_usuan1600010.mp3"
+ },
+ {
+  "title": "Heartbreaking",
+  "artist": "Kevin MacLeod",
+  "label_publisher": "Incompetech (Kevin MacLeod, self-published)",
+  "isrc": "USUAN1100208",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "licence_checked": "incompetech.com FAQ, Dec 27 2026; Commons file lists CC BY 3.0",
+  "credit_line": "Musiqa: \"Heartbreaking\" Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+  "bpm_estimate": 78,
+  "duration": "1:36",
+  "style": "Usyk-reel style: big emotional swells (29 dB)",
+  "use": "offered Dec 28 as close match to the owner's Usyk reel music (owner added that music in Instagram; exact track unknown)",
+  "file_in_repo": "bebold/music/modern/story/heartbreaking_isrc_usuan1100208.mp3"
+ },
+ {
+  "title": "Night on the Docks - Piano",
+  "artist": "Kevin MacLeod",
+  "label_publisher": "Incompetech (Kevin MacLeod, self-published)",
+  "isrc": "USUAN1100135",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "licence_checked": "incompetech.com FAQ, Dec 27 2026; Commons file lists CC BY 3.0",
+  "credit_line": "Musiqa: \"Night on the Docks - Piano\" Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+  "bpm_estimate": 99,
+  "duration": "2:54",
+  "style": "Usyk-reel style: solo piano, nearly no drums (0.07), evolves most",
+  "use": "offered Dec 28 as close match to the owner's Usyk reel music (owner added that music in Instagram; exact track unknown)",
+  "file_in_repo": "bebold/music/modern/story/night_on_the_docks_piano_isrc_usuan11001.mp3"
  }
 ]

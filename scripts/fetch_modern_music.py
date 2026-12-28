@@ -15,13 +15,19 @@ SETS = {
 }
 if SET == "ccmixter":   # owner Dec 27: modern, non-classical, human-made, commercial use allowed (CC BY only)
     OUT = "bebold/music/modern/ccmixter"; os.makedirs(OUT + "/previews", exist_ok=True)
-    TAGS = ["violin+instrumental", "violin+hip_hop", "strings+hip_hop", "piano+hip_hop", "piano+trip_hop", "cinematic+instrumental",
-            "epic+instrumental", "trap", "hip_hop+instrumental+dark", "drums+cinematic", "orchestral+beat", "dubstep+instrumental", "piano+beat"]
+    TAGS = ["piano+trip_hop", "piano+downtempo", "piano+hip_hop", "piano+chill", "piano+ambient+beat", "trip_hop+instrumental", "downtempo+instrumental",
+            "rnb+instrumental", "soul+instrumental", "jazz+hip_hop", "lofi+piano", "piano+cinematic", "ambient+hip_hop", "chillhop", "neo_soul"]   # owner Dec 27: piano, dramatic, ambient, soft beats
     seen, picks = set(), []
     for tg in TAGS:
         url = "https://ccmixter.org/api/query?f=json&sort=rank&limit=40&tags=" + tg
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: res = json.load(r)
+            res = None
+            for attempt in range(4):
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: res = json.load(r); break
+                except Exception as e:
+                    print("retry", tg, attempt, e); import time; time.sleep(15 * (attempt + 1))
+            if res is None: raise RuntimeError("ccmixter down")
         except Exception as e:
             print("query fail", tg, e); continue
         n = 0

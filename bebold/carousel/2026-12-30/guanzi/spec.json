@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2026-12-30-bb/SC.png",
+   "title": "He shot a prince with an arrow. That prince later made him prime minister.",
+   "accent": [
+    "made him prime minister."
+   ],
+   "sub": "6 lessons from Guan Zhong, chancellor of Qi, 7th century BC.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 62
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/S1.jpg",
+   "label": "I · Four ropes",
+   "title": "Propriety, righteousness, integrity and shame are the four ropes that hold up a state.",
+   "accent": [
+    "the four ropes"
+   ],
+   "sub": "If they go slack, the Guanzi warns, the state is destroyed.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/S2.jpg",
+   "label": "II · Full granaries",
+   "title": "When the granaries are full, they know good manners. Fed and clothed, they know honour and shame.",
+   "accent": [
+    "honour and shame."
+   ],
+   "sub": "Morals are easier on a full stomach.",
+   "size": 54
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/S3.jpg",
+   "label": "III · Plant people",
+   "title": "One-year plan: plant grain. Ten-year plan: plant trees. Lifetime plan: cultivate people.",
+   "accent": [
+    "cultivate people."
+   ],
+   "sub": "The slowest harvest is someone you train.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/S4.jpg",
+   "label": "IV · The sea",
+   "title": "The sea refuses no water, so it becomes vast. Mountains refuse no stone, so they grow tall.",
+   "accent": [
+    "refuses no water,"
+   ],
+   "sub": "Greatness gets built from what others turn away.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/S5.jpg",
+   "label": "V · With the current",
+   "title": "Government thrives when it follows what the public wants, and fails when it goes against it.",
+   "accent": [
+    "what the public wants,"
+   ],
+   "sub": "Rules that fight human nature rarely last.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/S6.jpg",
+   "label": "VI · One true friend",
+   "title": "“My parents gave me life. The one who truly knows me is Bao Shuya.”",
+   "accent": [
+    "truly knows me"
+   ],
+   "sub": "The friend who recommended him after the arrow.",
+   "size": 62
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/SX.jpg",
+   "title": "Which lesson would you build on?",
+   "accent": [
+    "build on?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

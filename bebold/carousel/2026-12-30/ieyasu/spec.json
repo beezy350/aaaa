@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2026-12-30-bb/UC.png",
+   "title": "6 lines from Tokugawa Ieyasu, the man who waited until 60 to rule Japan.",
+   "accent": [
+    "waited until 60"
+   ],
+   "sub": "From the Tōshōgū Goikun, the advice attributed to him. He ended over a century of civil war.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/U1.jpg",
+   "label": "I · The long road",
+   "title": "Life is like walking a long road with a heavy load. Do not hurry.",
+   "accent": [
+    "Do not hurry."
+   ],
+   "sub": "Most loads get dropped by people rushing.",
+   "size": 64
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/U2.jpg",
+   "label": "II · Expect less",
+   "title": "Think of inconvenience as normal, and you will feel no lack.",
+   "accent": [
+    "inconvenience as normal,"
+   ],
+   "sub": "Comfort raises the bar. Hardship resets it.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb-fixed/U3.jpg",
+   "label": "III · Lean years",
+   "title": "When desire rises in your heart, recall the days you were struggling.",
+   "accent": [
+    "recall the days"
+   ],
+   "sub": "Old hunger keeps new appetite honest.",
+   "size": 62
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/U4.jpg",
+   "label": "IV · Learn to lose",
+   "title": "If you know only how to win and never how to lose, harm will come to you.",
+   "accent": [
+    "never how to lose,"
+   ],
+   "sub": "Unbeaten people take the worst falls.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/U5.jpg",
+   "label": "V · The mirror",
+   "title": "Blame yourself, not others.",
+   "accent": [
+    "Blame yourself,"
+   ],
+   "sub": "You can only fix the part that's yours.",
+   "size": 72
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/U6.jpg",
+   "label": "VI · Stop early",
+   "title": "Falling short is better than going too far.",
+   "accent": [
+    "Falling short"
+   ],
+   "sub": "A cup that isn't full can't spill.",
+   "size": 68
+  },
+  {
+   "img": "bebold/raw/2026-12-30-bb/UX.jpg",
+   "title": "Which line are you living right now?",
+   "accent": [
+    "right now?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

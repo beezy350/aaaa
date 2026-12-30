@@ -1,0 +1,11 @@
+{
+ "images": [
+  {
+   "name": "M1",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. A single unsheathed sword standing upright, its point driven into the bare rocky summit of a hill, a plain blank pennant flapping on a lance beside it, rolling storm clouds above, bare rock only, no plants. Scene fills the whole picture, main subject centred with space around it. No people, no faces, no hands."
+  }
+ ]
+}

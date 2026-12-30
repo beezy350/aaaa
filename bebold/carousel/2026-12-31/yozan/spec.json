@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2026-12-31-bb/UC.png",
+   "title": "At 17 he inherited a fief drowning in debt. He began the rescue with his own dinner.",
+   "accent": [
+    "his own dinner."
+   ],
+   "sub": "6 lessons from Uesugi Yōzan, lord of Yonezawa, 1751–1822.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb-fixed/U1.jpg",
+   "label": "I · Who serves whom",
+   "title": "The lord exists for the domain and its people, not the people for the lord.",
+   "accent": [
+    "not the people for the lord."
+   ],
+   "sub": "From his parting advice to his heir, 1785.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb/U2.jpg",
+   "label": "II · Cut your own first",
+   "title": "He wore only cotton and ate one soup and one dish at each meal.",
+   "accent": [
+    "one soup and one dish"
+   ],
+   "sub": "His household budget fell from 1,050 pieces of gold to 209.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb-fixed/U3.jpg",
+   "label": "III · Plant for later",
+   "title": "He had every household and temple plant lacquer saplings. Over a million took root.",
+   "accent": [
+    "Over a million"
+   ],
+   "sub": "Wealth you grow outlasts wealth you squeeze.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb-fixed/U4.jpg",
+   "label": "IV · Borrow skill",
+   "title": "He invited weavers and miners from other provinces to teach what Yonezawa lacked.",
+   "accent": [
+    "what Yonezawa lacked."
+   ],
+   "sub": "Yonezawa silk became a prized name in the market.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb-fixed/U5.jpg",
+   "label": "V · Train successors",
+   "title": "He revived the Kōjōkan school to train the people who would run things next.",
+   "accent": [
+    "the Kōjōkan school"
+   ],
+   "sub": "Reform dies with the reformer unless someone is taught.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb/U6.jpg",
+   "label": "VI · Just act",
+   "title": "Do it, and it can be done. Don't, and it can't. Whatever fails, fails because no one acted.",
+   "accent": [
+    "it can be done."
+   ],
+   "sub": "His best-known verse, a promise and a warning.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb/UX.jpg",
+   "title": "Which lesson does your team need most?",
+   "accent": [
+    "need most?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

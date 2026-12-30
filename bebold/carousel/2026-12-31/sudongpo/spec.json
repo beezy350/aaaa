@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2026-12-31-bb/SC.png",
+   "title": "Asked what his life had achieved, he named the three places he was exiled to.",
+   "accent": [
+    "exiled to."
+   ],
+   "sub": "6 lines from Su Shi (Su Dongpo), poet and official of Song China, 1037–1101.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb/S1.jpg",
+   "label": "I · Inside the mountain",
+   "title": "You can't see Mount Lu's true face because you are standing inside it.",
+   "accent": [
+    "standing inside it."
+   ],
+   "sub": "Written on the wall of Xilin Temple. Distance shows what closeness hides.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb-fix/S2.jpg",
+   "label": "II · Walk on",
+   "title": "Don't listen to the rain beating through the leaves. Why not sing and walk on slowly?",
+   "accent": [
+    "walk on slowly?"
+   ],
+   "sub": "Caught in a storm during exile, 1082. He kept his pace.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb-fixed/S3.jpg",
+   "label": "III · The moon",
+   "title": "People have sorrow and joy, parting and reunion. The moon has dark and bright, full and waning.",
+   "accent": [
+    "full and waning."
+   ],
+   "sub": "Since ancient times, this has never been whole.",
+   "size": 54
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb/S4.jpg",
+   "label": "IV · Store deep",
+   "title": "Read widely, take only the essence. Gather deeply, release a little at a time.",
+   "accent": [
+    "Gather deeply,"
+   ],
+   "sub": "Advice to a young friend, Zhang Hu. Depth comes before output.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb/S5.jpg",
+   "label": "V · Will over talent",
+   "title": "Those who achieved great things had not only rare talent, but also a will that could not be uprooted.",
+   "accent": [
+    "could not be uprooted."
+   ],
+   "sub": "From his essay on Chao Cuo. Gifts start the work; resolve finishes it.",
+   "size": 54
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb/S6.jpg",
+   "label": "VI · First to know",
+   "title": "The ducks know first when the spring river turns warm.",
+   "accent": [
+    "know first"
+   ],
+   "sub": "Those closest to a change feel it before anyone announces it.",
+   "size": 64
+  },
+  {
+   "img": "bebold/raw/2026-12-31-bb/SX.jpg",
+   "title": "Which line would you write on your wall?",
+   "accent": [
+    "on your wall?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

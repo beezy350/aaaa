@@ -66,9 +66,11 @@
     "2026-12-27 run": "Quiet holiday news (no Dec 25-27 results). Mon Dec 28 7 PM already holds the Giyasov Reel; no feature built this run. batch_next_day unchanged.",
     "2026-12-28 run": "Quiet holiday news again; picked Uzbek story (Melikuziev title shot, purse bid Dec 17, UzA recap Dec 24). Tue Dec 29 7 PM already holds the Lewis vs Rahman II carousel; no feature built. Giyasov Reel was posted by owner directly (no Dec 28 7 PM Buffer reminder found). batch_next_day unchanged.",
     "2026-12-29 run": "Built Dec 29 news (Mayweather vs Matt Floyd legal peril, classic, bg1). Wed Dec 30 biography: research picked Canelo Alvarez (comeback: Crawford loss, elbow surgery, WBC title back Oct 31 2026). Script + facts in reels/canelo/ (15 lines + standard subscribe recording). Per ASK FIRST rule: no voice/image jobs started; owner asked by push which image style (1 cinematic photoreal / 2 graphic novel). Wed Dec 30 7 PM slot left empty until he answers.",
-    "2026-12-30 run": "Quiet news (no results Dec 25-29). Built Dec 30 news (Usyk callout, breaking: last two were classic) + Thu Dec 31 Ward vs Kovalev I carousel. Wed Dec 30 7 PM Canelo slot stayed empty: no owner answer on image style seen. Next legend: Bernard Hopkins. batch_next_day unchanged."
+    "2026-12-30 run": "Quiet news (no results Dec 25-29). Built Dec 30 news (Usyk callout, breaking: last two were classic) + Thu Dec 31 Ward vs Kovalev I carousel. Wed Dec 30 7 PM Canelo slot stayed empty: no owner answer on image style seen. Next legend: Bernard Hopkins. batch_next_day unchanged.",
+    "2026-12-30 live": "Owner posted the Sultonbek Adidas Reel himself (v3). Owner editing prefs from v1-v2 rejections: no speed ramps/fast cuts, don't crop people, blur only other people's faces (not the whole scene), no cartoonish grade, don't repeat his son's name, avoid the Israel flag in frame. Canelo (Fri Jan 1) still waiting on image style."
   },
   "features": {
-    "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook); owner confirmed Dec 27 it is posted"
+    "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook); owner confirmed Dec 27 it is posted",
+    "Sultonbek x Adidas shoes (own gym footage)": "posted by owner 2026-12-30 (Reel v3, 93 s, calm documentary edit, only other people's faces blurred, Israel flag blurred, not-an-ad disclaimer; no speed ramps, no taekwondo line, name said once / 'bo'lajak chempion')"
   }
 }

@@ -35,7 +35,8 @@
     "Javokhir Ummataliev": "posted by owner 2026-12-23 (Reel v2, approved ending 'izohda yozing'); Buffer reminder removed",
     "Ryan Garcia": "2026-12-25 7 PM (Reel); owner confirmed Dec 27 it is posted",
     "Teofimo Lopez": "2026-12-26 7 PM (Reel); owner confirmed Dec 27 it is posted",
-    "Shakhram Giyasov": "2026-12-28 7 PM (Reel v5, 90.6 s, 8 s glove CTA, Rio silver + Hamburg 2017 gold line, Buffer reminder; built live with owner Dec 27; includes Nov 14 2025 Tashkent TKO4 Urvanov after owner fact check; record 17-1 vs 18-1 conflict in sources -> no record number on screen)"
+    "Shakhram Giyasov": "2026-12-28 7 PM (Reel v5, 90.6 s, 8 s glove CTA, Rio silver + Hamburg 2017 gold line, Buffer reminder; built live with owner Dec 27; includes Nov 14 2025 Tashkent TKO4 Urvanov after owner fact check; record 17-1 vs 18-1 conflict in sources -> no record number on screen)",
+    "Canelo Alvarez": "2027-01-01 7 PM (Reel, cinematic photoreal, 102.9 s, Buffer reminder; built live Dec 30: ice-cream truck childhood, red-hair teasing, brother Rigoberto's gloves, Mayweather/Bivol/Crawford losses, 2018 ban, wrist + elbow surgery, wife and daughter in locker room, WBC back Oct 31 2026 at 36, bought the trucks)"
   },
   "legends": {
     "Mike Tyson": "2026-12-22 7 PM carousel (Tyson vs Berbick 1986, 8 slides), Buffer reminder",
@@ -67,7 +68,8 @@
     "2026-12-28 run": "Quiet holiday news again; picked Uzbek story (Melikuziev title shot, purse bid Dec 17, UzA recap Dec 24). Tue Dec 29 7 PM already holds the Lewis vs Rahman II carousel; no feature built. Giyasov Reel was posted by owner directly (no Dec 28 7 PM Buffer reminder found). batch_next_day unchanged.",
     "2026-12-29 run": "Built Dec 29 news (Mayweather vs Matt Floyd legal peril, classic, bg1). Wed Dec 30 biography: research picked Canelo Alvarez (comeback: Crawford loss, elbow surgery, WBC title back Oct 31 2026). Script + facts in reels/canelo/ (15 lines + standard subscribe recording). Per ASK FIRST rule: no voice/image jobs started; owner asked by push which image style (1 cinematic photoreal / 2 graphic novel). Wed Dec 30 7 PM slot left empty until he answers.",
     "2026-12-30 run": "Quiet news (no results Dec 25-29). Built Dec 30 news (Usyk callout, breaking: last two were classic) + Thu Dec 31 Ward vs Kovalev I carousel. Wed Dec 30 7 PM Canelo slot stayed empty: no owner answer on image style seen. Next legend: Bernard Hopkins. batch_next_day unchanged.",
-    "2026-12-30 live": "Owner posted the Sultonbek Adidas Reel himself (v3). Owner editing prefs from v1-v2 rejections: no speed ramps/fast cuts, don't crop people, blur only other people's faces (not the whole scene), no cartoonish grade, don't repeat his son's name, avoid the Israel flag in frame. Canelo (Fri Jan 1) still waiting on image style."
+    "2026-12-30 live": "Owner posted the Sultonbek Adidas Reel himself (v3). Owner editing prefs from v1-v2 rejections: no speed ramps/fast cuts, don't crop people, blur only other people's faces (not the whole scene), no cartoonish grade, don't repeat his son's name, avoid the Israel flag in frame. Canelo (Fri Jan 1) still waiting on image style.",
+    "2026-12-30 canelo": "Canelo Reel done (reels/canelo/canelo_final.mp4, cover_canelo.jpg). Commons had no usable photo (CC0 one is a brand promo with logos; others are presidential-residence photos = politics) -> AI cover. Owner also got 2 Kling start images + prompts (S01 locker room, S06 corner towel). Series tag #15 used; next #16."
   },
   "features": {
     "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook); owner confirmed Dec 27 it is posted",

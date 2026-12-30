@@ -1,0 +1,18 @@
+s01 <- canelo-a/S01
+s02 <- canelo-c/S16 (cropped right side: removes a stray figure in the street)
+s03 <- canelo-c/S17
+s04 <- canelo-c/S18
+s05 <- canelo-a/S05
+s06 <- canelo-a/S06
+s07 <- canelo-a/S07
+s08 <- canelo-c/S08b
+s09 <- canelo-b/S09
+s10 <- canelo-b/S10
+s11 <- canelo-b/S11
+s12 <- canelo-c/S19
+s13 <- canelo-b/S12
+s14 <- canelo-b/S13
+s15 <- canelo-b/S14
+s16 <- canelo-c/S20
+s17 <- canelo-a/S03
+s18 <- canelo-b/S15

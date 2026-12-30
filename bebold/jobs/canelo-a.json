@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "S01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: a Mexican man, fair skin with light freckles, short ginger-red hair and a short trimmed ginger-red beard, super middleweight, 1.73 m, stocky and very muscular with thick chest, broad shoulders and strong arms, no belly, plain dark red trunks with a thin gold waistband, plain red gloves. Seen from directly behind, the boxer sits alone on a wooden bench in a dim locker room, his left elbow wrapped in a white medical bandage, a plain gold championship belt lying on the bench beside him. Light source: one bare overhead lamp. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. No people. Inside a modest rural farmhouse in Jalisco, seven pairs of worn old red and black boxing gloves hang in a row on nails along a whitewashed adobe wall, dust floating in the air. Light source: warm late-afternoon sun through a small wooden window. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S03",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. A thirteen-year-old Mexican boy with bright ginger-red hair and fair freckled skin, slim, plain grey t-shirt and black shorts, seen from directly behind, stands in the doorway of a small dusty old boxing gym looking at the ring inside. Light source: strong sunlight behind him making his red hair glow. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S04",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. A slim fifteen-year-old Mexican boxer with short ginger-red hair and fair skin, plain dark red trunks, plain red gloves, seen from directly behind, walks down a narrow aisle toward a small boxing ring in a crowded local sports hall, the crowd as soft dark silhouettes. Light source: the bright ring lights ahead. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S05",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. A young Mexican boxer about twenty, short ginger-red hair, fair skin, lean muscular build, plain dark red trunks, seen from directly behind, stands in the middle of a boxing ring raising a plain gold championship belt over his head with both hands, big arena crowd as dark silhouettes, falling golden confetti. Light source: the bright overhead ring lights. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: a Mexican man, fair skin with light freckles, short ginger-red hair and a short trimmed ginger-red beard, super middleweight, 1.73 m, stocky and very muscular with thick chest, broad shoulders and strong arms, no belly, plain dark red trunks with a thin gold waistband, plain red gloves. Younger, about twenty-three. He sits slumped on a stool in the corner of an empty boxing ring after a fight, head bowed, face hidden in deep shadow, a white towel over his head, gloves resting on his knees. Light source: a single hard overhead ring light in a dark Las Vegas arena. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: a Mexican man, fair skin with light freckles, short ginger-red hair and a short trimmed ginger-red beard, super middleweight, 1.73 m, stocky and very muscular with thick chest, broad shoulders and strong arms, no belly, plain dark red trunks with a thin gold waistband, plain red gloves. Seen from directly behind, he sits alone on the edge of a boxing ring apron in a dark empty gym at night, gloves off, hands wrapped in white hand wraps resting on his knees, shoulders low. Light source: one cold lamp hanging above the ring. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S08",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: a Mexican man, fair skin with light freckles, short ginger-red hair and a short trimmed ginger-red beard, super middleweight, 1.73 m, stocky and very muscular with thick chest, broad shoulders and strong arms, no belly, plain dark red trunks with a thin gold waistband, plain red gloves. Seen from behind over his right shoulder, he throws a powerful right hand at his opponent in the middle of a packed arena ring; the opponent is a muscular boxer with short dark hair, plain black trunks and plain black gloves, his face hidden in deep shadow and turned away. Sweat spray in the light. Light source: the bright overhead arena lights. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  }
+ ]
+}

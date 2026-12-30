@@ -1,0 +1,39 @@
+{
+ "images": [
+  {
+   "name": "M2",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "19th-century steel engraving illustration, fine pen-and-ink cross-hatching, sepia-black ink on warm cream paper, subtle muted watercolor wash on one or two objects in dusty rose and ochre, intricate Victorian detail, surreal symbolic metaphor, plain cream background, no text, no letters, no numbers, no signature, no labels, no border. One roasted partridge lying on a silver platter on a carved wooden table, one perfectly smooth blank gold disc with no markings lying on the table beside the platter, a heavy velvet curtain behind. Scene fills the whole picture, main subject centred with space around it. No people, no faces, no hands."
+  },
+  {
+   "name": "S2",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A woven straw rain cape hanging on a low rock beside a winding forest path in light falling rain, one single straight bamboo walking staff leaning against the rock, one vermilion cord tied around the staff. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "S3",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Chinese shan shui ink wash painting on aged cream rice paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A full moon above an empty riverside pavilion with curved roof, one tiny round vermilion porcelain wine cup without a stem resting on the pavilion railing. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "U4",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A simple traditional Japanese wooden floor loom seen from the side beside a paper shoji window, a half-woven plain grey cloth on it, one small spool of vermilion silk thread on the tatami floor. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "U5",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A wooden school hall with open sliding doors, two neat rows of low plain wooden writing desks with empty smooth tops on tatami inside, one single vermilion ink stone on the front desk. Subject in the upper two thirds of the picture. No people."
+  }
+ ]
+}

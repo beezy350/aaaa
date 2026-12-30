@@ -15,7 +15,8 @@
     "2026-12-26": "Cameron def. Mayer UD (97-93, 96-94, 96-94) rematch, retains WBA/WBO 154, Coca-Cola Arena Dubai Dec 24; Mayer asks for trilogy - Buffer reminder Sat Dec 26 10 PM",
     "2026-12-27": "Usyk vs Benavidez talk: possible 2027 return to 200 lb (not agreed); Benavidez WBC/WBO/WBA 200 lb champ; Shields picks Usyk. Layout breaking (tape KATTA SAVOL, big 200), bg2 - Buffer reminder Sun Dec 27 10 PM",
     "2026-12-28": "Munguia (WBA super middleweight champ) vs Bektemir Melikuziev mandatory: Golden Boy won Dec 17 purse bid $287,000, 60/40, tentative Mar 13 Las Vegas, contracts due Jan 6 (not signed). Layout classic, bg3 - Buffer reminder Mon Dec 28 10 PM",
-    "2026-12-29": "Mayweather vs Matt Floyd exhibition (Bangkok) in legal peril: CSI Sports sued streamer Wynn Records (amended complaint Dec 23), Wynn dropped the stream; CSI also seeks >$100M from Mayweather aide Walter Jordon; June suit $4.65M advances. Layout classic, bg1 - Buffer reminder Tue Dec 29 10 PM"
+    "2026-12-29": "Mayweather vs Matt Floyd exhibition (Bangkok) in legal peril: CSI Sports sued streamer Wynn Records (amended complaint Dec 23), Wynn dropped the stream; CSI also seeks >$100M from Mayweather aide Walter Jordon; June suit $4.65M advances. Layout classic, bg1 - Buffer reminder Tue Dec 29 10 PM",
+    "2026-12-30": "Usyk to Benavidez: 'I coming for you, bro', wants the fight in Mexico (BoxingScene Dec 29); not agreed; Usyk 25-0, turns 40 in Jan; BoxingScene writers name Benavidez early 2027 FOTY favourite. Layout breaking (tape CHAQIRUV, big 25-0), bg3 - Buffer reminder Wed Dec 30 10 PM"
   },
   "biographies": {
     "Oleksandr Usyk": "2026-12-09 (Reel)",
@@ -38,7 +39,8 @@
   },
   "legends": {
     "Mike Tyson": "2026-12-22 7 PM carousel (Tyson vs Berbick 1986, 8 slides), Buffer reminder",
-    "Lennox Lewis": "2026-12-29 7 PM carousel (Lewis vs Rahman II 2001, KO4, 8 slides), Buffer reminder (moved twice for the Garcia/Lopez Reels)"
+    "Lennox Lewis": "2026-12-29 7 PM carousel (Lewis vs Rahman II 2001, KO4, 8 slides), Buffer reminder (moved twice for the Garcia/Lopez Reels)",
+    "Andre Ward": "2026-12-31 7 PM carousel (Ward vs Kovalev I 2016, UD 114-113 x3 after R2 knockdown, 8 slides), Buffer reminder"
   },
   "batch_next_day": 13,
   "batch_sundays": {
@@ -63,7 +65,8 @@
     "2026-12-27 giyasov": "Giyasov Reel done (reels/giyasov/giyasov_final.mp4, 85 s). Cover reels/giyasov/cover_giyasov.jpg (owner uploads via Edit cover). Commons: all Giyasov photos 'License review needed' -> AI cover only. New default ideas for next Reels: glove follow CTA (PILL) twice, series tag CHEMPION HIKOYASI #N (next #15).",
     "2026-12-27 run": "Quiet holiday news (no Dec 25-27 results). Mon Dec 28 7 PM already holds the Giyasov Reel; no feature built this run. batch_next_day unchanged.",
     "2026-12-28 run": "Quiet holiday news again; picked Uzbek story (Melikuziev title shot, purse bid Dec 17, UzA recap Dec 24). Tue Dec 29 7 PM already holds the Lewis vs Rahman II carousel; no feature built. Giyasov Reel was posted by owner directly (no Dec 28 7 PM Buffer reminder found). batch_next_day unchanged.",
-    "2026-12-29 run": "Built Dec 29 news (Mayweather vs Matt Floyd legal peril, classic, bg1). Wed Dec 30 biography: research picked Canelo Alvarez (comeback: Crawford loss, elbow surgery, WBC title back Oct 31 2026). Script + facts in reels/canelo/ (15 lines + standard subscribe recording). Per ASK FIRST rule: no voice/image jobs started; owner asked by push which image style (1 cinematic photoreal / 2 graphic novel). Wed Dec 30 7 PM slot left empty until he answers."
+    "2026-12-29 run": "Built Dec 29 news (Mayweather vs Matt Floyd legal peril, classic, bg1). Wed Dec 30 biography: research picked Canelo Alvarez (comeback: Crawford loss, elbow surgery, WBC title back Oct 31 2026). Script + facts in reels/canelo/ (15 lines + standard subscribe recording). Per ASK FIRST rule: no voice/image jobs started; owner asked by push which image style (1 cinematic photoreal / 2 graphic novel). Wed Dec 30 7 PM slot left empty until he answers.",
+    "2026-12-30 run": "Quiet news (no results Dec 25-29). Built Dec 30 news (Usyk callout, breaking: last two were classic) + Thu Dec 31 Ward vs Kovalev I carousel. Wed Dec 30 7 PM Canelo slot stayed empty: no owner answer on image style seen. Next legend: Bernard Hopkins. batch_next_day unchanged."
   },
   "features": {
     "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook); owner confirmed Dec 27 it is posted"

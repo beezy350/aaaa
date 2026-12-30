@@ -1,0 +1,53 @@
+{
+ "images": [
+  {
+   "name": "S09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: a Mexican man, fair skin with light freckles, short ginger-red hair and a short trimmed ginger-red beard, super middleweight, 1.73 m, stocky and very muscular with thick chest, broad shoulders and strong arms, no belly, plain dark red trunks with a thin gold waistband, plain red gloves. Seen from directly behind, he stands in the centre of the ring with four plain gold championship belts, two over his shoulders and one in each raised hand, golden confetti falling, the arena crowd as dark silhouettes. Light source: the bright white ring lights above. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S10",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. Close-up of a muscular man's left forearm and wrist resting on a white towel, the wrist in a black medical brace, fair freckled skin, a plain red boxing glove lying next to it on a wooden bench. Light source: soft window light from the left. Only one arm and one hand visible, five fingers. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. Very high top-down drone view of a giant packed football stadium at night with a small bright boxing ring in the centre of the field, seventy thousand fans as tiny lights and shapes, two tiny boxers in the ring. Light source: huge white stadium floodlights. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: a Mexican man, fair skin with light freckles, short ginger-red hair and a short trimmed ginger-red beard, super middleweight, 1.73 m, stocky and very muscular with thick chest, broad shoulders and strong arms, no belly, plain dark red trunks with a thin gold waistband, plain red gloves. Seen from directly behind, in a bright physiotherapy room he slowly stretches a red resistance band with his arms, a black brace on his left elbow, sweat on his back. Light source: large bright windows in front of him. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. The boxer: a Mexican man, fair skin with light freckles, short ginger-red hair and a short trimmed ginger-red beard, super middleweight, 1.73 m, stocky and very muscular with thick chest, broad shoulders and strong arms, no belly, plain dark red trunks with a thin gold waistband, plain red gloves. Seen from directly behind, older, about thirty-six, he stands on the ropes of the ring raising both arms high in victory, a plain gold belt around his waist, a huge modern arena with purple and gold lights and a roaring crowd as soft silhouettes. Light source: bright stage lights and purple beams. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S14",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. Close-up of a muscular man's two hands with fair freckled skin and white hand wraps holding a plain gold championship belt with a blank plate against his bare chest, face out of frame, sweat on the skin. Light source: warm golden spotlight from above. Exactly two hands, five fingers each. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  },
+  {
+   "name": "S15",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 cinematic film still, photorealistic, shot on ARRI Alexa with anamorphic lenses, rich natural vivid colour, deep warm golds and clean blacks, soft haze, shallow depth of field, documentary realism. Bright enough to read clearly, with one clear real light source named in the scene. No people. A pair of red boxing gloves hanging by their laces on the top rope of an empty boxing ring in a quiet dark arena, a single spotlight on the gloves, soft haze. Light source: one spotlight from above. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate; medals are plain with no writing."
+  }
+ ]
+}

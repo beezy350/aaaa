@@ -1,0 +1,19 @@
+{
+ "job": "2027-01-01-bb-fix",
+ "results": [
+  {
+   "name": "M5a",
+   "quality": "medium",
+   "ok": true,
+   "model": "cf/flux-2-klein-4b",
+   "usage": null
+  },
+  {
+   "name": "M5b",
+   "quality": "medium",
+   "ok": true,
+   "model": "cf/flux-2-klein-4b",
+   "usage": null
+  }
+ ]
+}

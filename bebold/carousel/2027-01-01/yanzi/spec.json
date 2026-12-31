@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2027-01-01-bb/SC.png",
+   "title": "Chu made a little side door to mock how short he was. One sentence later, they opened the main gate.",
+   "accent": [
+    "opened the main gate."
+   ],
+   "sub": "6 stories of Yanzi (Yan Ying), chief minister of Qi, who died in 500 BC.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/S1.jpg",
+   "label": "I · Soil shapes people",
+   "title": "Oranges grown south of the Huai River are sweet. Grown north of it, they turn bitter.",
+   "accent": [
+    "they turn bitter."
+   ],
+   "sub": "His reply when Chu's king paraded a thief from Qi to insult him.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/S2.jpg",
+   "label": "II · Pride on display",
+   "title": "His driver's wife wanted to leave: the minister stayed humble, while her husband, a mere driver, was smug.",
+   "accent": [
+    "was smug."
+   ],
+   "sub": "The driver changed his ways and was promoted to official.",
+   "size": 54
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb-fixed/S3.jpg",
+   "label": "III · Feel the cold",
+   "title": "In fox fur after three days of snow, Duke Jing said it wasn't cold. Yanzi: wise rulers, when warm, know others are cold.",
+   "accent": [
+    "know others are cold."
+   ],
+   "sub": "Furs and grain were handed out to the hungry and freezing.",
+   "size": 52
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb-fixed/S4.jpg",
+   "label": "IV · Name the real cost",
+   "title": "A keeper lost the prized birds. Yanzi listed the man's crimes, ending with: making the world think our lord values birds over men.",
+   "accent": [
+    "birds over men."
+   ],
+   "sub": "The execution was called off on the spot.",
+   "size": 52
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/S5.jpg",
+   "label": "V · Rats in the shrine",
+   "title": "Asked what threatens a state most, he said: rats in the shrine. Smoke them out and the shrine burns too.",
+   "accent": [
+    "rats in the shrine."
+   ],
+   "sub": "The rats were the courtiers closest to the throne.",
+   "size": 54
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb-fixed/S6.jpg",
+   "label": "VI · Prices tell the truth",
+   "title": "His home sat by the market, so he knew prices: artificial feet were dear, shoes were cheap.",
+   "accent": [
+    "shoes were cheap."
+   ],
+   "sub": "Too many feet were being cut off as punishment. The penalties were reduced.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/SX.jpg",
+   "title": "Which comeback would win your next argument?",
+   "accent": [
+    "next argument?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

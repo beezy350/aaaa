@@ -1,0 +1,89 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2027-01-01-bb/UC.png",
+   "title": "Over 1,000 years ago a court lady wrote lists of everyday annoyances and delights. You are probably on one.",
+   "accent": [
+    "probably on one."
+   ],
+   "sub": "6 lists from Sei Shōnagon's Pillow Book, Heian Japan.",
+   "text_y": 1330,
+   "img_h": 1330,
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb-fixed/U1.jpg",
+   "label": "I · Hateful things",
+   "title": "A mosquito whining just as you are about to doze off.",
+   "accent": [
+    "about to doze off."
+   ],
+   "sub": "Tiny irritations deserved to be written down.",
+   "size": 60,
+   "img_h": 1400,
+   "text_y": 1380
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb-fixed/U2.jpg",
+   "label": "II · Things that quicken the heart",
+   "title": "Washing your hair and putting on scented robes, even if no one sees you.",
+   "accent": [
+    "even if no one sees you."
+   ],
+   "sub": "Dress for yourself first.",
+   "size": 54,
+   "img_h": 1400,
+   "text_y": 1380
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/U3.jpg",
+   "label": "III · Things that have lost their power",
+   "title": "A great boat stranded at low tide. A huge tree lying with its roots in the air.",
+   "accent": [
+    "roots in the air."
+   ],
+   "sub": "Strength depends on staying in your element.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/U4.jpg",
+   "label": "IV · Things that cannot be compared",
+   "title": "Summer and winter. Night and day. Love and hatred. A person's laughter and their anger.",
+   "accent": [
+    "laughter and their anger."
+   ],
+   "sub": "The same person can feel like two strangers.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/U5.jpg",
+   "label": "V · Rare things",
+   "title": "A son-in-law praised by his father-in-law. Silver tweezers that actually pluck.",
+   "accent": [
+    "actually pluck."
+   ],
+   "sub": "Both remain hard to find.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/U6.jpg",
+   "label": "VI · Near yet far",
+   "title": "Relatives who don't love each other, and the winding path up to Kurama Temple.",
+   "accent": [
+    "don't love each other,"
+   ],
+   "sub": "Some distance has nothing to do with miles.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/UX.jpg",
+   "title": "Which entry made you laugh?",
+   "accent": [
+    "made you laugh?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

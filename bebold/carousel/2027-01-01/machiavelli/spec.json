@@ -1,0 +1,98 @@
+{
+ "style": "engraving",
+ "slides": [
+  {
+   "img": "bebold/raw/2027-01-01-bb-fixed/MC.png",
+   "title_lines": [
+    "6 MACHIAVELLI",
+    "LINES HIDING IN",
+    "PLAIN SIGHT:"
+   ],
+   "sizes": [
+    130,
+    96,
+    96
+   ],
+   "sub": "All from The Prince. Number 4 is for anyone under attack."
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/M1.jpg",
+   "title": "See from below",
+   "body": [
+    "To understand the nature of the people",
+    "it needs to be a prince, and to understand",
+    "that of princes it needs to be of the people."
+   ],
+   "kicker": "A landscape painter studies mountains from the valley, and the valley from the peaks.",
+   "src": "— The Prince, Dedication"
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/M2.jpg",
+   "title": "Easy in, hard to hold",
+   "body": [
+    "They can open the way into the state",
+    "and render the victory easy; but if you",
+    "wish to hold it afterwards, you meet",
+    "with infinite difficulties."
+   ],
+   "kicker": "Those who helped you in expect payment. Those you crushed are waiting.",
+   "src": "— The Prince, ch. 4"
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/M3.jpg",
+   "title": "Two fears",
+   "body": [
+    "A prince ought to have two fears,",
+    "one from within, on account of his subjects,",
+    "the other from without,",
+    "on account of external powers."
+   ],
+   "kicker": "Mind the room you lead and the rivals outside it, both at once.",
+   "src": "— The Prince, ch. 19"
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/M4.jpg",
+   "title": "Your enemies' ladder",
+   "body": [
+    "Fortune causes enemies to arise,",
+    "in order that he may have the opportunity",
+    "of overcoming them, and by them to mount",
+    "higher, as by a ladder which his enemies have raised."
+   ],
+   "kicker": "Every attack you survive becomes a step.",
+   "src": "— The Prince, ch. 20"
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb-fix/M5a.jpg",
+   "title": "The servant test",
+   "body": [
+    "When you see the servant thinking more",
+    "of his own interests than of yours…",
+    "nor will you ever be able to trust him."
+   ],
+   "kicker": "Notice who gains from every move he makes.",
+   "src": "— The Prince, ch. 22"
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb-fixed/M6.jpg",
+   "title": "Advice won't save you",
+   "body": [
+    "Good counsels, whencesoever they come,",
+    "are born of the wisdom of the prince,",
+    "and not the wisdom of the prince",
+    "from good counsels."
+   ],
+   "kicker": "A leader who can't judge counsel can't use it.",
+   "src": "— The Prince, ch. 23"
+  },
+  {
+   "img": "bebold/raw/2027-01-01-bb/MX.jpg",
+   "title": "Which line hits closest to home?",
+   "body": [
+    "Comment the number.",
+    "Send it to someone",
+    "who just got promoted."
+   ]
+  }
+ ]
+}

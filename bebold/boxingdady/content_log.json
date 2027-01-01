@@ -17,7 +17,8 @@
     "2026-12-28": "Munguia (WBA super middleweight champ) vs Bektemir Melikuziev mandatory: Golden Boy won Dec 17 purse bid $287,000, 60/40, tentative Mar 13 Las Vegas, contracts due Jan 6 (not signed). Layout classic, bg3 - Buffer reminder Mon Dec 28 10 PM",
     "2026-12-29": "Mayweather vs Matt Floyd exhibition (Bangkok) in legal peril: CSI Sports sued streamer Wynn Records (amended complaint Dec 23), Wynn dropped the stream; CSI also seeks >$100M from Mayweather aide Walter Jordon; June suit $4.65M advances. Layout classic, bg1 - Buffer reminder Tue Dec 29 10 PM",
     "2026-12-30": "Usyk to Benavidez: 'I coming for you, bro', wants the fight in Mexico (BoxingScene Dec 29); not agreed; Usyk 25-0, turns 40 in Jan; BoxingScene writers name Benavidez early 2027 FOTY favourite. Layout breaking (tape CHAQIRUV, big 25-0), bg3 - Buffer reminder Wed Dec 30 10 PM",
-    "2026-12-31": "Joshua targets undisputed in 2027 (World Sports Summit Dubai Dec 29; won WBA Dec 12 Cardiff MD, 31-4; WBO Dubois, WBC Kabayel, IBF Hrgovic; nothing agreed). Layout classic, bg2 (bg4 skipped: baked-in 'PANJA ISHI' text) - Buffer reminder Thu Dec 31 10 PM"
+    "2026-12-31": "Joshua targets undisputed in 2027 (World Sports Summit Dubai Dec 29; won WBA Dec 12 Cardiff MD, 31-4; WBO Dubois, WBC Kabayel, IBF Hrgovic; nothing agreed). Layout classic, bg2 (bg4 skipped: baked-in 'PANJA ISHI' text) - Buffer reminder Thu Dec 31 10 PM",
+    "2027-01-01": "Knockout of the Year 2026 (Uncrowned/Yahoo, Jan 1): Umar Dzambekov uppercut KO of Ahmed Elbiali (Zuffa Boxing 3, Feb); #2 Lara KO10 Tszyu, #3 Hrgovic def. Itauma after R2 knockdown. Layout classic, bg1 - Buffer reminder Fri Jan 1 10 PM"
   },
   "biographies": {
     "Oleksandr Usyk": "2026-12-09 (Reel)",
@@ -42,7 +43,8 @@
   "legends": {
     "Mike Tyson": "2026-12-22 7 PM carousel (Tyson vs Berbick 1986, 8 slides), Buffer reminder",
     "Lennox Lewis": "2026-12-29 7 PM carousel (Lewis vs Rahman II 2001, KO4, 8 slides), Buffer reminder (moved twice for the Garcia/Lopez Reels)",
-    "Andre Ward": "2026-12-31 7 PM carousel (Ward vs Kovalev I 2016, UD 114-113 x3 after R2 knockdown, 8 slides), Buffer reminder"
+    "Andre Ward": "2026-12-31 7 PM carousel (Ward vs Kovalev I 2016, UD 114-113 x3 after R2 knockdown, 8 slides), Buffer reminder",
+    "Bernard Hopkins": "2027-01-02 7 PM carousel (Hopkins vs Trinidad 2001, TKO12, undisputed middleweight, 8 slides), Buffer reminder"
   },
   "batch_next_day": 13,
   "batch_sundays": {
@@ -73,7 +75,8 @@
     "2026-12-30 canelo": "Canelo Reel done (reels/canelo/canelo_final.mp4, cover_canelo.jpg). Commons had no usable photo (CC0 one is a brand promo with logos; others are presidential-residence photos = politics) -> AI cover. Owner also got 2 Kling start images + prompts (S01 locker room, S06 corner towel). Series tag #15 used; next #16.",
     "2026-12-30 canelo kling": "Owner sent 8 Kling clips (512x768, 5 s) for scenes 1,2,3,4,6,11,12,14. Owner: use all. QA fixes: scene 1 trimmed to first 1.7 s (glove morphs onto bandaged arm at 2 s); scene 2 cropped x168 w344 to remove the stray boxer in the street. Re-rendered with viralbio5 VIDEO env -> reels/canelo/canelo_final_v2.mp4 (102.9 s, CRF 24); prepared clips in reels/canelo/kling/. Replaces the video in the Fri Jan 1 7 PM Buffer reminder.",
     "2026-12-31 canelo v3": "Owner (live): trucks line made no sense, replace with money/family. Scene 16 now: debut 800 pesos (half in tickets) -> 160 mln dollars from fights in 2025 (Forbes 2026, 2nd highest-paid athlete) + childhood promise to his mother (Record). Not used: 'bought his mother a house' (no source confirms). New image raw/canelo-d/S21 (son hugs mother). Callout $160 MLN; glove CTA moved to s14 with PILL_DUR 5.5 so it doesn't cover the hug. canelo_final_v3.mp4 111.2 s; caption rewritten. Buffer Fri Jan 1 7 PM reminder updated.",
-    "2026-12-31 run": "Quiet news (no fights Dec 27-31 on BoxingScene schedule). Built Dec 31 news (Joshua 4 belts). Fri Jan 1 7 PM already holds the Canelo Reel; no feature built. batch_next_day unchanged."
+    "2026-12-31 run": "Quiet news (no fights Dec 27-31 on BoxingScene schedule). Built Dec 31 news (Joshua 4 belts). Fri Jan 1 7 PM already holds the Canelo Reel; no feature built. batch_next_day unchanged.",
+    "2027-01-01 run": "Quiet week (no live shows). Built Jan 1 news (Knockout of the Year 2026) + Sat Jan 2 Hopkins vs Trinidad carousel (left out prison, flag incident, 9/11 and betting per no-politics rule). Canelo Reel was posted by owner Dec 30 (no Jan 1 7 PM reminder left in Buffer). Sun Jan 3 7 PM holds batch day 9 (old Buffer post). Next legend: Zab Judah. Next biography Mon Jan 4: research first, ASK FIRST rule. batch_next_day unchanged."
   },
   "features": {
     "Garcia vs Lopez face-off": "2026-12-24 7 PM (Reel, versus hook); owner confirmed Dec 27 it is posted",

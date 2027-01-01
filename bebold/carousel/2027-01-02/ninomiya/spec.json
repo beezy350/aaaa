@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2027-01-02-bb/UC.png",
+   "title": "The boy on the firewood statue at Japanese schools grew up to rebuild about 600 villages.",
+   "accent": [
+    "about 600 villages."
+   ],
+   "sub": "6 lessons from Ninomiya Sontoku (1787–1856), the peasant sage.",
+   "size": 58,
+   "text_y": 1330,
+   "img_h": 1330
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb-fixed/U1.jpg",
+   "label": "I · Make your own light",
+   "title": "His uncle scolded him for burning lamp oil to read. So he grew rapeseed and traded it for oil.",
+   "accent": [
+    "traded it for oil."
+   ],
+   "sub": "He kept studying on fuel he had earned himself.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/U2.jpg",
+   "label": "II · Plant what others discard",
+   "title": "He planted rice seedlings other farmers had thrown away. By autumn they gave him a bale of rice.",
+   "accent": [
+    "a bale of rice."
+   ],
+   "sub": "Waste stays waste only until someone plants it.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb-fix/U3b.jpg",
+   "label": "III · Sekisho idai",
+   "title": "Piling up small things is how anything great gets built.",
+   "accent": [
+    "anything great"
+   ],
+   "sub": "The heart of his teaching, as his students recorded it.",
+   "size": 62
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/U4.jpg",
+   "label": "IV · The water in the tub",
+   "title": "Pull the water in a tub toward you and it runs away. Push it away and it flows back to you.",
+   "accent": [
+    "flows back to you."
+   ],
+   "sub": "His picture of what happens when you give first.",
+   "size": 56
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/U5.jpg",
+   "label": "V · Taste the warning",
+   "title": "One early summer his eggplant tasted like autumn's. He had farmers plant millet before the great famine hit.",
+   "accent": [
+    "before the great famine hit."
+   ],
+   "sub": "When the Tenpō famine struck, his villages had food.",
+   "size": 54
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/U6.jpg",
+   "label": "VI · Win back the ground",
+   "title": "Orphaned at 16, he had bought back his family's lost farm by the age of 24.",
+   "accent": [
+    "by the age of 24."
+   ],
+   "sub": "Soon after, he was hired to rescue a failing district.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/UX.jpg",
+   "title": "Which lesson would help you this year?",
+   "accent": [
+    "this year?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

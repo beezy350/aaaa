@@ -1,0 +1,85 @@
+{
+ "style": "ink",
+ "slides": [
+  {
+   "img": "bebold/raw/2027-01-02-bb/SC.png",
+   "title": "He left his government post after about 80 days. He would not bow to an inspector for five pecks of rice.",
+   "accent": [
+    "five pecks of rice."
+   ],
+   "sub": "6 lines from Tao Yuanming, the poet who went home to farm.",
+   "size": 56,
+   "text_y": 1330,
+   "img_h": 1330
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/S1.jpg",
+   "label": "I · Start from today",
+   "title": "I see the past can't be corrected. The future can still be pursued.",
+   "accent": [
+    "can still be pursued."
+   ],
+   "sub": "From Homeward Bound, written as he left office.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/S2.jpg",
+   "label": "II · Quiet is inside",
+   "title": "His hut stood among people, yet no carts and horses disturbed him. How? A mind that is far away makes the place remote.",
+   "accent": [
+    "makes the place remote."
+   ],
+   "sub": "From his cycle of twenty poems, Drinking Wine.",
+   "size": 52
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/S3.jpg",
+   "label": "III · Time won't wait",
+   "title": "The prime of life never comes twice. A day cannot have two mornings.",
+   "accent": [
+    "two mornings."
+   ],
+   "sub": "The poem ends: the years wait for no one.",
+   "size": 60
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/S4.jpg",
+   "label": "IV · Read for joy",
+   "title": "He loved books but never chased every detail. When a line clicked, he was so happy he forgot to eat.",
+   "accent": [
+    "he forgot to eat."
+   ],
+   "sub": "His self-portrait, The Biography of Master Five Willows.",
+   "size": 54
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/S5.jpg",
+   "label": "V · The hidden valley",
+   "title": "A fisherman found a valley whose people fled the Qin wars and had never heard of the Han. He marked the way back. No one found it again.",
+   "accent": [
+    "No one found it again."
+   ],
+   "sub": "The Peach Blossom Spring gave China its word for a lost paradise.",
+   "size": 50
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/S6.jpg",
+   "label": "VI · What survives",
+   "title": "The three paths had gone to weeds, but the pines and chrysanthemums still stood.",
+   "accent": [
+    "still stood."
+   ],
+   "sub": "What you truly planted outlasts the years you were away.",
+   "size": 58
+  },
+  {
+   "img": "bebold/raw/2027-01-02-bb/SX.jpg",
+   "title": "Which line do you need most right now?",
+   "accent": [
+    "right now?"
+   ],
+   "sub": "Comment the number.",
+   "img_h": 1300
+  }
+ ]
+}

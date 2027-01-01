@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "name": "U1a",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A small shallow clay oil lamp, a saucer of oil with a cotton wick and one small vermilion flame, sitting on a low wooden desk beside a closed book, a paper window behind it open onto a dark field of rapeseed flowers at night. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "U1b",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A small shallow clay oil lamp, a saucer of oil with a cotton wick and one small vermilion flame, sitting on a low wooden desk beside a closed book, a paper window behind it open onto a dark field of rapeseed flowers at night. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "U3a",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A low wall of many small round river stones carefully stacked into a tall terrace wall holding up a green rice paddy, one small vermilion persimmon resting on top of the wall. Subject in the upper two thirds of the picture. No people."
+  },
+  {
+   "name": "U3b",
+   "engine": "cloudflare",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Traditional Japanese sumi-e ink wash painting on aged cream washi paper, expressive black ink brush strokes, soft grey washes, exactly one small accent of vermilion red on a small object only, generous empty paper around the subject, the painting fades softly into blank paper at every edge. No text, no letters, no characters, no calligraphy, no signature, no seal stamp, no red square, no frame. A low wall of many small round river stones carefully stacked into a tall terrace wall holding up a green rice paddy, one small vermilion persimmon resting on top of the wall. Subject in the upper two thirds of the picture. No people."
+  }
+ ]
+}

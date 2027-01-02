@@ -1,0 +1,39 @@
+{
+ "images": [
+  {
+   "name": "S09",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Felix Trinidad: a Puerto Rican man, light tan skin, short black hair, middleweight, 1.80 m, compact muscular build, no belly, plain white trunks, plain white gloves. Inside the ring: an older man in a dark suit, seen from behind, climbs through the ropes toward the Trinidad boxer, who sits dazed on the canvas with his back to us; a referee in a white shirt and black bow tie, seen from behind, waves both arms to stop the fight. Light source: bright ring lights. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S10",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Bernard Hopkins: an African-American man, dark brown skin, shaved bald head, short dark goatee, middleweight, 1.85 m, lean wiry muscular build with long arms, no belly, plain black trunks, plain black gloves. The Hopkins boxer seen from directly behind, both arms raised high in victory in the centre of the ring, three plain gold belts over his shoulders, gold confetti falling, the crowd a blur of light. Light source: bright white spotlight from above. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S11",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. The same boxer ten years older: an African-American man, dark brown skin, shaved bald head, short grey goatee, lean muscular light heavyweight, plain black trunks. Seen from behind, he stands in the ring holding one plain gold belt up with one hand, the crowd cheering. Light source: warm arena lights. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S12",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. No people. A pair of old black boxing gloves, a real left and right pair, hanging by their laces from the top rope of an empty ring in a quiet dark arena. Light source: one soft spotlight. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S13",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. No people. An empty boxing ring in a dark arena after the fight, one corner stool, a white towel on the canvas, thin haze. Light source: a single overhead spotlight. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  }
+ ]
+}

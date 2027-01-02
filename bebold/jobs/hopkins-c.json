@@ -1,0 +1,39 @@
+{
+ "images": [
+  {
+   "name": "C1",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. 1970s North Philadelphia: a thin African-American boy about ten, seen from directly behind, walks alone down a cracked sidewalk between worn brick row houses, laundry hanging from windows, a tall grey apartment block in the distance. Light source: low orange evening sun down the street. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; no readable signs."
+  },
+  {
+   "name": "C2",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. A 1979 hospital room: an African-American boy of thirteen lies in a hospital bed, seen from behind the head of the bed so his face is hidden, white bandages around his chest, an old drip stand beside him. Light source: pale daylight through a single window with blinds. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; no readable signs."
+  },
+  {
+   "name": "C3",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. A young African-American man of twenty-two, shaved head, lean build, plain grey sweatshirt, seen from directly behind, walks out through an open tall steel gate in a high stone wall toward a bright open road, carrying a small paper bag. Light source: bright morning sun beyond the gate. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; no readable signs."
+  },
+  {
+   "name": "C4",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. An arena walkway to the ring: the boxer, an African-American man, dark brown skin, shaved bald head, short dark goatee, lean wiry muscular build with long arms, wearing a long black hooded robe, seen from directly behind, walks toward a bright ring; on both sides of him walk four men in black hoods, seen from behind, each holding a large wooden-handled axe upright on his shoulder. The crowd on both sides is a dark blur. Light source: a white spotlight on the path. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; no readable signs."
+  },
+  {
+   "name": "C5",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Wide shot from ringside, eighth round: an older boxer, an African-American man, dark brown skin, shaved bald head, short dark goatee, lean wiry muscular build with long arms, grey goatee, plain black trunks, plain black gloves, falls backward through the ropes out of the ring toward the ringside tables, arms flung out, face turned away from camera; a younger boxer with short hair, pale skin, plain white trunks, seen from behind, stands in the ring after the punch. Light source: bright white ring lights. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; no readable signs."
+  }
+ ]
+}

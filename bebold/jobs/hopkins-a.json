@@ -1,0 +1,60 @@
+{
+ "images": [
+  {
+   "name": "S01",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Felix Trinidad: a Puerto Rican man, light tan skin, short black hair, middleweight, 1.80 m, compact muscular build, no belly, plain white trunks, plain white gloves. Bernard Hopkins: an African-American man, dark brown skin, shaved bald head, short dark goatee, middleweight, 1.85 m, lean wiry muscular build with long arms, no belly, plain black trunks, plain black gloves. A packed dark arena seen from high behind the crowd: in the bright ring, the Trinidad boxer stands with his back to us, both gloves raised, the crowd roaring; in the far corner, the Hopkins boxer sits on his stool, small and alone in shadow. Light source: one hard white spotlight over the ring. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S02",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Bernard Hopkins: an African-American man, dark brown skin, shaved bald head, short dark goatee, middleweight, 1.85 m, lean wiry muscular build with long arms, no belly, plain black trunks, plain black gloves. 1988, a small half-empty boxing hall: the young Hopkins boxer sits alone on a corner stool after losing, seen from directly behind, head bowed, a towel over his shoulders, the ring empty around him. Light source: a single dim ceiling lamp. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S03",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Bernard Hopkins: an African-American man, dark brown skin, shaved bald head, short dark goatee, middleweight, 1.85 m, lean wiry muscular build with long arms, no belly, plain black trunks, plain black gloves. A run-down old gym at dawn: the Hopkins boxer, seen from behind, punches a worn leather heavy bag alone, sweat flying off his back, chains of the bag swinging. Light source: cold early morning light through a tall dirty window. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S04",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. No people in close view. A huge round arena building in a big city at night, long lines of tiny distant fans walking toward it under streetlights, yellow taxis on a wet street, steam rising from the street. Plain building with no signs. Light source: warm streetlights and the glowing arena entrance. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S05",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. No people. Three plain gold championship belts with blank plates laid side by side on a dark table, an empty boxing ring blurred in the background, dust in the air. Light source: one narrow spotlight from above. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S06",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Felix Trinidad: a Puerto Rican man, light tan skin, short black hair, middleweight, 1.80 m, compact muscular build, no belly, plain white trunks, plain white gloves. Bernard Hopkins: an African-American man, dark brown skin, shaved bald head, short dark goatee, middleweight, 1.85 m, lean wiry muscular build with long arms, no belly, plain black trunks, plain black gloves. Wide shot from the ringside crowd: the two boxers circle each other in the middle of the ring, the Hopkins boxer seen from behind throwing a long straight jab, the Trinidad boxer partly hidden behind him, his face in shadow. Light source: bright white ring lights overhead. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S07",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Felix Trinidad: a Puerto Rican man, light tan skin, short black hair, middleweight, 1.80 m, compact muscular build, no belly, plain white trunks, plain white gloves. Bernard Hopkins: an African-American man, dark brown skin, shaved bald head, short dark goatee, middleweight, 1.85 m, lean wiry muscular build with long arms, no belly, plain black trunks, plain black gloves. Mid-fight in the ring: the Hopkins boxer, seen from behind, lands a combination to the body; the Trinidad boxer covers up against the ropes, head down so his face is hidden, sweat spraying. Light source: harsh ring lights and camera flashes from the crowd. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  },
+  {
+   "name": "S08",
+   "engine": "openai",
+   "quality": "medium",
+   "size": "1024x1536",
+   "prompt": "Vertical 9:16 gritty graphic novel illustration, fine ink cross-hatching, muted teal and burnt orange palette, film grain, cinematic light. Bright enough to read clearly, with one clear real light source named in the scene. Felix Trinidad: a Puerto Rican man, light tan skin, short black hair, middleweight, 1.80 m, compact muscular build, no belly, plain white trunks, plain white gloves. Bernard Hopkins: an African-American man, dark brown skin, shaved bald head, short dark goatee, middleweight, 1.85 m, lean wiry muscular build with long arms, no belly, plain black trunks, plain black gloves. The twelfth round, wide shot from ringside: the Trinidad boxer falls backward onto the canvas, arms loose, face turned away toward the far ropes; the Hopkins boxer stands over him with his back to us, right glove just extended. The crowd behind jumps to its feet. Light source: blinding white ring lights. Exactly the people described, no extra people unless stated. Normal anatomy for every person: one head, two arms, two hands with five fingers each, two legs; boxing gloves always a real left and right pair. Faces fully turned away from the camera or hidden in deep shadow, never in profile, no clear facial detail. No text, letters, numbers, logos, brand names, flags or watermarks anywhere; any belt is plain gold with a blank plate."
+  }
+ ]
+}

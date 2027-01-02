@@ -1,0 +1,16 @@
+s01 <- hopkins-a/S01
+s02 <- hopkins-c/C1
+s03 <- hopkins-c/C3
+s04 <- hopkins-a/S02
+s05 <- hopkins-c/C4
+s06 <- hopkins-a/S04
+s07 <- hopkins-a/S05
+s08 <- hopkins-a/S06
+s09 <- hopkins-a/S07
+s10 <- hopkins-a/S08
+s11 <- hopkins-b/S09
+s12 <- hopkins-b/S10
+s13 <- hopkins-b/S11
+s14 <- hopkins-c/C5
+s15 <- hopkins-b/S12
+s16 <- hopkins-b/S13

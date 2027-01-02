@@ -1,0 +1,105 @@
+{
+ "job": "hopkins-b",
+ "results": [
+  {
+   "name": "S09",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 253,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 253
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1625
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S10",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 245,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 245
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1617
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S11",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 209,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 209
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1581
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S12",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 189,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 189
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1561
+   },
+   "openai_key": "boxing"
+  },
+  {
+   "name": "S13",
+   "quality": "medium",
+   "ok": true,
+   "model": "gpt-image-2",
+   "usage": {
+    "input_tokens": 182,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 182
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+     "image_tokens": 1372,
+     "text_tokens": 0
+    },
+    "total_tokens": 1554
+   },
+   "openai_key": "boxing"
+  }
+ ]
+}
